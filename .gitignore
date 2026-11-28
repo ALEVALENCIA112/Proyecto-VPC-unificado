@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.vscode/
+
+# Datos e imágenes locales
+data/
+resultados/challenge_1/
+
+# Archivos temporales
+.DS_Store
