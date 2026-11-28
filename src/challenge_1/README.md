@@ -60,3 +60,62 @@ implementación optimizada.
 
 Estos resultados corresponden a las primeras 50 imágenes;
 se ampliará el análisis cuando estén disponibles las demás clases.
+
+
+## Procesamiento del dataset completo
+
+El archivo `pipeline_grises.py` permite convertir las imágenes
+RGB de las cuatro clases a escala de grises.
+
+Clases:
+- school_bus
+- jeep
+- tractor
+- space_shuttle
+
+### Ejecutar
+
+Desde la raíz del repositorio:
+
+```bash
+python src/challenge_1/pipeline_grises.py
+```
+
+### Entrada
+
+```text
+dataset/
+├── school_bus/
+├── jeep/
+├── tractor/
+└── space_shuttle/
+```
+
+Cada carpeta puede contener subcarpetas con imágenes.
+
+### Salida
+
+Las imágenes convertidas se guardan en:
+
+`resultados/challenge_1/grises/`
+
+Se conserva la estructura original de cada clase,
+pero las imágenes se guardan en formato PNG para
+evitar pérdidas adicionales de compresión.
+
+También se genera:
+
+`resultados/challenge_1/pipeline_grises.csv`
+
+Este CSV contiene la clase, el nombre del archivo,
+la ruta original, la ruta convertida y el error MAE
+entre NumPy y OpenCV.
+
+### Resultados preliminares
+
+- School Bus: 50 imágenes evaluadas.
+- Jeep: 60 imágenes evaluadas.
+- Error MAE promedio Jeep: 0.000011.
+
+Las clases Tractor y Space Shuttle se incorporarán
+cuando esté disponible el dataset unificado.
