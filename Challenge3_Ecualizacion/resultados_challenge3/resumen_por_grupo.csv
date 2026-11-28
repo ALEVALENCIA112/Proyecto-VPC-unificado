@@ -1,0 +1,13 @@
+grupo,tecnica,n_imagenes,media_media,media_de,desviacion_media,desviacion_de,entropia_media,entropia_de,gradiente_medio_media,gradiente_medio_de,rango_dinamico_media,rango_dinamico_de,saturacion_pct_media,saturacion_pct_de
+Subexpuesta,Original,47,69.051,21.497,53.597,13.283,6.98,0.774,90.713,39.678,206.659,39.596,10.259,14.779
+Subexpuesta,Ampliacion,47,83.122,18.8,69.699,11.176,6.847,0.774,114.587,39.918,255.0,0.0,14.372,13.579
+Subexpuesta,Ecualizacion Global,47,125.397,10.02,74.201,2.734,6.761,0.771,140.078,45.382,250.879,2.484,6.682,7.12
+Subexpuesta,CLAHE,47,93.66,22.125,62.004,9.548,7.459,0.65,140.542,52.909,228.383,23.525,4.855,8.357
+Sobreexpuesta,Original,29,168.846,10.039,72.319,12.85,6.791,0.81,87.244,22.465,233.483,11.217,16.866,18.516
+Sobreexpuesta,Ampliacion,29,164.031,13.821,80.957,12.428,6.681,0.801,97.5,25.973,255.0,0.0,23.659,17.13
+Sobreexpuesta,Ecualizacion Global,29,133.58,8.779,79.84,7.815,6.48,0.851,105.84,36.604,252.034,1.21,13.709,14.746
+Sobreexpuesta,CLAHE,29,167.822,10.256,70.823,9.388,7.116,0.776,126.43,34.312,238.724,6.771,15.195,17.118
+Bajo contraste,Original,34,111.747,20.24,40.967,6.402,7.173,0.258,86.653,25.227,185.99,27.473,0.538,0.591
+Bajo contraste,Ampliacion,34,119.912,21.62,61.443,7.961,6.991,0.263,128.654,32.118,255.0,0.0,5.9,1.611
+Bajo contraste,Ecualizacion Global,34,128.448,0.558,73.764,0.349,6.989,0.254,165.148,47.648,249.99,0.792,4.384,0.416
+Bajo contraste,CLAHE,34,126.796,10.542,54.57,6.5,7.686,0.187,155.043,41.081,222.412,17.923,0.741,0.529

@@ -1,0 +1,5 @@
+tecnica,n_imagenes,media_media,media_de,desviacion_media,desviacion_de,entropia_media,entropia_de,gradiente_medio_media,gradiente_medio_de,rango_dinamico_media,rango_dinamico_de,saturacion_pct_media,saturacion_pct_de
+Original,110,108.557,44.589,54.629,16.469,6.99,0.68,88.544,31.469,207.342,35.309,8.996,14.827
+Ampliacion,110,115.824,37.741,70.115,12.899,6.848,0.673,114.43,36.02,255.0,0.0,14.202,14.117
+Ecualizacion Global,110,128.498,8.561,75.553,5.055,6.757,0.703,138.801,49.061,250.909,1.942,7.824,9.528
+CLAHE,110,123.454,34.311,62.031,10.575,7.438,0.625,141.304,45.965,229.264,19.529,6.309,11.68

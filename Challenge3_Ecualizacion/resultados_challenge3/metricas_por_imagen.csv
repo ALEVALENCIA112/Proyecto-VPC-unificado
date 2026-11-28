@@ -1,0 +1,441 @@
+clase,grupo,archivo,tecnica,media,desviacion,entropia,gradiente_medio,rango_dinamico,saturacion_pct
+Bus,Subexpuesta,018.jpg,Original,81.125,54.128,7.4361,82.673,222.0,2.31
+Bus,Subexpuesta,018.jpg,Ampliacion,93.822,65.449,7.2882,99.313,255.0,5.562
+Bus,Subexpuesta,018.jpg,Ecualizacion Global,127.459,73.881,7.1427,119.163,252.0,4.948
+Bus,Subexpuesta,018.jpg,CLAHE,102.575,58.095,7.7058,133.219,237.0,1.482
+Bus,Subexpuesta,021.jpg,Original,89.95,71.4,7.5917,124.593,238.0,12.312
+Bus,Subexpuesta,021.jpg,Ampliacion,99.065,78.668,7.4938,136.55,255.0,15.176
+Bus,Subexpuesta,021.jpg,Ecualizacion Global,119.046,77.997,7.3845,135.848,252.0,10.681
+Bus,Subexpuesta,021.jpg,CLAHE,107.409,72.656,7.7823,160.146,246.0,9.312
+Bus,Subexpuesta,024.jpg,Original,84.091,59.341,7.4729,107.729,224.0,0.706
+Bus,Subexpuesta,024.jpg,Ampliacion,88.055,69.52,7.3119,125.551,255.0,11.824
+Bus,Subexpuesta,024.jpg,Ecualizacion Global,128.231,73.522,7.2383,151.924,250.0,4.129
+Bus,Subexpuesta,024.jpg,CLAHE,110.853,66.118,7.8599,164.757,234.0,0.986
+Bus,Subexpuesta,041.jpg,Original,55.143,83.146,5.8061,167.059,246.0,48.763
+Bus,Subexpuesta,041.jpg,Ampliacion,57.716,87.249,5.7302,174.971,255.0,51.872
+Bus,Subexpuesta,041.jpg,Ecualizacion Global,96.35,83.399,5.5159,186.65,252.0,28.029
+Bus,Subexpuesta,041.jpg,CLAHE,64.757,80.209,6.4209,177.885,246.0,31.143
+Bus,Subexpuesta,048.jpg,Original,69.124,48.208,7.0647,76.49,204.65,11.211
+Bus,Subexpuesta,048.jpg,Ampliacion,110.432,74.915,6.9361,117.701,255.0,11.313
+Bus,Subexpuesta,048.jpg,Ecualizacion Global,122.368,76.928,6.9022,125.868,252.0,8.366
+Bus,Subexpuesta,048.jpg,CLAHE,98.18,56.814,7.4838,128.286,229.0,6.505
+Bus,Subexpuesta,052.jpg,Original,91.695,51.768,7.4147,106.168,247.0,2.998
+Bus,Subexpuesta,052.jpg,Ampliacion,94.724,56.611,7.2666,116.499,255.0,7.845
+Bus,Subexpuesta,052.jpg,Ecualizacion Global,127.64,74.1,7.2514,157.228,251.0,4.597
+Bus,Subexpuesta,052.jpg,CLAHE,118.876,60.053,7.7641,171.187,242.0,1.819
+Bus,Subexpuesta,076.jpg,Original,68.15,47.931,7.336,119.418,207.0,4.419
+Bus,Subexpuesta,076.jpg,Ampliacion,89.11,62.556,7.2035,155.88,255.0,6.631
+Bus,Subexpuesta,076.jpg,Ecualizacion Global,126.222,74.644,7.0999,190.545,252.0,5.899
+Bus,Subexpuesta,076.jpg,CLAHE,104.387,62.731,7.8448,183.577,243.0,3.122
+Bus,Subexpuesta,133.jpg,Original,94.958,51.181,7.439,80.074,234.0,1.425
+Bus,Subexpuesta,133.jpg,Ampliacion,85.853,58.298,7.3162,91.309,255.0,5.847
+Bus,Subexpuesta,133.jpg,Ecualizacion Global,128.308,73.427,7.2438,115.917,249.0,4.208
+Bus,Subexpuesta,133.jpg,CLAHE,109.179,61.482,7.7441,124.768,235.0,1.279
+Bus,Subexpuesta,160.jpg,Original,65.731,63.432,7.0915,104.775,211.0,6.319
+Bus,Subexpuesta,160.jpg,Ampliacion,83.328,81.473,6.9576,132.88,255.0,8.56
+Bus,Subexpuesta,160.jpg,Ecualizacion Global,127.171,73.795,6.8065,142.689,253.0,5.646
+Bus,Subexpuesta,160.jpg,CLAHE,90.118,69.536,7.6133,142.391,239.0,2.675
+Bus,Subexpuesta,163.jpg,Original,96.53,51.375,7.5879,164.9,203.0,0.34
+Bus,Subexpuesta,163.jpg,Ampliacion,102.451,67.417,7.4091,216.07,255.0,5.832
+Bus,Subexpuesta,163.jpg,Ecualizacion Global,128.143,73.549,7.3896,244.235,251.0,4.315
+Bus,Subexpuesta,163.jpg,CLAHE,122.453,67.287,7.9506,256.748,242.0,1.741
+Bus,Subexpuesta,199.jpg,Original,89.581,59.612,7.5483,88.774,230.0,0.343
+Bus,Subexpuesta,199.jpg,Ampliacion,87.789,68.225,7.3964,100.846,255.0,7.716
+Bus,Subexpuesta,199.jpg,Ecualizacion Global,128.304,73.364,7.2881,113.407,249.0,4.193
+Bus,Subexpuesta,199.jpg,CLAHE,109.142,60.763,7.8138,137.613,234.0,0.74
+Bus,Subexpuesta,216.jpg,Original,86.42,67.417,7.6949,152.187,254.0,4.556
+Bus,Subexpuesta,216.jpg,Ampliacion,83.937,69.628,7.6019,156.816,255.0,8.189
+Bus,Subexpuesta,216.jpg,Ecualizacion Global,127.076,74.003,7.4321,185.655,255.0,4.977
+Bus,Subexpuesta,216.jpg,CLAHE,113.846,70.221,7.9199,207.932,252.0,3.722
+Bus,Subexpuesta,217.jpg,Original,89.538,68.194,7.7199,146.418,241.0,1.97
+Bus,Subexpuesta,217.jpg,Ampliacion,89.421,73.938,7.5852,158.16,255.0,8.711
+Bus,Subexpuesta,217.jpg,Ecualizacion Global,127.576,73.679,7.4257,168.031,250.0,4.868
+Bus,Subexpuesta,217.jpg,CLAHE,111.742,68.636,7.9129,196.5,245.0,2.202
+Bus,Subexpuesta,222.jpg,Original,94.381,61.621,7.6753,105.461,251.0,4.547
+Bus,Subexpuesta,222.jpg,Ampliacion,93.589,63.836,7.5617,109.022,255.0,7.454
+Bus,Subexpuesta,222.jpg,Ecualizacion Global,127.086,74.122,7.4342,133.75,251.0,5.193
+Bus,Subexpuesta,222.jpg,CLAHE,113.895,64.815,7.872,163.026,247.0,2.771
+Bus,Subexpuesta,230.jpg,Original,82.1,65.322,7.6617,161.753,246.0,4.872
+Bus,Subexpuesta,230.jpg,Ampliacion,87.676,70.563,7.5626,174.444,255.0,7.335
+Bus,Subexpuesta,230.jpg,Ecualizacion Global,125.872,74.616,7.3797,190.581,252.0,5.693
+Bus,Subexpuesta,230.jpg,CLAHE,107.38,69.056,7.8854,215.98,248.0,3.647
+Bus,Subexpuesta,266.jpg,Original,66.649,38.02,7.0125,48.668,193.0,0.539
+Bus,Subexpuesta,266.jpg,Ampliacion,91.075,58.037,6.821,74.018,255.0,5.365
+Bus,Subexpuesta,266.jpg,Ecualizacion Global,128.834,73.353,6.8473,93.326,249.0,4.031
+Bus,Subexpuesta,266.jpg,CLAHE,92.914,49.407,7.4689,91.235,221.0,0.52
+Bus,Subexpuesta,272.jpg,Original,79.978,64.413,7.3677,80.214,196.0,1.755
+Bus,Subexpuesta,272.jpg,Ampliacion,101.417,87.803,7.2086,108.919,255.0,14.998
+Bus,Subexpuesta,272.jpg,Ecualizacion Global,128.452,73.083,7.1814,96.631,249.0,4.495
+Bus,Subexpuesta,272.jpg,CLAHE,103.775,71.868,7.743,117.382,234.0,1.027
+Bus,Subexpuesta,273.jpg,Original,24.141,20.722,5.6902,37.175,102.0,6.133
+Bus,Subexpuesta,273.jpg,Ampliacion,61.188,57.393,5.5405,104.254,255.0,8.224
+Bus,Subexpuesta,273.jpg,Ecualizacion Global,130.319,73.023,5.5706,160.002,250.0,4.454
+Bus,Subexpuesta,273.jpg,CLAHE,49.704,38.606,6.5855,78.309,162.0,0.906
+Bus,Subexpuesta,281.jpg,Original,110.416,69.756,7.6413,117.267,248.0,5.646
+Bus,Subexpuesta,281.jpg,Ampliacion,103.514,72.755,7.5678,121.859,255.0,9.013
+Bus,Subexpuesta,281.jpg,Ecualizacion Global,128.059,73.84,7.4028,137.101,253.0,4.994
+Bus,Subexpuesta,281.jpg,CLAHE,130.979,70.371,7.8677,165.564,248.0,4.961
+Bus,Subexpuesta,314.jpg,Original,101.01,47.77,7.384,80.298,219.0,1.195
+Bus,Subexpuesta,314.jpg,Ampliacion,85.458,60.944,7.2341,102.07,255.0,8.545
+Bus,Subexpuesta,314.jpg,Ecualizacion Global,128.353,73.443,7.2115,119.768,250.0,3.854
+Bus,Subexpuesta,314.jpg,CLAHE,113.945,56.209,7.7284,131.371,231.0,1.227
+Bus,Subexpuesta,382.jpg,Original,103.533,61.897,7.7696,126.522,225.0,0.471
+Bus,Subexpuesta,382.jpg,Ampliacion,106.809,72.827,7.5938,148.137,255.0,7.957
+Bus,Subexpuesta,382.jpg,Ecualizacion Global,127.99,73.563,7.6157,154.999,250.0,4.26
+Bus,Subexpuesta,382.jpg,CLAHE,125.621,68.406,7.9546,189.013,241.0,1.505
+Bus,Subexpuesta,433.jpg,Original,70.949,55.216,7.219,97.341,246.0,4.161
+Bus,Subexpuesta,433.jpg,Ampliacion,63.0,58.209,7.0952,102.137,255.0,9.135
+Bus,Subexpuesta,433.jpg,Ecualizacion Global,128.411,73.399,6.9986,181.346,251.0,4.729
+Bus,Subexpuesta,433.jpg,CLAHE,106.175,64.293,7.8266,173.96,244.0,2.454
+Bus,Subexpuesta,456.jpg,Original,91.363,50.639,7.5119,88.835,194.0,0.978
+Bus,Subexpuesta,456.jpg,Ampliacion,112.157,67.282,7.3908,117.838,255.0,6.029
+Bus,Subexpuesta,456.jpg,Ecualizacion Global,128.159,73.566,7.392,129.407,250.0,4.512
+Bus,Subexpuesta,456.jpg,CLAHE,115.101,62.676,7.8277,155.915,221.0,0.252
+Bus,Subexpuesta,471.jpg,Original,59.696,60.604,6.8014,105.422,217.0,28.424
+Bus,Subexpuesta,471.jpg,Ampliacion,74.796,75.504,6.6887,130.168,255.0,29.599
+Bus,Subexpuesta,471.jpg,Ecualizacion Global,124.865,72.661,6.535,116.621,252.0,7.361
+Bus,Subexpuesta,471.jpg,CLAHE,81.122,73.058,7.3045,145.078,245.0,17.366
+Bus,Subexpuesta,573.jpg,Original,64.303,51.022,7.3766,143.54,219.0,8.672
+Bus,Subexpuesta,573.jpg,Ampliacion,82.822,64.652,7.2613,183.152,255.0,9.604
+Bus,Subexpuesta,573.jpg,Ecualizacion Global,124.207,75.575,7.1652,223.708,252.0,7.182
+Bus,Subexpuesta,573.jpg,CLAHE,106.475,70.105,7.8635,219.272,245.0,4.973
+Bus,Subexpuesta,583.jpg,Original,98.678,43.568,7.3386,33.758,177.0,0.56
+Bus,Subexpuesta,583.jpg,Ampliacion,116.187,68.263,7.1502,50.164,255.0,5.31
+Bus,Subexpuesta,583.jpg,Ecualizacion Global,128.217,73.588,7.1959,56.954,251.0,4.63
+Bus,Subexpuesta,583.jpg,CLAHE,113.878,42.866,7.4129,64.071,194.0,0.43
+Bus,Subexpuesta,590.jpg,Original,90.766,77.128,7.5139,124.978,237.65,6.66
+Bus,Subexpuesta,590.jpg,Ampliacion,102.976,87.506,7.4116,141.167,255.0,8.955
+Bus,Subexpuesta,590.jpg,Ecualizacion Global,125.492,74.898,7.2404,150.906,252.65,6.483
+Bus,Subexpuesta,590.jpg,CLAHE,113.338,73.287,7.8878,178.549,244.0,3.551
+Bus,Sobreexpuesta,011.jpg,Original,170.986,67.95,7.4757,96.911,231.0,10.028
+Bus,Sobreexpuesta,011.jpg,Ampliacion,159.489,76.697,7.393,109.178,255.0,12.367
+Bus,Sobreexpuesta,011.jpg,Ecualizacion Global,128.626,74.512,7.2057,104.023,252.0,7.492
+Bus,Sobreexpuesta,011.jpg,CLAHE,164.655,70.449,7.6465,132.945,241.0,8.681
+Bus,Sobreexpuesta,128.jpg,Original,164.474,55.647,7.6747,158.57,230.0,4.607
+Bus,Sobreexpuesta,128.jpg,Ampliacion,149.422,64.033,7.5737,182.223,255.0,6.662
+Bus,Sobreexpuesta,128.jpg,Ecualizacion Global,128.151,73.852,7.4653,210.685,253.0,4.816
+Bus,Sobreexpuesta,128.jpg,CLAHE,147.634,67.817,7.8999,229.557,246.0,4.794
+Bus,Sobreexpuesta,154.jpg,Original,168.663,68.867,7.1084,89.95,235.0,0.734
+Bus,Sobreexpuesta,154.jpg,Ampliacion,172.962,77.261,6.9522,99.958,255.0,7.625
+Bus,Sobreexpuesta,154.jpg,Ecualizacion Global,129.278,75.152,6.7625,90.852,251.0,4.401
+Bus,Sobreexpuesta,154.jpg,CLAHE,168.897,66.664,7.4937,113.06,236.0,1.048
+Bus,Sobreexpuesta,353.jpg,Original,169.868,68.312,7.4532,97.95,245.0,5.016
+Bus,Sobreexpuesta,353.jpg,Ampliacion,177.713,71.554,7.3807,102.208,255.0,10.402
+Bus,Sobreexpuesta,353.jpg,Ecualizacion Global,124.846,75.986,7.1443,133.453,253.0,7.062
+Bus,Sobreexpuesta,353.jpg,CLAHE,155.822,67.383,7.7277,156.791,246.0,4.836
+Bus,Sobreexpuesta,395.jpg,Original,169.572,73.872,6.8893,133.993,240.0,26.457
+Bus,Sobreexpuesta,395.jpg,Ampliacion,161.318,80.527,6.7973,145.051,255.0,28.671
+Bus,Sobreexpuesta,395.jpg,Ecualizacion Global,133.894,82.107,6.6001,132.396,253.0,24.243
+Bus,Sobreexpuesta,395.jpg,CLAHE,164.468,76.816,6.9298,193.461,245.0,25.143
+Bus,Sobreexpuesta,480.jpg,Original,182.137,56.908,6.747,65.833,225.0,0.621
+Bus,Sobreexpuesta,480.jpg,Ampliacion,182.582,65.709,6.6,75.06,255.0,19.518
+Bus,Sobreexpuesta,480.jpg,Ecualizacion Global,129.49,74.917,6.399,88.231,250.0,6.238
+Bus,Sobreexpuesta,480.jpg,CLAHE,179.607,58.016,7.2386,98.322,229.0,0.687
+Bus,Sobreexpuesta,517.jpg,Original,181.029,75.651,6.8849,91.812,253.0,34.811
+Bus,Sobreexpuesta,517.jpg,Ampliacion,177.262,78.57,6.8148,95.306,255.0,34.149
+Bus,Sobreexpuesta,517.jpg,Ecualizacion Global,130.809,78.414,6.5075,109.218,254.0,6.392
+Bus,Sobreexpuesta,517.jpg,CLAHE,177.674,75.95,7.1395,122.081,248.0,25.725
+Bus,Sobreexpuesta,545.jpg,Original,181.978,63.147,7.0957,70.172,224.0,0.33
+Bus,Sobreexpuesta,545.jpg,Ampliacion,185.215,73.732,6.9363,80.941,255.0,12.32
+Bus,Sobreexpuesta,545.jpg,Ecualizacion Global,129.111,74.894,6.7803,74.993,250.0,4.436
+Bus,Sobreexpuesta,545.jpg,CLAHE,179.549,63.247,7.3283,98.707,228.0,0.58
+Bus,Sobreexpuesta,546.jpg,Original,162.91,65.212,7.5147,88.238,232.0,0.822
+Bus,Sobreexpuesta,546.jpg,Ampliacion,166.461,74.956,7.3481,100.537,255.0,8.025
+Bus,Sobreexpuesta,546.jpg,Ecualizacion Global,128.083,74.345,7.2147,90.396,251.0,4.512
+Bus,Sobreexpuesta,546.jpg,CLAHE,163.492,65.552,7.6228,119.827,235.0,0.992
+Bus,Bajo contraste,103.jpg,Original,112.886,42.707,7.3995,110.219,192.0,0.125
+Bus,Bajo contraste,103.jpg,Ampliacion,121.422,61.216,7.1989,158.29,255.0,5.443
+Bus,Bajo contraste,103.jpg,Ecualizacion Global,128.407,73.675,7.2259,198.781,249.0,4.282
+Bus,Bajo contraste,103.jpg,CLAHE,130.475,61.691,7.8833,193.605,233.0,0.652
+Bus,Bajo contraste,104.jpg,Original,124.833,49.263,7.3609,41.901,215.0,1.155
+Bus,Bajo contraste,104.jpg,Ampliacion,157.027,68.758,7.1664,57.429,255.0,5.267
+Bus,Bajo contraste,104.jpg,Ecualizacion Global,128.401,73.996,7.1732,61.82,249.0,4.404
+Bus,Bajo contraste,104.jpg,CLAHE,137.348,56.295,7.6444,70.454,227.0,0.76
+Bus,Bajo contraste,108.jpg,Original,117.018,46.327,7.4595,103.884,211.0,0.961
+Bus,Bajo contraste,108.jpg,Ampliacion,97.74,59.073,7.3097,132.289,255.0,5.934
+Bus,Bajo contraste,108.jpg,Ecualizacion Global,128.289,73.549,7.2813,170.678,250.0,4.265
+Bus,Bajo contraste,108.jpg,CLAHE,124.659,59.261,7.823,187.441,229.0,0.969
+Bus,Bajo contraste,123.jpg,Original,137.439,43.159,6.9531,85.925,230.0,1.405
+Bus,Bajo contraste,123.jpg,Ampliacion,121.879,50.431,6.8062,100.538,255.0,6.744
+Bus,Bajo contraste,123.jpg,Ecualizacion Global,129.242,73.769,6.69,177.571,250.0,4.903
+Bus,Bajo contraste,123.jpg,CLAHE,142.524,53.476,7.6243,139.376,233.0,1.43
+Bus,Bajo contraste,179.jpg,Original,113.336,49.681,7.5988,149.979,221.0,0.88
+Bus,Bajo contraste,179.jpg,Ampliacion,123.634,59.995,7.4231,181.213,255.0,5.855
+Bus,Bajo contraste,179.jpg,Ecualizacion Global,127.949,73.858,7.342,234.719,251.0,4.617
+Bus,Bajo contraste,179.jpg,CLAHE,129.19,64.168,7.9312,244.428,243.0,1.81
+Bus,Bajo contraste,181.jpg,Original,116.308,41.27,7.2761,89.216,201.0,0.165
+Bus,Bajo contraste,181.jpg,Ampliacion,125.818,56.761,7.0782,122.28,255.0,5.139
+Bus,Bajo contraste,181.jpg,Ecualizacion Global,128.593,73.714,7.024,162.523,250.0,4.402
+Bus,Bajo contraste,181.jpg,CLAHE,132.712,53.385,7.6689,154.57,226.0,0.452
+Bus,Bajo contraste,189.jpg,Original,117.396,51.915,7.3148,73.333,183.0,0.154
+Bus,Bajo contraste,189.jpg,Ampliacion,93.578,74.242,7.1605,103.536,255.0,12.384
+Bus,Bajo contraste,189.jpg,Ecualizacion Global,128.445,73.26,7.1529,103.712,249.0,3.905
+Bus,Bajo contraste,189.jpg,CLAHE,120.554,57.189,7.688,114.077,217.0,0.476
+Bus,Bajo contraste,245.jpg,Original,120.17,53.839,7.2902,82.34,172.0,0.015
+Bus,Bajo contraste,245.jpg,Ampliacion,120.152,82.655,7.1397,125.226,255.0,10.551
+Bus,Bajo contraste,245.jpg,Ecualizacion Global,128.46,73.516,7.1596,116.64,250.0,3.287
+Bus,Bajo contraste,245.jpg,CLAHE,126.0,63.751,7.7337,130.154,214.0,0.121
+Bus,Bajo contraste,260.jpg,Original,109.199,47.331,7.4588,54.086,220.0,2.538
+Bus,Bajo contraste,260.jpg,Ampliacion,134.524,58.236,7.3434,66.137,255.0,4.933
+Bus,Bajo contraste,260.jpg,Ecualizacion Global,126.17,74.736,7.2737,85.93,252.0,5.887
+Bus,Bajo contraste,260.jpg,CLAHE,121.006,58.529,7.7675,90.663,236.0,2.228
+Bus,Bajo contraste,354.jpg,Original,129.926,51.461,7.4803,126.216,211.0,0.523
+Bus,Bajo contraste,354.jpg,Ampliacion,144.702,66.853,7.2922,162.884,255.0,5.165
+Bus,Bajo contraste,354.jpg,Ecualizacion Global,128.198,73.927,7.2546,189.924,251.0,4.527
+Bus,Bajo contraste,354.jpg,CLAHE,138.368,61.236,7.8298,176.561,239.0,1.251
+Bus,Bajo contraste,366.jpg,Original,129.535,37.857,7.1178,58.194,163.0,0.011
+Bus,Bajo contraste,366.jpg,Ampliacion,127.806,63.954,6.9317,96.851,255.0,5.417
+Bus,Bajo contraste,366.jpg,Ecualizacion Global,128.708,73.825,7.0111,109.068,250.0,4.16
+Bus,Bajo contraste,366.jpg,CLAHE,140.258,51.702,7.581,109.887,210.0,0.217
+Bus,Bajo contraste,442.jpg,Original,127.703,42.376,7.3255,98.663,176.0,0.201
+Bus,Bajo contraste,442.jpg,Ampliacion,118.34,65.315,7.1414,152.49,255.0,6.245
+Bus,Bajo contraste,442.jpg,Ecualizacion Global,128.425,73.567,7.1905,173.945,249.0,4.001
+Bus,Bajo contraste,442.jpg,CLAHE,132.433,59.496,7.8172,172.286,223.0,0.415
+Bus,Bajo contraste,576.jpg,Original,143.908,42.619,7.0603,72.572,192.0,0.095
+Bus,Bajo contraste,576.jpg,Ampliacion,140.495,60.197,6.8719,101.335,255.0,4.941
+Bus,Bajo contraste,576.jpg,Ecualizacion Global,128.891,74.124,6.8633,136.193,250.0,4.23
+Bus,Bajo contraste,576.jpg,CLAHE,146.472,51.409,7.6008,127.292,219.0,0.414
+Bus,Bajo contraste,579.jpg,Original,133.1,48.41,7.4097,68.309,209.0,0.964
+Bus,Bajo contraste,579.jpg,Ampliacion,121.258,66.937,7.2316,94.372,255.0,5.298
+Bus,Bajo contraste,579.jpg,Ecualizacion Global,128.306,73.678,7.2426,108.344,250.0,4.239
+Bus,Bajo contraste,579.jpg,CLAHE,136.642,58.838,7.7273,114.263,224.0,0.992
+Tractor,Subexpuesta,009.jpg,Original,33.538,59.511,5.0154,17.901,208.65,59.862
+Tractor,Subexpuesta,009.jpg,Ampliacion,40.459,74.221,4.8591,21.81,255.0,62.305
+Tractor,Subexpuesta,009.jpg,Ecualizacion Global,136.336,67.428,4.6082,74.89,252.65,3.505
+Tractor,Subexpuesta,009.jpg,CLAHE,43.931,60.235,5.9528,30.019,200.0,8.432
+Tractor,Subexpuesta,042.jpg,Original,62.995,50.753,7.1841,133.962,230.0,13.814
+Tractor,Subexpuesta,042.jpg,Ampliacion,74.846,59.489,7.0754,157.16,255.0,14.554
+Tractor,Subexpuesta,042.jpg,Ecualizacion Global,123.41,76.081,6.9242,210.197,252.0,6.197
+Tractor,Subexpuesta,042.jpg,CLAHE,96.1,65.79,7.7358,204.772,246.0,7.555
+Tractor,Subexpuesta,091.jpg,Original,48.166,39.248,6.7821,83.611,211.0,1.834
+Tractor,Subexpuesta,091.jpg,Ampliacion,61.985,53.874,6.6057,118.842,255.0,6.451
+Tractor,Subexpuesta,091.jpg,Ecualizacion Global,128.569,73.398,6.5262,191.814,250.0,4.169
+Tractor,Subexpuesta,091.jpg,CLAHE,84.368,52.08,7.5469,156.649,236.0,1.343
+Tractor,Subexpuesta,093.jpg,Original,58.522,47.773,6.9932,79.253,176.0,0.415
+Tractor,Subexpuesta,093.jpg,Ampliacion,78.915,75.498,6.8158,124.129,255.0,12.645
+Tractor,Subexpuesta,093.jpg,Ecualizacion Global,128.913,72.58,6.8042,131.319,248.0,3.687
+Tractor,Subexpuesta,093.jpg,CLAHE,86.01,61.866,7.604,133.948,222.0,0.504
+Tractor,Subexpuesta,118.jpg,Original,13.561,15.924,4.7897,21.424,82.0,19.94
+Tractor,Subexpuesta,118.jpg,Ampliacion,42.487,52.414,4.6376,72.136,255.0,9.056
+Tractor,Subexpuesta,118.jpg,Ecualizacion Global,134.582,70.826,4.645,100.605,240.0,2.823
+Tractor,Subexpuesta,118.jpg,CLAHE,29.453,30.556,5.817,45.637,151.0,0.711
+Tractor,Subexpuesta,139.jpg,Original,61.807,48.604,7.2651,78.77,199.0,12.01
+Tractor,Subexpuesta,139.jpg,Ampliacion,87.0,67.7,7.154,110.178,255.0,12.723
+Tractor,Subexpuesta,139.jpg,Ecualizacion Global,124.175,75.511,7.108,124.039,252.0,7.393
+Tractor,Subexpuesta,139.jpg,CLAHE,91.395,63.643,7.7411,146.958,233.0,4.761
+Tractor,Subexpuesta,203.jpg,Original,53.549,53.559,7.0119,94.923,205.0,20.36
+Tractor,Subexpuesta,203.jpg,Ampliacion,71.57,70.791,6.898,124.983,255.0,20.818
+Tractor,Subexpuesta,203.jpg,Ecualizacion Global,116.472,78.868,6.7915,166.876,252.0,11.478
+Tractor,Subexpuesta,203.jpg,CLAHE,86.672,67.305,7.5471,159.571,234.0,12.469
+Tractor,Subexpuesta,256.jpg,Original,46.511,34.926,6.6539,80.326,181.0,1.265
+Tractor,Subexpuesta,256.jpg,Ampliacion,65.665,56.089,6.4572,131.341,255.0,5.859
+Tractor,Subexpuesta,256.jpg,Ecualizacion Global,128.903,72.742,6.4493,180.535,250.0,4.42
+Tractor,Subexpuesta,256.jpg,CLAHE,82.772,54.957,7.5806,149.129,225.0,1.028
+Tractor,Subexpuesta,309.jpg,Original,58.223,68.658,6.8907,94.57,233.0,27.306
+Tractor,Subexpuesta,309.jpg,Ampliacion,65.889,77.855,6.7884,106.765,255.0,30.193
+Tractor,Subexpuesta,309.jpg,Ecualizacion Global,124.347,74.502,6.5251,147.333,253.0,6.447
+Tractor,Subexpuesta,309.jpg,CLAHE,78.003,71.434,7.4274,142.427,242.0,6.74
+Tractor,Subexpuesta,314.jpg,Original,61.463,57.492,7.2121,115.911,205.0,7.298
+Tractor,Subexpuesta,314.jpg,Ampliacion,80.565,75.137,7.1045,150.876,255.0,8.711
+Tractor,Subexpuesta,314.jpg,Ecualizacion Global,125.004,75.051,6.9563,191.711,253.0,6.401
+Tractor,Subexpuesta,314.jpg,CLAHE,97.137,66.166,7.7938,184.743,241.0,4.036
+Tractor,Subexpuesta,366.jpg,Original,42.699,57.531,6.4091,73.093,255.0,14.22
+Tractor,Subexpuesta,366.jpg,Ampliacion,42.779,57.737,6.3814,73.337,255.0,14.323
+Tractor,Subexpuesta,366.jpg,Ecualizacion Global,126.659,74.644,6.0691,135.947,255.0,6.77
+Tractor,Subexpuesta,366.jpg,CLAHE,67.582,61.958,7.1827,109.699,252.0,6.082
+Tractor,Subexpuesta,425.jpg,Original,58.105,42.205,7.0562,51.382,160.0,1.045
+Tractor,Subexpuesta,425.jpg,Ampliacion,89.691,71.193,6.8881,86.929,255.0,11.49
+Tractor,Subexpuesta,425.jpg,Ecualizacion Global,128.433,73.211,6.9045,93.933,246.0,3.163
+Tractor,Subexpuesta,425.jpg,CLAHE,84.855,55.095,7.5763,90.391,212.0,0.604
+Tractor,Subexpuesta,427.jpg,Original,52.374,47.628,6.7392,70.271,213.0,0.323
+Tractor,Subexpuesta,427.jpg,Ampliacion,54.952,62.035,6.5802,90.719,255.0,17.61
+Tractor,Subexpuesta,427.jpg,Ecualizacion Global,129.59,72.039,6.4591,98.475,246.0,3.162
+Tractor,Subexpuesta,427.jpg,CLAHE,73.144,59.105,7.2529,108.109,231.0,0.639
+Tractor,Subexpuesta,588.jpg,Original,63.475,39.752,7.1212,75.541,149.0,1.491
+Tractor,Subexpuesta,588.jpg,Ampliacion,109.715,74.266,6.9459,138.649,255.0,7.228
+Tractor,Subexpuesta,588.jpg,Ecualizacion Global,127.922,73.767,7.036,140.327,250.0,4.41
+Tractor,Subexpuesta,588.jpg,CLAHE,99.56,58.642,7.7237,133.387,222.0,0.954
+Tractor,Subexpuesta,596.jpg,Original,57.517,53.117,7.2276,106.468,236.0,8.607
+Tractor,Subexpuesta,596.jpg,Ampliacion,66.361,60.657,7.1253,122.503,255.0,10.457
+Tractor,Subexpuesta,596.jpg,Ecualizacion Global,124.663,75.311,6.9343,192.136,252.0,7.109
+Tractor,Subexpuesta,596.jpg,CLAHE,92.246,63.386,7.749,183.455,240.0,4.605
+Tractor,Subexpuesta,626.jpg,Original,53.602,48.988,6.7174,37.225,159.0,7.513
+Tractor,Subexpuesta,626.jpg,Ampliacion,83.831,81.08,6.5823,60.291,255.0,14.313
+Tractor,Subexpuesta,626.jpg,Ecualizacion Global,128.658,72.722,6.5481,81.312,251.0,4.836
+Tractor,Subexpuesta,626.jpg,CLAHE,74.065,53.653,7.2927,66.776,203.0,1.009
+Tractor,Subexpuesta,632.jpg,Original,61.304,58.99,7.226,99.713,236.0,8.562
+Tractor,Subexpuesta,632.jpg,Ampliacion,65.982,64.697,7.111,109.027,255.0,13.638
+Tractor,Subexpuesta,632.jpg,Ecualizacion Global,126.882,74.149,6.944,166.072,253.0,5.815
+Tractor,Subexpuesta,632.jpg,CLAHE,94.375,64.524,7.786,165.665,240.0,2.365
+Tractor,Subexpuesta,658.jpg,Original,47.853,55.398,4.6771,30.654,165.0,52.782
+Tractor,Subexpuesta,658.jpg,Ampliacion,77.524,89.392,4.5718,47.645,255.0,54.115
+Tractor,Subexpuesta,658.jpg,Ecualizacion Global,69.505,83.672,4.5833,51.132,251.0,47.314
+Tractor,Subexpuesta,658.jpg,CLAHE,54.738,59.441,4.8581,38.064,184.0,48.222
+Tractor,Subexpuesta,718.jpg,Original,58.958,66.099,5.2044,21.151,155.0,49.396
+Tractor,Subexpuesta,718.jpg,Ampliacion,96.221,110.097,5.0904,34.613,255.0,50.146
+Tractor,Subexpuesta,718.jpg,Ecualizacion Global,133.465,68.429,5.0466,59.955,254.0,4.076
+Tractor,Subexpuesta,718.jpg,CLAHE,70.23,69.755,6.0124,31.359,182.0,3.694
+Tractor,Subexpuesta,770.jpg,Original,51.159,28.052,6.6935,24.892,122.0,1.866
+Tractor,Subexpuesta,770.jpg,Ampliacion,101.911,62.106,6.5342,53.765,255.0,6.242
+Tractor,Subexpuesta,770.jpg,Ecualizacion Global,128.98,73.496,6.6018,62.803,250.0,4.129
+Tractor,Subexpuesta,770.jpg,CLAHE,77.567,44.95,7.3349,50.986,189.0,0.108
+Tractor,Sobreexpuesta,111.jpg,Original,161.621,42.9,6.8834,88.463,210.0,0.594
+Tractor,Sobreexpuesta,111.jpg,Ampliacion,176.686,57.329,6.6888,117.59,255.0,5.045
+Tractor,Sobreexpuesta,111.jpg,Ecualizacion Global,128.891,74.397,6.5514,179.948,251.0,4.659
+Tractor,Sobreexpuesta,111.jpg,CLAHE,156.182,51.851,7.4937,147.422,232.0,0.888
+Tractor,Sobreexpuesta,113.jpg,Original,164.387,96.841,5.6626,72.44,255.0,49.78
+Tractor,Sobreexpuesta,113.jpg,Ampliacion,164.387,96.841,5.6626,72.44,255.0,49.78
+Tractor,Sobreexpuesta,113.jpg,Ecualizacion Global,142.318,95.773,5.2255,65.46,255.0,43.721
+Tractor,Sobreexpuesta,113.jpg,CLAHE,172.407,89.316,5.7784,91.755,253.0,45.467
+Tractor,Sobreexpuesta,117.jpg,Original,167.817,78.305,6.8863,76.41,232.0,19.55
+Tractor,Sobreexpuesta,117.jpg,Ampliacion,155.991,88.494,6.7961,85.472,255.0,22.391
+Tractor,Sobreexpuesta,117.jpg,Ecualizacion Global,131.896,79.176,6.6417,79.455,252.0,19.432
+Tractor,Sobreexpuesta,117.jpg,CLAHE,169.586,72.467,7.1428,104.65,239.0,19.109
+Tractor,Sobreexpuesta,158.jpg,Original,157.379,64.436,7.7039,60.888,244.0,5.087
+Tractor,Sobreexpuesta,158.jpg,Ampliacion,147.484,70.218,7.6094,65.603,255.0,6.909
+Tractor,Sobreexpuesta,158.jpg,Ecualizacion Global,127.889,74.117,7.4629,68.355,253.0,4.732
+Tractor,Sobreexpuesta,158.jpg,CLAHE,158.267,64.412,7.7358,96.202,240.0,4.042
+Tractor,Sobreexpuesta,188.jpg,Original,161.567,61.201,6.9428,50.127,222.0,0.084
+Tractor,Sobreexpuesta,188.jpg,Ampliacion,158.449,72.757,6.8052,58.494,255.0,16.284
+Tractor,Sobreexpuesta,188.jpg,Ecualizacion Global,129.363,74.577,6.6253,71.793,252.0,5.223
+Tractor,Sobreexpuesta,188.jpg,CLAHE,167.57,60.249,7.4475,84.804,224.0,0.314
+Tractor,Sobreexpuesta,194.jpg,Original,162.802,89.749,5.8827,67.329,231.0,40.654
+Tractor,Sobreexpuesta,194.jpg,Ampliacion,151.411,100.146,5.8085,74.599,255.0,44.142
+Tractor,Sobreexpuesta,194.jpg,Ecualizacion Global,140.917,86.757,5.594,77.904,252.0,5.176
+Tractor,Sobreexpuesta,194.jpg,CLAHE,170.189,83.22,6.7865,90.128,237.0,36.723
+Tractor,Sobreexpuesta,215.jpg,Original,175.302,76.222,7.4746,81.941,244.0,11.16
+Tractor,Sobreexpuesta,215.jpg,Ampliacion,169.299,81.301,7.3894,86.772,255.0,12.132
+Tractor,Sobreexpuesta,215.jpg,Ecualizacion Global,128.369,74.464,7.1114,77.017,253.0,5.879
+Tractor,Sobreexpuesta,215.jpg,CLAHE,171.174,71.281,7.6571,110.434,245.0,7.059
+Tractor,Sobreexpuesta,216.jpg,Original,155.593,88.138,5.9423,79.024,223.0,37.411
+Tractor,Sobreexpuesta,216.jpg,Ampliacion,139.521,102.183,5.8651,91.048,255.0,42.404
+Tractor,Sobreexpuesta,216.jpg,Ecualizacion Global,139.768,87.256,5.6417,101.801,252.0,32.172
+Tractor,Sobreexpuesta,216.jpg,CLAHE,164.327,83.87,6.2653,111.566,233.0,34.959
+Tractor,Sobreexpuesta,257.jpg,Original,166.572,64.779,7.6178,108.93,217.0,10.576
+Tractor,Sobreexpuesta,257.jpg,Ampliacion,147.843,77.919,7.5232,130.488,255.0,12.999
+Tractor,Sobreexpuesta,257.jpg,Ecualizacion Global,128.382,74.26,7.5049,126.636,252.0,6.845
+Tractor,Sobreexpuesta,257.jpg,CLAHE,157.007,68.2,7.7563,171.67,240.0,8.659
+Tractor,Sobreexpuesta,403.jpg,Original,159.481,79.718,6.5511,89.364,241.0,34.073
+Tractor,Sobreexpuesta,403.jpg,Ampliacion,153.092,86.048,6.428,95.699,255.0,38.075
+Tractor,Sobreexpuesta,403.jpg,Ecualizacion Global,132.592,79.164,6.2483,96.736,251.0,5.559
+Tractor,Sobreexpuesta,403.jpg,CLAHE,171.823,76.319,7.1855,145.769,243.0,23.572
+Tractor,Sobreexpuesta,465.jpg,Original,158.218,70.142,7.4222,92.366,233.0,13.921
+Tractor,Sobreexpuesta,465.jpg,Ampliacion,145.094,79.15,7.3304,103.367,255.0,16.261
+Tractor,Sobreexpuesta,465.jpg,Ecualizacion Global,129.361,75.735,7.1983,106.382,252.0,12.36
+Tractor,Sobreexpuesta,465.jpg,CLAHE,158.139,68.971,7.5458,152.338,241.0,12.732
+Tractor,Sobreexpuesta,477.jpg,Original,176.018,90.613,5.5305,94.471,248.0,47.884
+Tractor,Sobreexpuesta,477.jpg,Ampliacion,171.94,94.993,5.4544,98.363,255.0,50.514
+Tractor,Sobreexpuesta,477.jpg,Ecualizacion Global,148.98,94.725,5.1009,86.933,253.0,43.541
+Tractor,Sobreexpuesta,477.jpg,CLAHE,183.27,83.453,5.6117,116.378,246.0,45.628
+Tractor,Sobreexpuesta,482.jpg,Original,193.479,85.179,4.366,61.496,232.0,60.974
+Tractor,Sobreexpuesta,482.jpg,Ampliacion,185.227,96.339,4.2728,68.724,255.0,64.017
+Tractor,Sobreexpuesta,482.jpg,Ecualizacion Global,164.942,100.268,3.9948,74.079,252.0,55.93
+Tractor,Sobreexpuesta,482.jpg,CLAHE,199.503,79.486,4.5264,81.121,236.0,59.25
+Tractor,Sobreexpuesta,493.jpg,Original,189.425,69.227,7.0566,94.083,236.0,1.862
+Tractor,Sobreexpuesta,493.jpg,Ampliacion,187.959,76.98,6.9103,103.822,255.0,8.716
+Tractor,Sobreexpuesta,493.jpg,Ecualizacion Global,128.888,74.474,6.7176,190.101,250.0,4.144
+Tractor,Sobreexpuesta,493.jpg,CLAHE,169.529,63.627,7.6518,157.599,235.0,1.859
+Tractor,Sobreexpuesta,554.jpg,Original,155.849,88.313,5.4599,75.046,227.0,0.565
+Tractor,Sobreexpuesta,554.jpg,Ampliacion,155.44,102.567,5.2881,85.72,255.0,49.915
+Tractor,Sobreexpuesta,554.jpg,Ecualizacion Global,148.135,91.22,5.0937,82.959,250.0,4.265
+Tractor,Sobreexpuesta,554.jpg,CLAHE,163.12,80.292,6.9427,96.2,232.0,0.752
+Tractor,Sobreexpuesta,598.jpg,Original,182.158,51.906,7.2851,71.378,231.0,4.597
+Tractor,Sobreexpuesta,598.jpg,Ampliacion,171.526,59.269,7.1626,81.125,255.0,7.065
+Tractor,Sobreexpuesta,598.jpg,Ecualizacion Global,128.569,74.07,7.0134,130.348,253.0,4.552
+Tractor,Sobreexpuesta,598.jpg,CLAHE,169.086,54.895,7.602,119.634,235.0,3.362
+Tractor,Sobreexpuesta,612.jpg,Original,168.41,75.451,7.1179,64.628,236.0,0.995
+Tractor,Sobreexpuesta,612.jpg,Ampliacion,172.297,83.947,6.9626,71.015,255.0,22.006
+Tractor,Sobreexpuesta,612.jpg,Ecualizacion Global,128.615,75.063,6.7535,79.268,252.0,5.597
+Tractor,Sobreexpuesta,612.jpg,CLAHE,172.057,67.449,7.4694,101.238,234.0,0.894
+Tractor,Sobreexpuesta,649.jpg,Original,163.001,71.93,6.8576,95.985,211.0,24.043
+Tractor,Sobreexpuesta,649.jpg,Ampliacion,141.907,88.15,6.7874,117.147,255.0,27.84
+Tractor,Sobreexpuesta,649.jpg,Ecualizacion Global,133.004,80.53,6.6806,108.724,252.0,22.089
+Tractor,Sobreexpuesta,649.jpg,CLAHE,159.819,76.115,7.028,137.453,235.0,22.124
+Tractor,Sobreexpuesta,713.jpg,Original,160.252,66.606,7.4314,105.063,236.0,1.363
+Tractor,Sobreexpuesta,713.jpg,Ampliacion,168.69,74.957,7.2737,117.057,255.0,7.124
+Tractor,Sobreexpuesta,713.jpg,Ecualizacion Global,128.005,74.524,7.0638,127.755,252.0,5.087
+Tractor,Sobreexpuesta,713.jpg,CLAHE,158.429,62.881,7.6095,147.797,242.0,1.82
+Tractor,Sobreexpuesta,781.jpg,Original,165.597,90.035,6.0255,107.229,247.0,40.526
+Tractor,Sobreexpuesta,781.jpg,Ampliacion,160.221,95.137,5.9448,112.494,255.0,42.747
+Tractor,Sobreexpuesta,781.jpg,Ecualizacion Global,142.644,90.637,5.6264,103.459,253.0,37.016
+Tractor,Sobreexpuesta,781.jpg,CLAHE,173.56,83.618,6.0899,137.552,247.0,38.962
+Tractor,Bajo contraste,035.jpg,Original,81.809,38.833,7.1555,77.442,152.0,0.0
+Tractor,Bajo contraste,035.jpg,Ampliacion,101.923,69.038,6.9923,136.744,255.0,6.465
+Tractor,Bajo contraste,035.jpg,Ecualizacion Global,128.448,73.408,7.045,147.63,250.0,4.242
+Tractor,Bajo contraste,035.jpg,CLAHE,109.381,57.665,7.7662,148.855,219.0,0.174
+Tractor,Bajo contraste,038.jpg,Original,96.443,41.263,7.2745,85.995,196.0,0.018
+Tractor,Bajo contraste,038.jpg,Ampliacion,110.344,57.1,7.1007,117.998,255.0,6.41
+Tractor,Bajo contraste,038.jpg,Ecualizacion Global,128.505,73.697,7.0744,153.157,249.0,3.897
+Tractor,Bajo contraste,038.jpg,CLAHE,118.65,53.631,7.7143,163.554,226.0,0.349
+Tractor,Bajo contraste,080.jpg,Original,135.689,41.326,6.9187,77.717,221.0,0.931
+Tractor,Bajo contraste,080.jpg,Ampliacion,159.352,55.6,6.7173,104.781,255.0,4.477
+Tractor,Bajo contraste,080.jpg,Ecualizacion Global,128.747,74.6,6.6545,131.571,251.0,4.735
+Tractor,Bajo contraste,080.jpg,CLAHE,145.57,50.598,7.3202,132.919,232.0,0.931
+Tractor,Bajo contraste,100.jpg,Original,138.549,31.887,6.7761,82.052,172.0,0.075
+Tractor,Bajo contraste,100.jpg,Ampliacion,167.482,51.299,6.5698,132.206,255.0,4.578
+Tractor,Bajo contraste,100.jpg,Ecualizacion Global,129.135,73.893,6.5093,213.448,249.0,4.413
+Tractor,Bajo contraste,100.jpg,CLAHE,143.061,44.304,7.4445,160.647,220.0,0.462
+Tractor,Bajo contraste,156.jpg,Original,131.711,39.636,7.3225,112.694,173.0,0.208
+Tractor,Bajo contraste,156.jpg,Ampliacion,118.935,63.436,7.1248,179.84,255.0,5.17
+Tractor,Bajo contraste,156.jpg,Ecualizacion Global,128.377,73.53,7.1935,208.63,250.0,4.355
+Tractor,Bajo contraste,156.jpg,CLAHE,134.663,60.054,7.8543,202.549,230.0,0.865
+Tractor,Bajo contraste,266.jpg,Original,112.492,41.0,7.1334,87.127,193.0,0.833
+Tractor,Bajo contraste,266.jpg,Ampliacion,79.654,57.997,6.971,123.126,255.0,6.061
+Tractor,Bajo contraste,266.jpg,Ecualizacion Global,128.645,73.328,6.906,162.661,250.0,4.185
+Tractor,Bajo contraste,266.jpg,CLAHE,120.112,53.389,7.6839,151.396,221.0,0.935
+Tractor,Bajo contraste,434.jpg,Original,72.997,39.947,7.1658,118.587,184.0,0.83
+Tractor,Bajo contraste,434.jpg,Ampliacion,90.088,57.447,6.9806,172.331,255.0,6.293
+Tractor,Bajo contraste,434.jpg,Ecualizacion Global,128.223,73.623,6.9556,248.467,251.0,4.924
+Tractor,Bajo contraste,434.jpg,CLAHE,111.346,56.742,7.7917,215.672,227.0,0.922
+Tractor,Bajo contraste,480.jpg,Original,100.21,34.716,7.0604,84.67,184.0,0.291
+Tractor,Bajo contraste,480.jpg,Ampliacion,103.695,56.249,6.8514,140.727,255.0,5.318
+Tractor,Bajo contraste,480.jpg,Ecualizacion Global,128.62,73.528,6.8788,186.857,249.0,4.32
+Tractor,Bajo contraste,480.jpg,CLAHE,120.319,52.123,7.702,163.75,221.0,0.398
+Tractor,Bajo contraste,519.jpg,Original,107.507,40.146,6.988,67.901,156.0,0.018
+Tractor,Bajo contraste,519.jpg,Ampliacion,155.452,69.034,6.8149,114.689,255.0,6.105
+Tractor,Bajo contraste,519.jpg,Ecualizacion Global,128.839,74.035,6.8332,153.436,250.0,4.5
+Tractor,Bajo contraste,519.jpg,CLAHE,124.103,50.145,7.6187,134.912,210.0,0.104
+Tractor,Bajo contraste,564.jpg,Original,78.738,39.191,7.2442,113.46,193.0,0.912
+Tractor,Bajo contraste,564.jpg,Ampliacion,104.362,58.4,7.044,171.13,255.0,5.382
+Tractor,Bajo contraste,564.jpg,Ecualizacion Global,128.122,73.772,7.0592,218.621,250.0,4.614
+Tractor,Bajo contraste,564.jpg,CLAHE,113.878,57.135,7.8143,211.149,232.0,1.056
+Tractor,Bajo contraste,624.jpg,Original,87.625,41.53,7.3529,101.895,189.0,0.314
+Tractor,Bajo contraste,624.jpg,Ampliacion,103.087,60.263,7.1575,147.317,255.0,5.656
+Tractor,Bajo contraste,624.jpg,Ecualizacion Global,128.277,73.636,7.1582,181.396,250.0,4.388
+Tractor,Bajo contraste,624.jpg,CLAHE,113.708,56.901,7.8031,177.897,235.0,0.931
+Tractor,Bajo contraste,629.jpg,Original,113.211,30.676,6.9026,70.39,151.0,0.0
+Tractor,Bajo contraste,629.jpg,Ampliacion,152.297,56.839,6.7045,129.883,255.0,4.752
+Tractor,Bajo contraste,629.jpg,Ecualizacion Global,128.809,73.84,6.7225,173.903,250.0,4.237
+Tractor,Bajo contraste,629.jpg,CLAHE,128.755,45.13,7.5203,149.144,205.0,0.073
+Tractor,Bajo contraste,647.jpg,Original,95.632,34.084,6.9632,98.061,207.0,0.511
+Tractor,Bajo contraste,647.jpg,Ampliacion,104.32,48.107,6.7657,143.561,255.0,4.651
+Tractor,Bajo contraste,647.jpg,Ecualizacion Global,128.511,73.736,6.7136,248.324,250.0,4.533
+Tractor,Bajo contraste,647.jpg,CLAHE,121.557,54.354,7.7573,187.108,230.0,0.717
+Tractor,Bajo contraste,688.jpg,Original,71.626,35.124,7.1286,103.716,161.65,1.778
+Tractor,Bajo contraste,688.jpg,Ampliacion,114.573,60.19,6.9695,179.027,255.0,5.174
+Tractor,Bajo contraste,688.jpg,Ecualizacion Global,127.5,74.139,6.9952,223.728,251.65,5.048
+Tractor,Bajo contraste,688.jpg,CLAHE,114.99,59.938,7.857,198.628,238.0,1.668
+Tractor,Bajo contraste,699.jpg,Original,125.475,24.442,6.336,36.048,126.0,0.008
+Tractor,Bajo contraste,699.jpg,Ampliacion,121.682,58.134,6.1344,85.442,255.0,5.379
+Tractor,Bajo contraste,699.jpg,Ecualizacion Global,129.616,74.388,6.2039,113.377,249.0,4.137
+Tractor,Bajo contraste,699.jpg,CLAHE,131.136,34.063,7.0925,83.112,171.0,0.032
+Tractor,Bajo contraste,728.jpg,Original,122.346,37.056,7.2328,78.983,164.0,0.05
+Tractor,Bajo contraste,728.jpg,Ampliacion,128.35,63.036,7.0271,132.399,255.0,5.585
+Tractor,Bajo contraste,728.jpg,Ecualizacion Global,128.456,73.687,7.0833,151.641,250.0,4.221
+Tractor,Bajo contraste,728.jpg,CLAHE,129.511,55.192,7.772,144.699,222.0,0.409
+Tractor,Bajo contraste,732.jpg,Original,78.824,39.74,7.222,107.014,197.0,0.766
+Tractor,Bajo contraste,732.jpg,Ampliacion,92.928,54.943,7.0284,149.964,255.0,5.342
+Tractor,Bajo contraste,732.jpg,Ecualizacion Global,128.259,73.617,7.0035,212.233,250.0,4.298
+Tractor,Bajo contraste,732.jpg,CLAHE,112.401,56.579,7.7961,188.621,236.0,1.056
+Tractor,Bajo contraste,733.jpg,Original,85.232,37.737,7.2172,95.523,189.0,0.606
+Tractor,Bajo contraste,733.jpg,Ampliacion,108.758,56.073,7.0184,142.688,255.0,4.919
+Tractor,Bajo contraste,733.jpg,Ecualizacion Global,128.259,73.791,7.0201,185.366,251.0,4.445
+Tractor,Bajo contraste,733.jpg,CLAHE,113.948,51.683,7.6996,173.267,231.0,0.887
+Tractor,Bajo contraste,742.jpg,Original,113.75,34.4,6.6421,34.594,109.0,0.0
+Tractor,Bajo contraste,742.jpg,Ampliacion,110.186,84.522,6.4823,82.453,255.0,8.286
+Tractor,Bajo contraste,742.jpg,Ecualizacion Global,129.046,73.03,6.6053,92.9,250.0,4.181
+Tractor,Bajo contraste,742.jpg,CLAHE,119.239,38.72,7.1931,82.735,152.0,0.0
+Tractor,Bajo contraste,745.jpg,Original,116.768,41.921,7.3409,97.5,210.0,0.934
+Tractor,Bajo contraste,745.jpg,Ampliacion,101.156,56.72,7.1602,133.049,255.0,5.275
+Tractor,Bajo contraste,745.jpg,Ecualizacion Global,128.356,73.501,7.1346,177.84,249.0,4.288
+Tractor,Bajo contraste,745.jpg,CLAHE,126.104,56.609,7.7953,175.79,231.0,1.028

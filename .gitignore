@@ -1,0 +1,10 @@
+﻿# Archivos comprimidos y datos crudos
+*.zip
+tractor_raw/
+
+# Entornos virtuales y cache de Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
