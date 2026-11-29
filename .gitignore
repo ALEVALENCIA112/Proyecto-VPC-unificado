@@ -7,6 +7,7 @@ __pycache__/
 # Datos e imágenes locales
 data/
 resultados/challenge_1/
+resultados/challenge_3/clahe/
 
 # Archivos temporales
 .DS_Store
