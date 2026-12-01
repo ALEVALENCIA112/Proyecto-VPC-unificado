@@ -6,9 +6,20 @@
 
 ---
 
-## 1. Integración con el Pipeline Oficial y Google Colab
+## 1. Arquitectura Modular e Integración con Google Colab
 
-El script [`challenge_3_integrado.py`](challenge_3_integrado.py) se conecta directamente con la salida del **Challenge 1**:
+El Challenge 3 está organizado en módulos independientes según su responsabilidad (siguiendo la estructura de `src/challenge_1/`):
+
+| Archivo | Responsabilidad |
+| :--- | :--- |
+| [`cargar_dataset.py`](cargar_dataset.py) | Detecta la fuente de las 200 imágenes oficiales (grises de Challenge 1 o `data/dataset_final/`) y clasifica su iluminación. |
+| [`ecualizacion.py`](ecualizacion.py) | Implementa las 4 técnicas: Original, Ampliación lineal (`2%–98%`), `cv2.equalizeHist` y `CLAHE (2.0, 8×8)`. |
+| [`metricas_ecualizacion.py`](metricas_ecualizacion.py) | Calcula brillo, contraste, entropía de Shannon, gradiente Sobel, rango dinámico, saturación y tablas CSV. |
+| [`sensibilidad_clahe.py`](sensibilidad_clahe.py) | Ejecuta la búsqueda en rejilla de 12 configuraciones (`clipLimit × tileGridSize`) sobre las 200 imágenes. |
+| [`graficas_ecualizacion.py`](graficas_ecualizacion.py) | Genera las 5 gráficas PNG (`01` a `05`) con `plt.subplot()`. |
+| [`challenge_3_integrado.py`](challenge_3_integrado.py) | Orquestador principal que conecta todos los módulos para ejecutarse con un solo comando en Google Colab. |
+
+Flujo al ejecutar [`challenge_3_integrado.py`](challenge_3_integrado.py):
 
 1. Lee automáticamente las **200 imágenes en escala de grises** generadas por Challenge 1 en `resultados/challenge_1/integrado/grises/<clase>/*.png` (o, como respaldo, directamente desde `data/dataset_final/<clase>/*.jpg`).
 2. Clasifica la condición de iluminación de cada imagen con los umbrales del grupo (`media < 70` → Subexpuesta, `media > 150` → Sobreexpuesta, `desviación < 50` → Bajo contraste, resto → Normal):
