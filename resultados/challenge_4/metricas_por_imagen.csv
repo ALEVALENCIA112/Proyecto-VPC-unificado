@@ -1,0 +1,801 @@
+clase,nombre_clase,archivo,tecnica,tiempo_ms,umbral_aplicado,porcentaje_blanco,separabilidad_otsu,num_contornos,densidad_contornos_10k,area_media_contornos
+school_bus,Bus,bus_001.png,Manual (T=127),0.9954,127.0,29.84,0.5936,1053,160.675,1123.7
+school_bus,Bus,bus_001.png,Otsu Estandar,0.3233,95.0,51.67,0.6928,476,72.632,4381.1
+school_bus,Bus,bus_001.png,Otsu + Gaussiano,11.6935,93.0,54.67,0.5456,62,9.46,6662.3
+school_bus,Bus,bus_001.png,Otsu + CLAHE,0.0606,125.0,48.78,0.582,622,94.91,3046.7
+school_bus,Bus,bus_002.png,Manual (T=127),0.0204,127.0,36.93,0.5545,354,54.016,1186.8
+school_bus,Bus,bus_002.png,Otsu Estandar,0.0279,100.0,64.81,0.6831,71,10.834,17585.7
+school_bus,Bus,bus_002.png,Otsu + Gaussiano,0.1258,99.0,68.21,0.6091,14,2.136,13406.5
+school_bus,Bus,bus_002.png,Otsu + CLAHE,0.0324,123.0,55.8,0.6207,169,25.787,3167.4
+school_bus,Bus,bus_003.png,Manual (T=127),0.0128,127.0,59.12,0.7159,12,1.831,16470.2
+school_bus,Bus,bus_003.png,Otsu Estandar,0.0294,109.0,66.95,0.7475,9,1.373,13010.9
+school_bus,Bus,bus_003.png,Otsu + Gaussiano,0.1395,110.0,66.44,0.7449,7,1.068,12895.6
+school_bus,Bus,bus_003.png,Otsu + CLAHE,0.0323,118.0,68.03,0.6745,1,0.153,63794.0
+school_bus,Bus,bus_004.png,Manual (T=127),0.0107,127.0,69.81,0.4893,237,36.163,4913.4
+school_bus,Bus,bus_004.png,Otsu Estandar,0.0279,120.0,74.63,0.4948,183,27.924,6371.0
+school_bus,Bus,bus_004.png,Otsu + Gaussiano,0.1211,182.0,6.9,0.3975,11,1.678,4187.5
+school_bus,Bus,bus_004.png,Otsu + CLAHE,0.0328,127.0,67.27,0.4512,210,32.043,5006.9
+school_bus,Bus,bus_005.png,Manual (T=127),0.0113,127.0,7.44,0.3193,314,47.913,269.7
+school_bus,Bus,bus_005.png,Otsu Estandar,0.0258,92.0,42.84,0.6607,308,46.997,2096.6
+school_bus,Bus,bus_005.png,Otsu + Gaussiano,0.1244,91.0,43.81,0.624,62,9.46,1847.2
+school_bus,Bus,bus_005.png,Otsu + CLAHE,0.0328,109.0,49.91,0.5503,403,61.493,1232.7
+school_bus,Bus,bus_006.png,Manual (T=127),0.0123,127.0,38.24,0.5793,1491,227.509,1045.9
+school_bus,Bus,bus_006.png,Otsu Estandar,0.0257,108.0,56.05,0.6131,714,108.948,1478.1
+school_bus,Bus,bus_006.png,Otsu + Gaussiano,0.1508,113.0,49.42,0.44,197,30.06,1219.2
+school_bus,Bus,bus_006.png,Otsu + CLAHE,0.0322,128.0,50.49,0.5078,478,72.937,1966.9
+school_bus,Bus,bus_007.png,Manual (T=127),0.0125,127.0,39.2,0.6822,74,11.292,1880.7
+school_bus,Bus,bus_007.png,Otsu Estandar,0.0285,124.0,41.65,0.683,79,12.054,1873.9
+school_bus,Bus,bus_007.png,Otsu + Gaussiano,0.1359,123.0,42.81,0.667,43,6.561,1801.6
+school_bus,Bus,bus_007.png,Otsu + CLAHE,0.0331,122.0,48.19,0.5953,135,20.599,1816.2
+school_bus,Bus,bus_008.png,Manual (T=127),0.0167,127.0,31.76,0.6538,40,6.104,1206.2
+school_bus,Bus,bus_008.png,Otsu Estandar,0.0303,120.0,35.73,0.658,42,6.409,1503.8
+school_bus,Bus,bus_008.png,Otsu + Gaussiano,0.1655,120.0,35.64,0.6537,32,4.883,1327.3
+school_bus,Bus,bus_008.png,Otsu + CLAHE,0.0345,131.0,39.67,0.599,65,9.918,1150.7
+school_bus,Bus,bus_009.png,Manual (T=127),0.0107,127.0,26.83,0.6264,179,27.313,660.6
+school_bus,Bus,bus_009.png,Otsu Estandar,0.0276,109.0,39.58,0.6702,137,20.905,1433.0
+school_bus,Bus,bus_009.png,Otsu + Gaussiano,0.1601,108.0,39.91,0.638,40,6.104,1800.6
+school_bus,Bus,bus_009.png,Otsu + CLAHE,0.0482,119.0,43.57,0.501,188,28.687,1040.8
+school_bus,Bus,bus_010.png,Manual (T=127),0.0212,127.0,25.78,0.6061,878,133.972,284.2
+school_bus,Bus,bus_010.png,Otsu Estandar,0.0263,106.0,41.48,0.6418,811,123.749,896.7
+school_bus,Bus,bus_010.png,Otsu + Gaussiano,0.1266,103.0,43.68,0.5024,146,22.278,965.3
+school_bus,Bus,bus_010.png,Otsu + CLAHE,0.032,126.0,47.89,0.5875,497,75.836,1501.6
+school_bus,Bus,bus_011.png,Manual (T=127),0.012,127.0,59.57,0.6758,121,18.463,5586.2
+school_bus,Bus,bus_011.png,Otsu Estandar,0.0387,120.0,63.58,0.6826,140,21.362,3714.3
+school_bus,Bus,bus_011.png,Otsu + Gaussiano,0.1449,121.0,62.68,0.6576,33,5.035,5073.0
+school_bus,Bus,bus_011.png,Otsu + CLAHE,0.033,124.0,67.1,0.5979,135,20.599,3155.6
+school_bus,Bus,bus_012.png,Manual (T=127),0.0109,127.0,28.77,0.6811,268,40.894,975.7
+school_bus,Bus,bus_012.png,Otsu Estandar,0.0254,100.0,39.65,0.739,184,28.076,1354.4
+school_bus,Bus,bus_012.png,Otsu + Gaussiano,0.1232,96.0,43.84,0.6988,54,8.24,1642.2
+school_bus,Bus,bus_012.png,Otsu + CLAHE,0.032,120.0,44.81,0.6239,259,39.52,859.6
+school_bus,Bus,bus_013.png,Manual (T=127),0.0178,127.0,31.41,0.6569,285,43.488,812.9
+school_bus,Bus,bus_013.png,Otsu Estandar,0.0294,124.0,33.51,0.6577,267,40.741,831.4
+school_bus,Bus,bus_013.png,Otsu + Gaussiano,0.1826,124.0,32.08,0.6102,70,10.681,816.6
+school_bus,Bus,bus_013.png,Otsu + CLAHE,0.0486,122.0,51.1,0.5237,158,24.109,3718.9
+school_bus,Bus,bus_014.png,Manual (T=127),0.0106,127.0,69.5,0.6758,114,17.395,7012.6
+school_bus,Bus,bus_014.png,Otsu Estandar,0.0262,139.0,55.96,0.7011,235,35.858,2791.5
+school_bus,Bus,bus_014.png,Otsu + Gaussiano,0.1324,141.0,54.0,0.6484,51,7.782,2090.3
+school_bus,Bus,bus_014.png,Otsu + CLAHE,0.0324,131.0,66.5,0.6234,206,31.433,3895.8
+school_bus,Bus,bus_015.png,Manual (T=127),0.0112,127.0,53.55,0.7711,46,7.019,3724.2
+school_bus,Bus,bus_015.png,Otsu Estandar,0.0272,131.0,52.04,0.7725,54,8.24,4011.7
+school_bus,Bus,bus_015.png,Otsu + Gaussiano,0.1698,131.0,52.34,0.7439,13,1.984,4583.3
+school_bus,Bus,bus_015.png,Otsu + CLAHE,0.0521,137.0,49.04,0.6783,82,12.512,3515.4
+school_bus,Bus,bus_016.png,Manual (T=127),0.0123,127.0,15.86,0.4483,49,7.477,1598.3
+school_bus,Bus,bus_016.png,Otsu Estandar,0.0334,92.0,47.17,0.6303,77,11.749,3683.6
+school_bus,Bus,bus_016.png,Otsu + Gaussiano,0.1779,92.0,46.8,0.6193,23,3.51,2954.4
+school_bus,Bus,bus_016.png,Otsu + CLAHE,0.0499,104.0,50.19,0.5503,101,15.411,3913.0
+school_bus,Bus,bus_017.png,Manual (T=127),0.01,127.0,26.31,0.5577,381,58.136,700.8
+school_bus,Bus,bus_017.png,Otsu Estandar,0.0268,99.0,52.38,0.6139,116,17.7,3572.8
+school_bus,Bus,bus_017.png,Otsu + Gaussiano,0.1336,98.0,53.98,0.5739,28,4.272,3368.9
+school_bus,Bus,bus_017.png,Otsu + CLAHE,0.0319,120.0,53.17,0.5539,210,32.043,3030.0
+school_bus,Bus,bus_018.png,Manual (T=127),0.0159,127.0,22.14,0.6332,325,49.591,627.7
+school_bus,Bus,bus_018.png,Otsu Estandar,0.029,80.0,44.3,0.7609,277,42.267,1325.7
+school_bus,Bus,bus_018.png,Otsu + Gaussiano,0.1443,77.0,46.48,0.6845,61,9.308,1853.5
+school_bus,Bus,bus_018.png,Otsu + CLAHE,0.0337,111.0,43.3,0.6782,253,38.605,1226.6
+school_bus,Bus,bus_019.png,Manual (T=127),0.0127,127.0,20.62,0.8809,131,19.989,522.0
+school_bus,Bus,bus_019.png,Otsu Estandar,0.034,106.0,22.62,0.8896,129,19.684,564.1
+school_bus,Bus,bus_019.png,Otsu + Gaussiano,0.1823,94.0,24.6,0.8203,43,6.561,868.4
+school_bus,Bus,bus_019.png,Otsu + CLAHE,0.0553,106.0,26.07,0.852,164,25.024,745.5
+school_bus,Bus,bus_020.png,Manual (T=127),0.0099,127.0,7.62,0.2426,226,34.485,861.1
+school_bus,Bus,bus_020.png,Otsu Estandar,0.029,76.0,41.65,0.7442,269,41.046,2057.0
+school_bus,Bus,bus_020.png,Otsu + Gaussiano,0.1685,77.0,39.8,0.7066,31,4.73,2739.1
+school_bus,Bus,bus_020.png,Otsu + CLAHE,0.0497,90.0,58.32,0.6637,137,20.905,2774.0
+school_bus,Bus,bus_021.png,Manual (T=127),0.0147,127.0,12.24,0.584,311,47.455,222.4
+school_bus,Bus,bus_021.png,Otsu Estandar,0.0278,96.0,20.32,0.636,521,79.498,285.2
+school_bus,Bus,bus_021.png,Otsu + Gaussiano,0.1413,87.0,24.28,0.5495,86,13.123,438.7
+school_bus,Bus,bus_021.png,Otsu + CLAHE,0.0332,112.0,42.31,0.5507,407,62.103,1044.7
+school_bus,Bus,bus_022.png,Manual (T=127),0.0159,127.0,7.6,0.3364,463,70.648,302.4
+school_bus,Bus,bus_022.png,Otsu Estandar,0.04,71.0,36.24,0.7883,321,48.981,2186.2
+school_bus,Bus,bus_022.png,Otsu + Gaussiano,0.1691,72.0,34.75,0.7415,43,6.561,2415.2
+school_bus,Bus,bus_022.png,Otsu + CLAHE,0.049,99.0,40.86,0.6849,543,82.855,1316.4
+school_bus,Bus,bus_023.png,Manual (T=127),0.0251,127.0,23.42,0.7236,236,36.011,754.9
+school_bus,Bus,bus_023.png,Otsu Estandar,0.0389,82.0,34.9,0.8243,168,25.635,1003.9
+school_bus,Bus,bus_023.png,Otsu + Gaussiano,0.1572,81.0,34.54,0.7736,37,5.646,1230.7
+school_bus,Bus,bus_023.png,Otsu + CLAHE,0.041,96.0,38.43,0.787,137,20.905,1381.3
+school_bus,Bus,bus_024.png,Manual (T=127),0.0121,127.0,21.45,0.6923,482,73.547,525.2
+school_bus,Bus,bus_024.png,Otsu Estandar,0.0293,91.0,33.91,0.7489,406,61.951,1012.2
+school_bus,Bus,bus_024.png,Otsu + Gaussiano,0.1485,86.0,36.0,0.6695,72,10.986,1801.8
+school_bus,Bus,bus_024.png,Otsu + CLAHE,0.0333,106.0,44.41,0.6634,340,51.88,2796.9
+school_bus,Bus,bus_025.png,Manual (T=127),0.0114,127.0,7.64,0.4202,188,28.687,549.4
+school_bus,Bus,bus_025.png,Otsu Estandar,0.0266,59.0,37.0,0.6586,220,33.569,2923.5
+school_bus,Bus,bus_025.png,Otsu + Gaussiano,0.1428,48.0,51.92,0.6176,17,2.594,4380.8
+school_bus,Bus,bus_025.png,Otsu + CLAHE,0.0335,79.0,50.18,0.6276,285,43.488,3720.2
+school_bus,Bus,bus_026.png,Manual (T=127),0.0182,127.0,6.11,0.4025,86,13.123,181.3
+school_bus,Bus,bus_026.png,Otsu Estandar,0.0301,79.0,30.38,0.6393,107,16.327,1578.8
+school_bus,Bus,bus_026.png,Otsu + Gaussiano,0.1845,78.0,31.23,0.6221,19,2.899,1796.7
+school_bus,Bus,bus_026.png,Otsu + CLAHE,0.0503,110.0,30.73,0.5895,147,22.43,2211.1
+school_bus,Bus,bus_027.png,Manual (T=127),0.0232,127.0,9.29,0.4445,172,26.245,341.5
+school_bus,Bus,bus_027.png,Otsu Estandar,0.0285,78.0,35.11,0.6861,197,30.06,1524.6
+school_bus,Bus,bus_027.png,Otsu + Gaussiano,0.1422,79.0,32.9,0.6431,55,8.392,1542.1
+school_bus,Bus,bus_027.png,Otsu + CLAHE,0.0406,108.0,40.72,0.625,197,30.06,1694.6
+school_bus,Bus,bus_028.png,Manual (T=127),0.013,127.0,0.13,0.0367,35,5.341,0.0
+school_bus,Bus,bus_028.png,Otsu Estandar,0.0315,39.0,17.37,0.7443,113,17.242,2152.3
+school_bus,Bus,bus_028.png,Otsu + Gaussiano,0.1698,38.0,16.93,0.7037,39,5.951,1381.1
+school_bus,Bus,bus_028.png,Otsu + CLAHE,0.0519,77.0,18.73,0.736,107,16.327,2265.9
+school_bus,Bus,bus_029.png,Manual (T=127),0.0127,127.0,1.36,0.206,70,10.681,59.0
+school_bus,Bus,bus_029.png,Otsu Estandar,0.0284,56.0,50.35,0.5722,174,26.55,3016.3
+school_bus,Bus,bus_029.png,Otsu + Gaussiano,0.1483,57.0,47.87,0.5391,38,5.798,2538.6
+school_bus,Bus,bus_029.png,Otsu + CLAHE,0.0323,94.0,44.13,0.4458,194,29.602,2201.0
+school_bus,Bus,bus_030.png,Manual (T=127),0.0126,127.0,13.08,0.7127,223,34.027,1009.6
+school_bus,Bus,bus_030.png,Otsu Estandar,0.0277,121.0,14.0,0.7136,305,46.539,1047.7
+school_bus,Bus,bus_030.png,Otsu + Gaussiano,0.14,92.0,26.21,0.6457,21,3.204,5938.3
+school_bus,Bus,bus_030.png,Otsu + CLAHE,0.033,110.0,32.66,0.6308,369,56.305,3931.8
+school_bus,Bus,bus_031.png,Manual (T=127),0.0114,127.0,9.9,0.4027,471,71.869,220.7
+school_bus,Bus,bus_031.png,Otsu Estandar,0.0361,74.0,38.8,0.7106,374,57.068,1483.2
+school_bus,Bus,bus_031.png,Otsu + Gaussiano,0.1579,72.0,39.49,0.6318,81,12.36,1410.8
+school_bus,Bus,bus_031.png,Otsu + CLAHE,0.0495,111.0,43.97,0.6701,340,51.88,1289.0
+school_bus,Bus,bus_032.png,Manual (T=127),0.0176,127.0,8.16,0.3842,173,26.398,461.6
+school_bus,Bus,bus_032.png,Otsu Estandar,0.0327,72.0,32.63,0.7885,140,21.362,1317.1
+school_bus,Bus,bus_032.png,Otsu + Gaussiano,0.1612,72.0,31.06,0.7527,44,6.714,1301.4
+school_bus,Bus,bus_032.png,Otsu + CLAHE,0.0346,101.0,37.9,0.7434,128,19.531,1706.0
+school_bus,Bus,bus_033.png,Manual (T=127),0.0104,127.0,17.48,0.5519,240,36.621,1221.6
+school_bus,Bus,bus_033.png,Otsu Estandar,0.0265,68.0,52.69,0.7059,76,11.597,6026.6
+school_bus,Bus,bus_033.png,Otsu + Gaussiano,0.1576,65.0,56.02,0.6722,17,2.594,7389.6
+school_bus,Bus,bus_033.png,Otsu + CLAHE,0.0493,92.0,49.15,0.6346,235,35.858,2607.0
+school_bus,Bus,bus_034.png,Manual (T=127),0.0173,127.0,70.77,0.7911,99,15.106,7003.9
+school_bus,Bus,bus_034.png,Otsu Estandar,0.0292,150.0,65.99,0.812,137,20.905,5088.5
+school_bus,Bus,bus_034.png,Otsu + Gaussiano,0.1832,154.0,64.14,0.7649,20,3.052,7252.8
+school_bus,Bus,bus_034.png,Otsu + CLAHE,0.052,146.0,63.89,0.7312,114,17.395,5318.1
+school_bus,Bus,bus_035.png,Manual (T=127),0.0111,127.0,56.08,0.7219,359,54.779,3489.0
+school_bus,Bus,bus_035.png,Otsu Estandar,0.0299,154.0,46.65,0.7522,170,25.94,4313.5
+school_bus,Bus,bus_035.png,Otsu + Gaussiano,0.1347,154.0,46.29,0.7371,22,3.357,4328.0
+school_bus,Bus,bus_035.png,Otsu + CLAHE,0.0328,154.0,54.59,0.6299,433,66.071,1692.5
+school_bus,Bus,bus_036.png,Manual (T=127),0.0168,127.0,76.15,0.6312,86,13.123,61320.0
+school_bus,Bus,bus_036.png,Otsu Estandar,0.0247,151.0,63.85,0.6648,274,41.809,10493.3
+school_bus,Bus,bus_036.png,Otsu + Gaussiano,0.1186,162.0,52.64,0.5044,72,10.986,3270.5
+school_bus,Bus,bus_036.png,Otsu + CLAHE,0.0309,139.0,57.04,0.5964,225,34.332,13249.9
+school_bus,Bus,bus_037.png,Manual (T=127),0.019,127.0,77.09,0.7983,58,8.85,12973.1
+school_bus,Bus,bus_037.png,Otsu Estandar,0.0333,129.0,76.83,0.7985,60,9.155,12954.0
+school_bus,Bus,bus_037.png,Otsu + Gaussiano,0.1598,134.0,75.78,0.7452,14,2.136,10205.3
+school_bus,Bus,bus_037.png,Otsu + CLAHE,0.0344,138.0,72.77,0.7432,100,15.259,6817.2
+school_bus,Bus,bus_038.png,Manual (T=127),0.0104,127.0,55.34,0.7705,151,23.041,3873.1
+school_bus,Bus,bus_038.png,Otsu Estandar,0.0271,146.0,50.98,0.7888,145,22.125,4040.8
+school_bus,Bus,bus_038.png,Otsu + Gaussiano,0.1178,146.0,51.21,0.7342,21,3.204,4085.4
+school_bus,Bus,bus_038.png,Otsu + CLAHE,0.0313,141.0,52.94,0.6901,192,29.297,2041.4
+school_bus,Bus,bus_039.png,Manual (T=127),0.0107,127.0,51.4,0.6657,216,32.959,1771.6
+school_bus,Bus,bus_039.png,Otsu Estandar,0.028,159.0,34.17,0.7094,169,25.787,2355.1
+school_bus,Bus,bus_039.png,Otsu + Gaussiano,0.1106,158.0,34.25,0.6812,24,3.662,1939.3
+school_bus,Bus,bus_039.png,Otsu + CLAHE,0.032,140.0,55.22,0.5772,191,29.144,1735.7
+school_bus,Bus,bus_040.png,Manual (T=127),0.0182,127.0,75.7,0.7687,1,0.153,65022.0
+school_bus,Bus,bus_040.png,Otsu Estandar,0.0281,138.0,73.41,0.7731,1,0.153,65020.0
+school_bus,Bus,bus_040.png,Otsu + Gaussiano,0.1465,139.0,73.83,0.7233,1,0.153,65025.0
+school_bus,Bus,bus_040.png,Otsu + CLAHE,0.0329,133.0,68.15,0.6558,6,0.916,64918.5
+school_bus,Bus,bus_041.png,Manual (T=127),0.0099,127.0,62.39,0.7398,230,35.095,5692.2
+school_bus,Bus,bus_041.png,Otsu Estandar,0.0278,132.0,60.7,0.7407,235,35.858,6499.3
+school_bus,Bus,bus_041.png,Otsu + Gaussiano,0.119,133.0,60.19,0.7171,23,3.51,9805.1
+school_bus,Bus,bus_041.png,Otsu + CLAHE,0.0316,135.0,66.39,0.6213,183,27.924,3318.7
+school_bus,Bus,bus_042.png,Manual (T=127),0.012,127.0,69.97,0.6822,164,25.024,6851.1
+school_bus,Bus,bus_042.png,Otsu Estandar,0.0317,165.0,53.33,0.7388,440,67.139,3237.9
+school_bus,Bus,bus_042.png,Otsu + Gaussiano,0.1179,173.0,46.66,0.6755,103,15.717,3331.1
+school_bus,Bus,bus_042.png,Otsu + CLAHE,0.0352,160.0,52.86,0.6795,552,84.229,1448.0
+school_bus,Bus,bus_043.png,Manual (T=127),0.0185,127.0,63.47,0.7856,75,11.444,2814.1
+school_bus,Bus,bus_043.png,Otsu Estandar,0.0316,126.0,63.71,0.7856,82,12.512,2818.0
+school_bus,Bus,bus_043.png,Otsu + Gaussiano,0.1437,128.0,63.06,0.7489,27,4.12,3802.2
+school_bus,Bus,bus_043.png,Otsu + CLAHE,0.0324,137.0,61.11,0.7193,118,18.005,2876.1
+school_bus,Bus,bus_044.png,Manual (T=127),0.0119,127.0,58.65,0.6942,115,17.548,2627.5
+school_bus,Bus,bus_044.png,Otsu Estandar,0.0276,138.0,55.17,0.7032,60,9.155,1960.8
+school_bus,Bus,bus_044.png,Otsu + Gaussiano,0.1241,139.0,54.93,0.6582,28,4.272,3213.3
+school_bus,Bus,bus_044.png,Otsu + CLAHE,0.0321,137.0,56.28,0.6515,77,11.749,2140.3
+school_bus,Bus,bus_045.png,Manual (T=127),0.0119,127.0,87.12,0.6138,36,5.493,11216.8
+school_bus,Bus,bus_045.png,Otsu Estandar,0.0308,159.0,72.46,0.6198,155,23.651,3792.3
+school_bus,Bus,bus_045.png,Otsu + Gaussiano,0.1817,162.0,70.81,0.5836,35,5.341,5066.3
+school_bus,Bus,bus_045.png,Otsu + CLAHE,0.0545,142.0,80.06,0.5785,125,19.073,1340.7
+school_bus,Bus,bus_046.png,Manual (T=127),0.0165,127.0,76.77,0.7859,95,14.496,3836.8
+school_bus,Bus,bus_046.png,Otsu Estandar,0.0308,105.0,79.53,0.8038,75,11.444,5301.6
+school_bus,Bus,bus_046.png,Otsu + Gaussiano,0.1497,112.0,77.53,0.7474,26,3.967,3800.7
+school_bus,Bus,bus_046.png,Otsu + CLAHE,0.0339,114.0,80.6,0.7725,32,4.883,7992.0
+school_bus,Bus,bus_047.png,Manual (T=127),0.0125,127.0,59.47,0.6947,27,4.12,7072.4
+school_bus,Bus,bus_047.png,Otsu Estandar,0.0272,143.0,49.33,0.7058,82,12.512,4937.4
+school_bus,Bus,bus_047.png,Otsu + Gaussiano,0.1231,147.0,45.98,0.6624,34,5.188,2948.4
+school_bus,Bus,bus_047.png,Otsu + CLAHE,0.0321,145.0,52.56,0.6498,145,22.125,2089.8
+school_bus,Bus,bus_048.png,Manual (T=127),0.0118,127.0,73.18,0.7255,34,5.188,58986.0
+school_bus,Bus,bus_048.png,Otsu Estandar,0.0318,166.0,60.72,0.7878,193,29.449,5534.4
+school_bus,Bus,bus_048.png,Otsu + Gaussiano,0.1183,168.0,59.61,0.7592,22,3.357,6417.2
+school_bus,Bus,bus_048.png,Otsu + CLAHE,0.0343,156.0,65.01,0.7319,185,28.229,10580.8
+school_bus,Bus,bus_049.png,Manual (T=127),0.0181,127.0,76.19,0.7492,27,4.12,11010.2
+school_bus,Bus,bus_049.png,Otsu Estandar,0.0308,128.0,75.99,0.7492,27,4.12,10982.7
+school_bus,Bus,bus_049.png,Otsu + Gaussiano,0.1522,136.0,72.93,0.6918,15,2.289,11653.4
+school_bus,Bus,bus_049.png,Otsu + CLAHE,0.0333,136.0,71.24,0.7156,157,23.956,3268.8
+school_bus,Bus,bus_050.png,Manual (T=127),0.0114,127.0,55.36,0.8193,145,22.125,3955.1
+school_bus,Bus,bus_050.png,Otsu Estandar,0.0316,140.0,52.3,0.8257,131,19.989,5500.2
+school_bus,Bus,bus_050.png,Otsu + Gaussiano,0.1258,142.0,50.6,0.7834,51,7.782,1852.4
+school_bus,Bus,bus_050.png,Otsu + CLAHE,0.0324,141.0,60.57,0.7304,222,33.875,2784.7
+jeep,Jeep,jeep_001.png,Manual (T=127),0.0116,127.0,41.16,0.5742,456,69.58,2069.8
+jeep,Jeep,jeep_001.png,Otsu Estandar,0.0266,114.0,56.45,0.5977,571,87.128,6890.2
+jeep,Jeep,jeep_001.png,Otsu + Gaussiano,0.1165,116.0,53.38,0.5672,56,8.545,6750.3
+jeep,Jeep,jeep_001.png,Otsu + CLAHE,0.0311,115.0,64.35,0.5143,272,41.504,4425.2
+jeep,Jeep,jeep_002.png,Manual (T=127),0.0133,127.0,16.18,0.3592,1221,186.31,1059.6
+jeep,Jeep,jeep_002.png,Otsu Estandar,0.0274,78.0,58.53,0.7419,398,60.73,2410.8
+jeep,Jeep,jeep_002.png,Otsu + Gaussiano,0.1377,79.0,58.18,0.6419,103,15.717,2301.7
+jeep,Jeep,jeep_002.png,Otsu + CLAHE,0.0325,111.0,55.58,0.5818,342,52.185,3224.8
+jeep,Jeep,jeep_003.png,Manual (T=127),0.0125,127.0,24.9,0.5266,1237,188.751,523.5
+jeep,Jeep,jeep_003.png,Otsu Estandar,0.0268,95.0,51.45,0.6506,433,66.071,3978.2
+jeep,Jeep,jeep_003.png,Otsu + Gaussiano,0.1151,92.0,57.29,0.4798,85,12.97,3748.1
+jeep,Jeep,jeep_003.png,Otsu + CLAHE,0.0308,122.0,51.16,0.5957,377,57.526,3687.2
+jeep,Jeep,jeep_004.png,Manual (T=127),0.0152,127.0,32.01,0.6463,542,82.703,1643.6
+jeep,Jeep,jeep_004.png,Otsu Estandar,0.0275,139.0,23.19,0.6563,437,66.681,1887.2
+jeep,Jeep,jeep_004.png,Otsu + Gaussiano,0.1503,135.0,25.06,0.6119,57,8.698,1530.5
+jeep,Jeep,jeep_004.png,Otsu + CLAHE,0.0329,129.0,40.74,0.5302,720,109.863,1296.0
+jeep,Jeep,jeep_005.png,Manual (T=127),0.0122,127.0,20.37,0.5377,314,47.913,503.8
+jeep,Jeep,jeep_005.png,Otsu Estandar,0.0273,94.0,61.11,0.5558,157,23.956,4058.9
+jeep,Jeep,jeep_005.png,Otsu + Gaussiano,0.1377,93.0,63.19,0.5198,40,6.104,4172.8
+jeep,Jeep,jeep_005.png,Otsu + CLAHE,0.0318,116.0,55.41,0.4233,227,34.637,2215.4
+jeep,Jeep,jeep_006.png,Manual (T=127),0.0178,127.0,36.81,0.6205,368,56.152,921.6
+jeep,Jeep,jeep_006.png,Otsu Estandar,0.0287,104.0,54.81,0.6732,203,30.975,3277.0
+jeep,Jeep,jeep_006.png,Otsu + Gaussiano,0.1345,102.0,57.85,0.6093,31,4.73,3384.3
+jeep,Jeep,jeep_006.png,Otsu + CLAHE,0.0317,129.0,45.69,0.5412,469,71.564,1363.5
+jeep,Jeep,jeep_007.png,Manual (T=127),0.0147,127.0,36.14,0.5735,437,66.681,559.6
+jeep,Jeep,jeep_007.png,Otsu Estandar,0.0264,95.0,63.1,0.6612,140,21.362,4037.8
+jeep,Jeep,jeep_007.png,Otsu + Gaussiano,0.1391,91.0,68.74,0.6077,35,5.341,3847.0
+jeep,Jeep,jeep_007.png,Otsu + CLAHE,0.0331,124.0,48.18,0.5235,289,44.098,1330.3
+jeep,Jeep,jeep_008.png,Manual (T=127),0.0176,127.0,83.47,0.6363,14,2.136,60700.0
+jeep,Jeep,jeep_008.png,Otsu Estandar,0.0317,117.0,87.93,0.6385,14,2.136,63046.0
+jeep,Jeep,jeep_008.png,Otsu + Gaussiano,0.1344,136.0,78.41,0.6045,4,0.61,57749.5
+jeep,Jeep,jeep_008.png,Otsu + CLAHE,0.034,136.0,73.21,0.5296,121,18.463,9863.0
+jeep,Jeep,jeep_009.png,Manual (T=127),0.0136,127.0,39.19,0.7621,81,12.36,3118.7
+jeep,Jeep,jeep_009.png,Otsu Estandar,0.0281,124.0,40.06,0.7628,98,14.954,2813.7
+jeep,Jeep,jeep_009.png,Otsu + Gaussiano,0.1244,124.0,40.03,0.7542,11,1.678,3187.8
+jeep,Jeep,jeep_009.png,Otsu + CLAHE,0.033,127.0,41.38,0.7017,125,19.073,2030.3
+jeep,Jeep,jeep_010.png,Manual (T=127),0.0123,127.0,50.99,0.5784,862,131.531,1539.9
+jeep,Jeep,jeep_010.png,Otsu Estandar,0.0254,119.0,58.84,0.5834,604,92.163,2541.5
+jeep,Jeep,jeep_010.png,Otsu + Gaussiano,0.116,119.0,61.43,0.4136,127,19.379,1622.9
+jeep,Jeep,jeep_010.png,Otsu + CLAHE,0.0306,133.0,51.79,0.5099,623,95.062,2214.6
+jeep,Jeep,jeep_011.png,Manual (T=127),0.013,127.0,42.68,0.5816,1617,246.735,2157.6
+jeep,Jeep,jeep_011.png,Otsu Estandar,0.0255,92.0,67.46,0.7234,384,58.594,5100.0
+jeep,Jeep,jeep_011.png,Otsu + Gaussiano,0.1316,91.0,72.21,0.5435,41,6.256,6605.1
+jeep,Jeep,jeep_011.png,Otsu + CLAHE,0.0302,113.0,64.99,0.5816,295,45.013,10136.5
+jeep,Jeep,jeep_012.png,Manual (T=127),0.0116,127.0,57.88,0.6701,716,109.253,2995.8
+jeep,Jeep,jeep_012.png,Otsu Estandar,0.0252,127.0,57.88,0.6701,716,109.253,2995.8
+jeep,Jeep,jeep_012.png,Otsu + Gaussiano,0.1244,129.0,56.09,0.554,60,9.155,2946.2
+jeep,Jeep,jeep_012.png,Otsu + CLAHE,0.031,128.0,62.63,0.5761,299,45.624,12760.6
+jeep,Jeep,jeep_013.png,Manual (T=127),0.0127,127.0,12.18,0.6003,186,28.381,473.4
+jeep,Jeep,jeep_013.png,Otsu Estandar,0.0288,92.0,26.72,0.6986,180,27.466,1254.5
+jeep,Jeep,jeep_013.png,Otsu + Gaussiano,0.1326,88.0,29.93,0.6565,35,5.341,2065.9
+jeep,Jeep,jeep_013.png,Otsu + CLAHE,0.0314,115.0,32.19,0.5946,222,33.875,1181.6
+jeep,Jeep,jeep_014.png,Manual (T=127),0.0124,127.0,12.76,0.7146,192,29.297,500.8
+jeep,Jeep,jeep_014.png,Otsu Estandar,0.026,119.0,14.04,0.7178,202,30.823,543.2
+jeep,Jeep,jeep_014.png,Otsu + Gaussiano,0.1219,110.0,15.46,0.6422,54,8.24,597.5
+jeep,Jeep,jeep_014.png,Otsu + CLAHE,0.0309,118.0,33.4,0.5267,696,106.201,620.0
+jeep,Jeep,jeep_015.png,Manual (T=127),0.0161,127.0,13.03,0.4978,275,41.962,700.5
+jeep,Jeep,jeep_015.png,Otsu Estandar,0.0292,88.0,42.8,0.5951,322,49.133,1585.6
+jeep,Jeep,jeep_015.png,Otsu + Gaussiano,0.1814,87.0,43.24,0.5497,65,9.918,1542.6
+jeep,Jeep,jeep_015.png,Otsu + CLAHE,0.0498,116.0,45.31,0.5145,356,54.321,1774.3
+jeep,Jeep,jeep_016.png,Manual (T=127),0.0125,127.0,41.02,0.6219,389,59.357,1311.5
+jeep,Jeep,jeep_016.png,Otsu Estandar,0.037,127.0,41.02,0.6219,389,59.357,1311.5
+jeep,Jeep,jeep_016.png,Otsu + Gaussiano,0.1248,125.0,43.16,0.5578,88,13.428,2275.8
+jeep,Jeep,jeep_016.png,Otsu + CLAHE,0.0309,130.0,48.98,0.4505,507,77.362,881.5
+jeep,Jeep,jeep_017.png,Manual (T=127),0.0167,127.0,48.53,0.6263,349,53.253,1554.8
+jeep,Jeep,jeep_017.png,Otsu Estandar,0.0294,131.0,44.62,0.6291,385,58.746,1408.8
+jeep,Jeep,jeep_017.png,Otsu + Gaussiano,0.1537,128.0,49.28,0.5298,73,11.139,1121.4
+jeep,Jeep,jeep_017.png,Otsu + CLAHE,0.0327,129.0,47.95,0.539,389,59.357,2356.5
+jeep,Jeep,jeep_018.png,Manual (T=127),0.0133,127.0,13.85,0.6832,257,39.215,460.4
+jeep,Jeep,jeep_018.png,Otsu Estandar,0.0288,113.0,17.2,0.6906,271,41.351,484.1
+jeep,Jeep,jeep_018.png,Otsu + Gaussiano,0.1305,117.0,14.29,0.6402,39,5.951,486.4
+jeep,Jeep,jeep_018.png,Otsu + CLAHE,0.0313,120.0,33.28,0.587,302,46.082,796.5
+jeep,Jeep,jeep_019.png,Manual (T=127),0.0108,127.0,17.31,0.7387,351,53.558,380.6
+jeep,Jeep,jeep_019.png,Otsu Estandar,0.0262,101.0,22.33,0.7634,426,65.002,577.4
+jeep,Jeep,jeep_019.png,Otsu + Gaussiano,0.119,97.0,22.02,0.6905,66,10.071,529.8
+jeep,Jeep,jeep_019.png,Otsu + CLAHE,0.0312,110.0,37.82,0.6545,525,80.109,1441.6
+jeep,Jeep,jeep_020.png,Manual (T=127),0.015,127.0,3.7,0.4118,116,17.7,153.2
+jeep,Jeep,jeep_020.png,Otsu Estandar,0.0297,60.0,34.22,0.577,240,36.621,1918.0
+jeep,Jeep,jeep_020.png,Otsu + Gaussiano,0.1244,58.0,35.82,0.5352,58,8.85,1588.8
+jeep,Jeep,jeep_020.png,Otsu + CLAHE,0.0311,91.0,40.75,0.5001,243,37.079,2167.2
+jeep,Jeep,jeep_021.png,Manual (T=127),0.0137,127.0,9.29,0.4829,273,41.656,542.3
+jeep,Jeep,jeep_021.png,Otsu Estandar,0.0286,73.0,33.57,0.6701,184,28.076,1005.0
+jeep,Jeep,jeep_021.png,Otsu + Gaussiano,0.1171,69.0,36.96,0.6183,45,6.866,1387.9
+jeep,Jeep,jeep_021.png,Otsu + CLAHE,0.0309,105.0,36.1,0.6152,287,43.793,685.8
+jeep,Jeep,jeep_022.png,Manual (T=127),0.0146,127.0,11.56,0.453,216,32.959,427.3
+jeep,Jeep,jeep_022.png,Otsu Estandar,0.0273,75.0,42.72,0.6939,329,50.201,1034.4
+jeep,Jeep,jeep_022.png,Otsu + Gaussiano,0.1777,76.0,40.5,0.6522,85,12.97,1035.5
+jeep,Jeep,jeep_022.png,Otsu + CLAHE,0.0363,104.0,45.65,0.5933,241,36.774,1409.0
+jeep,Jeep,jeep_023.png,Manual (T=127),0.0122,127.0,3.96,0.5879,95,14.496,370.7
+jeep,Jeep,jeep_023.png,Otsu Estandar,0.0673,84.0,7.42,0.6389,256,39.062,370.6
+jeep,Jeep,jeep_023.png,Otsu + Gaussiano,0.1251,81.0,6.68,0.5797,31,4.73,363.9
+jeep,Jeep,jeep_023.png,Otsu + CLAHE,0.0335,87.0,29.93,0.5134,718,109.558,564.4
+jeep,Jeep,jeep_024.png,Manual (T=127),0.0125,127.0,11.36,0.7868,243,37.079,484.9
+jeep,Jeep,jeep_024.png,Otsu Estandar,0.026,110.0,13.17,0.7941,280,42.725,494.6
+jeep,Jeep,jeep_024.png,Otsu + Gaussiano,0.1138,103.0,13.53,0.7297,47,7.172,852.7
+jeep,Jeep,jeep_024.png,Otsu + CLAHE,0.032,113.0,22.24,0.6855,432,65.918,730.4
+jeep,Jeep,jeep_025.png,Manual (T=127),0.0151,127.0,8.76,0.6569,106,16.174,656.4
+jeep,Jeep,jeep_025.png,Otsu Estandar,0.0286,109.0,10.37,0.6723,135,20.599,860.6
+jeep,Jeep,jeep_025.png,Otsu + Gaussiano,0.153,104.0,10.75,0.6249,20,3.052,721.0
+jeep,Jeep,jeep_025.png,Otsu + CLAHE,0.0357,117.0,26.96,0.462,971,148.163,409.3
+jeep,Jeep,jeep_026.png,Manual (T=127),0.0117,127.0,10.41,0.7536,8,1.221,2148.2
+jeep,Jeep,jeep_026.png,Otsu Estandar,0.0285,108.0,11.46,0.762,17,2.594,3535.8
+jeep,Jeep,jeep_026.png,Otsu + Gaussiano,0.1269,108.0,11.4,0.7607,6,0.916,3537.2
+jeep,Jeep,jeep_026.png,Otsu + CLAHE,0.0318,103.0,24.4,0.6351,179,27.313,1764.5
+jeep,Jeep,jeep_027.png,Manual (T=127),0.0096,127.0,13.63,0.6837,124,18.921,5173.8
+jeep,Jeep,jeep_027.png,Otsu Estandar,0.0259,97.0,18.64,0.7195,535,81.635,2353.5
+jeep,Jeep,jeep_027.png,Otsu + Gaussiano,0.1121,97.0,17.2,0.6711,27,4.12,3921.8
+jeep,Jeep,jeep_027.png,Otsu + CLAHE,0.0309,109.0,34.81,0.5928,797,121.613,1563.9
+jeep,Jeep,jeep_028.png,Manual (T=127),0.0136,127.0,9.58,0.5582,202,30.823,269.6
+jeep,Jeep,jeep_028.png,Otsu Estandar,0.0273,84.0,17.82,0.661,305,46.539,483.6
+jeep,Jeep,jeep_028.png,Otsu + Gaussiano,0.1274,80.0,18.01,0.6082,70,10.681,592.1
+jeep,Jeep,jeep_028.png,Otsu + CLAHE,0.0311,91.0,44.47,0.575,328,50.049,2029.6
+jeep,Jeep,jeep_029.png,Manual (T=127),0.0125,127.0,17.48,0.6241,451,68.817,285.6
+jeep,Jeep,jeep_029.png,Otsu Estandar,0.0269,85.0,33.8,0.7425,238,36.316,1711.7
+jeep,Jeep,jeep_029.png,Otsu + Gaussiano,0.1731,81.0,36.78,0.678,45,6.866,1898.3
+jeep,Jeep,jeep_029.png,Otsu + CLAHE,0.0472,115.0,37.9,0.637,267,40.741,1688.2
+jeep,Jeep,jeep_030.png,Manual (T=127),0.0178,127.0,11.91,0.5097,394,60.12,342.0
+jeep,Jeep,jeep_030.png,Otsu Estandar,0.0313,80.0,32.02,0.7041,398,60.73,938.7
+jeep,Jeep,jeep_030.png,Otsu + Gaussiano,0.1551,79.0,31.81,0.6445,67,10.223,1145.1
+jeep,Jeep,jeep_030.png,Otsu + CLAHE,0.0443,105.0,43.62,0.5902,382,58.289,935.0
+jeep,Jeep,jeep_031.png,Manual (T=127),0.012,127.0,15.97,0.5713,723,110.321,358.0
+jeep,Jeep,jeep_031.png,Otsu Estandar,0.026,87.0,34.48,0.6862,945,144.196,724.8
+jeep,Jeep,jeep_031.png,Otsu + Gaussiano,0.1458,86.0,32.86,0.5532,136,20.752,673.8
+jeep,Jeep,jeep_031.png,Otsu + CLAHE,0.0324,118.0,46.68,0.6202,650,99.182,1089.9
+jeep,Jeep,jeep_032.png,Manual (T=127),0.0153,127.0,11.98,0.6493,527,80.414,176.1
+jeep,Jeep,jeep_032.png,Otsu Estandar,0.0274,99.0,18.79,0.684,505,77.057,254.2
+jeep,Jeep,jeep_032.png,Otsu + Gaussiano,0.1715,88.0,22.56,0.561,90,13.733,495.5
+jeep,Jeep,jeep_032.png,Otsu + CLAHE,0.0499,114.0,33.96,0.5669,482,73.547,638.4
+jeep,Jeep,jeep_033.png,Manual (T=127),0.0114,127.0,16.76,0.7206,448,68.359,227.6
+jeep,Jeep,jeep_033.png,Otsu Estandar,0.0279,98.0,22.96,0.7507,426,65.002,554.9
+jeep,Jeep,jeep_033.png,Otsu + Gaussiano,0.1366,86.0,27.83,0.6346,76,11.597,940.4
+jeep,Jeep,jeep_033.png,Otsu + CLAHE,0.0322,112.0,34.1,0.6748,311,47.455,922.0
+jeep,Jeep,jeep_034.png,Manual (T=127),0.0213,127.0,60.68,0.7749,43,6.561,6177.5
+jeep,Jeep,jeep_034.png,Otsu Estandar,0.0295,152.0,52.34,0.7955,192,29.297,2170.0
+jeep,Jeep,jeep_034.png,Otsu + Gaussiano,0.1576,154.0,51.05,0.7763,45,6.866,2672.9
+jeep,Jeep,jeep_034.png,Otsu + CLAHE,0.0356,153.0,56.08,0.7675,173,26.398,2687.7
+jeep,Jeep,jeep_035.png,Manual (T=127),0.0109,127.0,72.06,0.6078,176,26.855,6704.6
+jeep,Jeep,jeep_035.png,Otsu Estandar,0.0272,167.0,48.8,0.6896,332,50.659,1272.7
+jeep,Jeep,jeep_035.png,Otsu + Gaussiano,0.1729,173.0,42.6,0.6544,61,9.308,1321.8
+jeep,Jeep,jeep_035.png,Otsu + CLAHE,0.0503,151.0,56.2,0.5809,310,47.302,2634.7
+jeep,Jeep,jeep_036.png,Manual (T=127),0.0107,127.0,84.08,0.5321,42,6.409,9211.4
+jeep,Jeep,jeep_036.png,Otsu Estandar,0.0315,163.0,46.25,0.6122,72,10.986,5878.2
+jeep,Jeep,jeep_036.png,Otsu + Gaussiano,0.128,165.0,43.69,0.5929,15,2.289,6993.1
+jeep,Jeep,jeep_036.png,Otsu + CLAHE,0.035,117.0,88.09,0.5227,52,7.935,9653.1
+jeep,Jeep,jeep_037.png,Manual (T=127),0.0148,127.0,69.1,0.8646,126,19.226,7423.4
+jeep,Jeep,jeep_037.png,Otsu Estandar,0.0336,133.0,68.22,0.8656,122,18.616,5518.9
+jeep,Jeep,jeep_037.png,Otsu + Gaussiano,0.1545,133.0,68.63,0.8354,19,2.899,8826.1
+jeep,Jeep,jeep_037.png,Otsu + CLAHE,0.0357,141.0,69.04,0.8011,218,33.264,5765.2
+jeep,Jeep,jeep_038.png,Manual (T=127),0.0124,127.0,66.96,0.6641,618,94.299,3667.1
+jeep,Jeep,jeep_038.png,Otsu Estandar,0.0286,157.0,50.41,0.7433,717,109.406,3827.8
+jeep,Jeep,jeep_038.png,Otsu + Gaussiano,0.1416,161.0,46.3,0.7041,23,3.51,3676.3
+jeep,Jeep,jeep_038.png,Otsu + CLAHE,0.033,153.0,59.29,0.673,547,83.466,2590.0
+jeep,Jeep,jeep_039.png,Manual (T=127),0.0123,127.0,71.0,0.7076,120,18.311,4701.1
+jeep,Jeep,jeep_039.png,Otsu Estandar,0.0331,143.0,62.58,0.7281,185,28.229,2732.6
+jeep,Jeep,jeep_039.png,Otsu + Gaussiano,0.1224,143.0,63.56,0.6846,38,5.798,4121.4
+jeep,Jeep,jeep_039.png,Otsu + CLAHE,0.0318,141.0,63.63,0.6487,251,38.3,2607.0
+jeep,Jeep,jeep_040.png,Manual (T=127),0.0163,127.0,76.0,0.7457,425,64.85,7390.9
+jeep,Jeep,jeep_040.png,Otsu Estandar,0.0318,137.0,71.97,0.7554,704,107.422,4552.4
+jeep,Jeep,jeep_040.png,Otsu + Gaussiano,0.1896,146.0,63.72,0.6206,62,9.46,4498.5
+jeep,Jeep,jeep_040.png,Otsu + CLAHE,0.0483,130.0,76.82,0.714,228,34.79,14001.8
+jeep,Jeep,jeep_041.png,Manual (T=127),0.0107,127.0,57.59,0.652,265,40.436,1403.2
+jeep,Jeep,jeep_041.png,Otsu Estandar,0.0276,157.0,40.53,0.7085,294,44.861,1278.1
+jeep,Jeep,jeep_041.png,Otsu + Gaussiano,0.1257,157.0,39.79,0.6774,49,7.477,1439.2
+jeep,Jeep,jeep_041.png,Otsu + CLAHE,0.0321,148.0,49.84,0.5957,342,52.185,1001.1
+jeep,Jeep,jeep_042.png,Manual (T=127),0.0353,127.0,58.93,0.7474,263,40.131,3074.4
+jeep,Jeep,jeep_042.png,Otsu Estandar,0.0363,158.0,47.6,0.7904,348,53.101,2129.4
+jeep,Jeep,jeep_042.png,Otsu + Gaussiano,0.1821,160.0,46.46,0.764,29,4.425,2947.5
+jeep,Jeep,jeep_042.png,Otsu + CLAHE,0.0401,154.0,55.53,0.6881,345,52.643,1387.1
+jeep,Jeep,jeep_043.png,Manual (T=127),0.0124,127.0,78.91,0.8933,7,1.068,64439.5
+jeep,Jeep,jeep_043.png,Otsu Estandar,0.0325,114.0,79.86,0.8975,5,0.763,64552.0
+jeep,Jeep,jeep_043.png,Otsu + Gaussiano,0.1368,117.0,79.6,0.8532,2,0.305,64627.0
+jeep,Jeep,jeep_043.png,Otsu + CLAHE,0.0345,125.0,79.89,0.7996,78,11.902,28113.0
+jeep,Jeep,jeep_044.png,Manual (T=127),0.013,127.0,67.5,0.6578,146,22.278,3362.0
+jeep,Jeep,jeep_044.png,Otsu Estandar,0.03,152.0,55.78,0.6823,220,33.569,2523.6
+jeep,Jeep,jeep_044.png,Otsu + Gaussiano,0.116,153.0,55.08,0.6569,30,4.578,3203.4
+jeep,Jeep,jeep_044.png,Otsu + CLAHE,0.0343,161.0,50.66,0.5872,407,62.103,1510.6
+jeep,Jeep,jeep_045.png,Manual (T=127),0.0156,127.0,63.35,0.7718,220,33.569,2688.9
+jeep,Jeep,jeep_045.png,Otsu Estandar,0.0277,137.0,58.78,0.7749,247,37.689,2014.7
+jeep,Jeep,jeep_045.png,Otsu + Gaussiano,0.1586,139.0,57.66,0.7379,55,8.392,2420.6
+jeep,Jeep,jeep_045.png,Otsu + CLAHE,0.0348,131.0,61.8,0.6507,262,39.978,2652.7
+jeep,Jeep,jeep_046.png,Manual (T=127),0.0115,127.0,78.06,0.8483,84,12.817,10318.7
+jeep,Jeep,jeep_046.png,Otsu Estandar,0.031,136.0,77.02,0.8512,64,9.766,10232.6
+jeep,Jeep,jeep_046.png,Otsu + Gaussiano,0.1312,140.0,76.02,0.8043,12,1.831,25753.8
+jeep,Jeep,jeep_046.png,Otsu + CLAHE,0.0334,130.0,82.55,0.7554,97,14.801,5408.1
+jeep,Jeep,jeep_047.png,Manual (T=127),0.0107,127.0,64.56,0.8702,3,0.458,64917.5
+jeep,Jeep,jeep_047.png,Otsu Estandar,0.0267,127.0,64.56,0.8702,3,0.458,64917.5
+jeep,Jeep,jeep_047.png,Otsu + Gaussiano,0.1286,134.0,61.18,0.8177,2,0.305,64837.5
+jeep,Jeep,jeep_047.png,Otsu + CLAHE,0.0325,129.0,61.82,0.8208,35,5.341,16614.3
+jeep,Jeep,jeep_048.png,Manual (T=127),0.0144,127.0,70.39,0.8379,163,24.872,2476.8
+jeep,Jeep,jeep_048.png,Otsu Estandar,0.0284,132.0,70.0,0.8384,169,25.787,2464.3
+jeep,Jeep,jeep_048.png,Otsu + Gaussiano,0.1473,136.0,69.12,0.8056,32,4.883,2915.8
+jeep,Jeep,jeep_048.png,Otsu + CLAHE,0.0346,147.0,62.71,0.6781,175,26.703,2048.0
+jeep,Jeep,jeep_049.png,Manual (T=127),0.0131,127.0,62.27,0.7466,107,16.327,4049.1
+jeep,Jeep,jeep_049.png,Otsu Estandar,0.027,150.0,54.46,0.773,192,29.297,2710.1
+jeep,Jeep,jeep_049.png,Otsu + Gaussiano,0.1353,152.0,53.22,0.7239,55,8.392,3537.2
+jeep,Jeep,jeep_049.png,Otsu + CLAHE,0.0313,140.0,54.88,0.6593,172,26.245,2819.5
+jeep,Jeep,jeep_050.png,Manual (T=127),0.0104,127.0,86.11,0.7991,14,2.136,30866.5
+jeep,Jeep,jeep_050.png,Otsu Estandar,0.0301,113.0,87.48,0.8095,15,2.289,31176.5
+jeep,Jeep,jeep_050.png,Otsu + Gaussiano,0.1299,116.0,87.18,0.7726,2,0.305,31217.5
+jeep,Jeep,jeep_050.png,Otsu + CLAHE,0.032,121.0,87.35,0.7759,14,2.136,31121.5
+tractor,Tractor,tractor_001.png,Manual (T=127),0.0177,127.0,50.67,0.8391,100,15.259,3024.4
+tractor,Tractor,tractor_001.png,Otsu Estandar,0.0379,128.0,50.32,0.8392,103,15.717,3285.8
+tractor,Tractor,tractor_001.png,Otsu + Gaussiano,0.1558,129.0,49.37,0.8157,37,5.646,2878.8
+tractor,Tractor,tractor_001.png,Otsu + CLAHE,0.0399,131.0,51.5,0.8054,91,13.885,2532.4
+tractor,Tractor,tractor_002.png,Manual (T=127),0.0137,127.0,44.62,0.536,289,44.098,1469.4
+tractor,Tractor,tractor_002.png,Otsu Estandar,0.0344,93.0,67.86,0.669,218,33.264,2415.4
+tractor,Tractor,tractor_002.png,Otsu + Gaussiano,0.1321,99.0,62.32,0.612,61,9.308,2260.1
+tractor,Tractor,tractor_002.png,Otsu + CLAHE,0.0417,108.0,72.01,0.6266,147,22.43,3443.3
+tractor,Tractor,tractor_003.png,Manual (T=127),0.0124,127.0,15.83,0.5032,277,42.267,424.8
+tractor,Tractor,tractor_003.png,Otsu Estandar,0.0279,89.0,39.04,0.7367,271,41.351,1272.0
+tractor,Tractor,tractor_003.png,Otsu + Gaussiano,0.1295,88.0,39.43,0.7043,68,10.376,1429.4
+tractor,Tractor,tractor_003.png,Otsu + CLAHE,0.0316,117.0,41.86,0.6568,393,59.967,943.2
+tractor,Tractor,tractor_004.png,Manual (T=127),0.0162,127.0,46.59,0.5521,139,21.21,1572.3
+tractor,Tractor,tractor_004.png,Otsu Estandar,0.0292,98.0,66.4,0.6719,80,12.207,2984.7
+tractor,Tractor,tractor_004.png,Otsu + Gaussiano,0.1379,100.0,64.85,0.6414,35,5.341,2704.0
+tractor,Tractor,tractor_004.png,Otsu + CLAHE,0.0336,113.0,68.8,0.5792,80,12.207,3929.5
+tractor,Tractor,tractor_005.png,Manual (T=127),0.0108,127.0,16.92,0.6165,170,25.94,765.2
+tractor,Tractor,tractor_005.png,Otsu Estandar,0.0268,101.0,23.83,0.6683,217,33.112,1039.2
+tractor,Tractor,tractor_005.png,Otsu + Gaussiano,0.1182,99.0,23.83,0.629,56,8.545,925.4
+tractor,Tractor,tractor_005.png,Otsu + CLAHE,0.0309,112.0,37.08,0.5793,423,64.545,918.5
+tractor,Tractor,tractor_006.png,Manual (T=127),0.01,127.0,66.56,0.6906,897,136.871,3743.6
+tractor,Tractor,tractor_006.png,Otsu Estandar,0.0321,120.0,70.16,0.6965,645,98.419,5512.6
+tractor,Tractor,tractor_006.png,Otsu + Gaussiano,0.1214,126.0,64.67,0.5519,106,16.174,3382.5
+tractor,Tractor,tractor_006.png,Otsu + CLAHE,0.0357,122.0,74.09,0.6148,117,17.853,61045.5
+tractor,Tractor,tractor_007.png,Manual (T=127),0.0154,127.0,56.34,0.6523,184,28.076,1703.7
+tractor,Tractor,tractor_007.png,Otsu Estandar,0.03,133.0,52.0,0.656,213,32.501,1437.8
+tractor,Tractor,tractor_007.png,Otsu + Gaussiano,0.1376,135.0,49.52,0.5761,56,8.545,2252.5
+tractor,Tractor,tractor_007.png,Otsu + CLAHE,0.0325,136.0,54.01,0.5704,242,36.926,1617.0
+tractor,Tractor,tractor_008.png,Manual (T=127),0.0115,127.0,75.53,0.58,273,41.656,4135.9
+tractor,Tractor,tractor_008.png,Otsu Estandar,0.0273,113.0,85.59,0.6057,52,7.935,19589.0
+tractor,Tractor,tractor_008.png,Otsu + Gaussiano,0.1291,115.0,87.03,0.515,21,3.204,11521.9
+tractor,Tractor,tractor_008.png,Otsu + CLAHE,0.0398,131.0,66.12,0.4401,151,23.041,12815.5
+tractor,Tractor,tractor_009.png,Manual (T=127),0.0188,127.0,52.65,0.6471,322,49.133,2705.9
+tractor,Tractor,tractor_009.png,Otsu Estandar,0.0298,134.0,45.52,0.6544,451,68.817,1425.0
+tractor,Tractor,tractor_009.png,Otsu + Gaussiano,0.136,133.0,46.44,0.5535,86,13.123,1545.2
+tractor,Tractor,tractor_009.png,Otsu + CLAHE,0.031,132.0,52.03,0.5874,288,43.945,2655.8
+tractor,Tractor,tractor_010.png,Manual (T=127),0.0134,127.0,26.51,0.6187,677,103.302,552.0
+tractor,Tractor,tractor_010.png,Otsu Estandar,0.0277,117.0,33.98,0.6261,569,86.823,645.5
+tractor,Tractor,tractor_010.png,Otsu + Gaussiano,0.1658,124.0,25.15,0.5641,90,13.733,602.7
+tractor,Tractor,tractor_010.png,Otsu + CLAHE,0.0331,123.0,52.06,0.5116,377,57.526,2181.0
+tractor,Tractor,tractor_011.png,Manual (T=127),0.0168,127.0,31.84,0.4788,825,125.885,1006.6
+tractor,Tractor,tractor_011.png,Otsu Estandar,0.0296,92.0,66.13,0.6771,492,75.073,5350.6
+tractor,Tractor,tractor_011.png,Otsu + Gaussiano,0.1819,97.0,61.99,0.5572,95,14.496,2156.1
+tractor,Tractor,tractor_011.png,Otsu + CLAHE,0.0326,126.0,48.94,0.431,490,74.768,5172.4
+tractor,Tractor,tractor_012.png,Manual (T=127),0.012,127.0,31.34,0.6761,388,59.204,914.7
+tractor,Tractor,tractor_012.png,Otsu Estandar,0.0278,111.0,42.64,0.7072,301,45.929,1652.0
+tractor,Tractor,tractor_012.png,Otsu + Gaussiano,0.1505,110.0,43.38,0.6506,87,13.275,1310.0
+tractor,Tractor,tractor_012.png,Otsu + CLAHE,0.0327,128.0,43.94,0.6302,400,61.035,1660.6
+tractor,Tractor,tractor_013.png,Manual (T=127),0.0167,127.0,17.32,0.5637,815,124.359,457.3
+tractor,Tractor,tractor_013.png,Otsu Estandar,0.0279,107.0,31.72,0.5774,969,147.858,656.9
+tractor,Tractor,tractor_013.png,Otsu + Gaussiano,0.1458,115.0,21.55,0.4951,120,18.311,764.4
+tractor,Tractor,tractor_013.png,Otsu + CLAHE,0.0316,123.0,47.33,0.4458,538,82.092,1369.1
+tractor,Tractor,tractor_014.png,Manual (T=127),0.0131,127.0,16.28,0.5481,599,91.4,540.0
+tractor,Tractor,tractor_014.png,Otsu Estandar,0.0264,97.0,34.0,0.6285,962,146.79,1170.2
+tractor,Tractor,tractor_014.png,Otsu + Gaussiano,0.1491,96.0,33.13,0.553,66,10.071,1616.7
+tractor,Tractor,tractor_014.png,Otsu + CLAHE,0.0325,119.0,45.0,0.5004,1033,157.623,920.5
+tractor,Tractor,tractor_015.png,Manual (T=127),0.0136,127.0,44.44,0.5908,204,31.128,1645.2
+tractor,Tractor,tractor_015.png,Otsu Estandar,0.0272,94.0,68.8,0.7073,62,9.46,6215.1
+tractor,Tractor,tractor_015.png,Otsu + Gaussiano,0.1815,96.0,68.63,0.6604,14,2.136,8218.9
+tractor,Tractor,tractor_015.png,Otsu + CLAHE,0.0497,116.0,59.02,0.6157,147,22.43,3270.8
+tractor,Tractor,tractor_016.png,Manual (T=127),0.0128,127.0,12.97,0.5131,266,40.588,381.1
+tractor,Tractor,tractor_016.png,Otsu Estandar,0.0283,80.0,39.46,0.7044,144,21.973,1952.8
+tractor,Tractor,tractor_016.png,Otsu + Gaussiano,0.1377,79.0,40.23,0.6856,48,7.324,2591.6
+tractor,Tractor,tractor_016.png,Otsu + CLAHE,0.0322,112.0,35.51,0.5177,301,45.929,996.5
+tractor,Tractor,tractor_017.png,Manual (T=127),0.0178,127.0,17.07,0.5686,1220,186.157,175.5
+tractor,Tractor,tractor_017.png,Otsu Estandar,0.0281,94.0,35.22,0.6512,852,130.005,2582.9
+tractor,Tractor,tractor_017.png,Otsu + Gaussiano,0.1671,90.0,36.22,0.4559,163,24.872,1066.1
+tractor,Tractor,tractor_017.png,Otsu + CLAHE,0.0372,123.0,45.94,0.5847,508,77.515,4833.8
+tractor,Tractor,tractor_018.png,Manual (T=127),0.0106,127.0,7.51,0.4011,220,33.569,232.9
+tractor,Tractor,tractor_018.png,Otsu Estandar,0.0278,71.0,39.33,0.6571,296,45.166,1003.0
+tractor,Tractor,tractor_018.png,Otsu + Gaussiano,0.161,69.0,41.6,0.5947,56,8.545,1157.4
+tractor,Tractor,tractor_018.png,Otsu + CLAHE,0.0323,106.0,44.35,0.5803,359,54.779,1045.5
+tractor,Tractor,tractor_019.png,Manual (T=127),0.018,127.0,5.02,0.5512,305,46.539,120.1
+tractor,Tractor,tractor_019.png,Otsu Estandar,0.0295,81.0,13.7,0.6538,336,51.27,467.1
+tractor,Tractor,tractor_019.png,Otsu + Gaussiano,0.1697,74.0,15.95,0.5713,51,7.782,721.5
+tractor,Tractor,tractor_019.png,Otsu + CLAHE,0.0336,105.0,27.26,0.5047,733,111.847,404.4
+tractor,Tractor,tractor_020.png,Manual (T=127),0.0123,127.0,0.14,0.0901,26,3.967,0.0
+tractor,Tractor,tractor_020.png,Otsu Estandar,0.0357,34.0,7.97,0.7127,136,20.752,657.6
+tractor,Tractor,tractor_020.png,Otsu + Gaussiano,0.1893,30.0,9.43,0.6513,35,5.341,880.9
+tractor,Tractor,tractor_020.png,Otsu + CLAHE,0.0566,61.0,10.81,0.6829,153,23.346,716.2
+tractor,Tractor,tractor_021.png,Manual (T=127),0.0173,127.0,12.9,0.6401,260,39.673,301.7
+tractor,Tractor,tractor_021.png,Otsu Estandar,0.0282,97.0,20.86,0.7063,226,34.485,413.0
+tractor,Tractor,tractor_021.png,Otsu + Gaussiano,0.1591,93.0,21.87,0.6602,63,9.613,676.1
+tractor,Tractor,tractor_021.png,Otsu + CLAHE,0.0336,117.0,32.21,0.6039,390,59.509,508.3
+tractor,Tractor,tractor_022.png,Manual (T=127),0.0122,127.0,15.29,0.7261,246,37.537,860.7
+tractor,Tractor,tractor_022.png,Otsu Estandar,0.0273,126.0,15.44,0.7261,257,39.215,864.4
+tractor,Tractor,tractor_022.png,Otsu + Gaussiano,0.1784,119.0,16.5,0.683,28,4.272,1002.4
+tractor,Tractor,tractor_022.png,Otsu + CLAHE,0.0486,109.0,40.21,0.5827,286,43.64,1555.5
+tractor,Tractor,tractor_023.png,Manual (T=127),0.0138,127.0,18.18,0.7228,217,33.112,822.0
+tractor,Tractor,tractor_023.png,Otsu Estandar,0.0274,85.0,29.63,0.8058,254,38.757,1771.3
+tractor,Tractor,tractor_023.png,Otsu + Gaussiano,0.1602,85.0,28.96,0.7825,43,6.561,1771.8
+tractor,Tractor,tractor_023.png,Otsu + CLAHE,0.0486,97.0,35.21,0.7109,311,47.455,884.0
+tractor,Tractor,tractor_024.png,Manual (T=127),0.0167,127.0,18.03,0.7515,702,107.117,847.0
+tractor,Tractor,tractor_024.png,Otsu Estandar,0.0281,92.0,24.32,0.8037,555,84.686,953.2
+tractor,Tractor,tractor_024.png,Otsu + Gaussiano,0.1941,89.0,23.43,0.6707,75,11.444,1063.8
+tractor,Tractor,tractor_024.png,Otsu + CLAHE,0.0505,111.0,37.85,0.6733,608,92.773,1447.3
+tractor,Tractor,tractor_025.png,Manual (T=127),0.0132,127.0,10.07,0.6816,182,27.771,379.9
+tractor,Tractor,tractor_025.png,Otsu Estandar,0.0275,120.0,10.89,0.6832,208,31.738,329.0
+tractor,Tractor,tractor_025.png,Otsu + Gaussiano,0.1734,112.0,11.29,0.632,54,8.24,348.6
+tractor,Tractor,tractor_025.png,Otsu + CLAHE,0.0504,114.0,31.76,0.501,528,80.566,540.6
+tractor,Tractor,tractor_026.png,Manual (T=127),0.0159,127.0,8.97,0.5139,572,87.28,297.3
+tractor,Tractor,tractor_026.png,Otsu Estandar,0.0293,90.0,25.67,0.6163,1433,218.658,370.4
+tractor,Tractor,tractor_026.png,Otsu + Gaussiano,0.152,97.0,15.19,0.4797,142,21.667,425.7
+tractor,Tractor,tractor_026.png,Otsu + CLAHE,0.0327,116.0,44.31,0.5434,237,36.163,10461.3
+tractor,Tractor,tractor_027.png,Manual (T=127),0.0142,127.0,12.28,0.4786,1393,212.555,91.2
+tractor,Tractor,tractor_027.png,Otsu Estandar,0.0257,84.0,38.41,0.6623,892,136.108,498.0
+tractor,Tractor,tractor_027.png,Otsu + Gaussiano,0.1493,80.0,42.07,0.4838,183,27.924,538.8
+tractor,Tractor,tractor_027.png,Otsu + CLAHE,0.0331,120.0,46.77,0.5925,676,103.149,1130.7
+tractor,Tractor,tractor_028.png,Manual (T=127),0.0139,127.0,11.72,0.6548,250,38.147,733.8
+tractor,Tractor,tractor_028.png,Otsu Estandar,0.0275,92.0,19.11,0.7093,590,90.027,1724.3
+tractor,Tractor,tractor_028.png,Otsu + Gaussiano,0.1853,89.0,18.92,0.6431,24,3.662,1318.1
+tractor,Tractor,tractor_028.png,Otsu + CLAHE,0.0488,110.0,34.18,0.5709,585,89.264,901.8
+tractor,Tractor,tractor_029.png,Manual (T=127),0.0153,127.0,17.44,0.6145,296,45.166,549.2
+tractor,Tractor,tractor_029.png,Otsu Estandar,0.028,87.0,34.29,0.7146,318,48.523,1377.5
+tractor,Tractor,tractor_029.png,Otsu + Gaussiano,0.1369,87.0,33.09,0.6666,61,9.308,1157.0
+tractor,Tractor,tractor_029.png,Otsu + CLAHE,0.0725,112.0,43.04,0.6451,327,49.896,1458.5
+tractor,Tractor,tractor_030.png,Manual (T=127),0.016,127.0,12.03,0.7329,225,34.332,864.4
+tractor,Tractor,tractor_030.png,Otsu Estandar,0.0285,114.0,13.71,0.7375,321,48.981,757.4
+tractor,Tractor,tractor_030.png,Otsu + Gaussiano,0.142,115.0,12.22,0.6928,33,5.035,936.4
+tractor,Tractor,tractor_030.png,Otsu + CLAHE,0.0321,112.0,34.14,0.5627,796,121.46,696.0
+tractor,Tractor,tractor_031.png,Manual (T=127),0.0154,127.0,13.47,0.5953,1016,155.029,265.1
+tractor,Tractor,tractor_031.png,Otsu Estandar,0.0286,85.0,31.25,0.6687,948,144.653,830.5
+tractor,Tractor,tractor_031.png,Otsu + Gaussiano,0.1364,83.0,30.39,0.5553,136,20.752,821.7
+tractor,Tractor,tractor_031.png,Otsu + CLAHE,0.0327,107.0,41.31,0.5678,841,128.326,1699.5
+tractor,Tractor,tractor_032.png,Manual (T=127),0.0166,127.0,0.87,0.0892,25,3.815,107.5
+tractor,Tractor,tractor_032.png,Otsu Estandar,0.0294,64.0,24.42,0.6285,33,5.035,927.6
+tractor,Tractor,tractor_032.png,Otsu + Gaussiano,0.1478,63.0,25.6,0.6259,22,3.357,1047.6
+tractor,Tractor,tractor_032.png,Otsu + CLAHE,0.0323,97.0,25.86,0.5799,59,9.003,777.1
+tractor,Tractor,tractor_033.png,Manual (T=127),0.0125,127.0,24.56,0.93,40,6.104,2536.1
+tractor,Tractor,tractor_033.png,Otsu Estandar,0.0299,119.0,24.88,0.9305,47,7.172,2558.9
+tractor,Tractor,tractor_033.png,Otsu + Gaussiano,0.1312,117.0,25.07,0.9169,9,1.373,3917.8
+tractor,Tractor,tractor_033.png,Otsu + CLAHE,0.0341,116.0,29.73,0.8504,300,45.776,2680.0
+tractor,Tractor,tractor_034.png,Manual (T=127),0.0218,127.0,83.16,0.742,94,14.343,5547.1
+tractor,Tractor,tractor_034.png,Otsu Estandar,0.0302,130.0,82.37,0.7425,109,16.632,5479.2
+tractor,Tractor,tractor_034.png,Otsu + Gaussiano,0.1422,134.0,81.35,0.6819,31,4.73,8739.6
+tractor,Tractor,tractor_034.png,Otsu + CLAHE,0.0346,128.0,77.09,0.6468,163,24.872,5803.4
+tractor,Tractor,tractor_035.png,Manual (T=127),0.0182,127.0,69.5,0.727,43,6.561,11266.4
+tractor,Tractor,tractor_035.png,Otsu Estandar,0.0389,142.0,63.08,0.738,51,7.782,6761.3
+tractor,Tractor,tractor_035.png,Otsu + Gaussiano,0.1489,143.0,62.55,0.7311,14,2.136,10038.8
+tractor,Tractor,tractor_035.png,Otsu + CLAHE,0.0339,147.0,59.23,0.6463,91,13.885,2803.4
+tractor,Tractor,tractor_036.png,Manual (T=127),0.0128,127.0,71.27,0.7056,133,20.294,3775.7
+tractor,Tractor,tractor_036.png,Otsu Estandar,0.0427,142.0,67.12,0.7197,99,15.106,3260.0
+tractor,Tractor,tractor_036.png,Otsu + Gaussiano,0.1366,143.0,66.53,0.7081,25,3.815,4712.2
+tractor,Tractor,tractor_036.png,Otsu + CLAHE,0.0356,146.0,69.08,0.6657,219,33.417,2259.8
+tractor,Tractor,tractor_037.png,Manual (T=127),0.0219,127.0,72.34,0.7876,83,12.665,5276.1
+tractor,Tractor,tractor_037.png,Otsu Estandar,0.0321,150.0,66.95,0.8051,117,17.853,4041.4
+tractor,Tractor,tractor_037.png,Otsu + Gaussiano,0.1617,153.0,65.7,0.7838,17,2.594,4869.1
+tractor,Tractor,tractor_037.png,Otsu + CLAHE,0.0347,147.0,67.64,0.7267,136,20.752,3172.8
+tractor,Tractor,tractor_038.png,Manual (T=127),0.0192,127.0,50.91,0.6935,148,22.583,2792.9
+tractor,Tractor,tractor_038.png,Otsu Estandar,0.0303,161.0,33.58,0.7785,209,31.891,1139.3
+tractor,Tractor,tractor_038.png,Otsu + Gaussiano,0.1535,159.0,34.24,0.7499,58,8.85,1388.0
+tractor,Tractor,tractor_038.png,Otsu + CLAHE,0.0328,139.0,43.04,0.6609,262,39.978,1245.6
+tractor,Tractor,tractor_039.png,Manual (T=127),0.0123,127.0,69.48,0.7151,154,23.499,5260.2
+tractor,Tractor,tractor_039.png,Otsu Estandar,0.0264,157.0,58.02,0.7652,260,39.673,2295.6
+tractor,Tractor,tractor_039.png,Otsu + Gaussiano,0.1258,159.0,56.63,0.7235,59,9.003,2406.1
+tractor,Tractor,tractor_039.png,Otsu + CLAHE,0.0316,147.0,57.83,0.6449,299,45.624,2120.1
+tractor,Tractor,tractor_040.png,Manual (T=127),0.0237,127.0,65.88,0.705,168,25.635,3464.4
+tractor,Tractor,tractor_040.png,Otsu Estandar,0.0426,140.0,61.18,0.7111,200,30.518,2747.6
+tractor,Tractor,tractor_040.png,Otsu + Gaussiano,0.1735,143.0,59.35,0.6901,50,7.629,2690.5
+tractor,Tractor,tractor_040.png,Otsu + CLAHE,0.0361,147.0,61.41,0.6507,272,41.504,1896.3
+tractor,Tractor,tractor_041.png,Manual (T=127),0.0135,127.0,60.5,0.6872,417,63.629,2934.8
+tractor,Tractor,tractor_041.png,Otsu Estandar,0.0289,173.0,40.23,0.8021,522,79.651,4115.9
+tractor,Tractor,tractor_041.png,Otsu + Gaussiano,0.1328,176.0,38.17,0.7834,25,3.815,4877.9
+tractor,Tractor,tractor_041.png,Otsu + CLAHE,0.0361,163.0,56.19,0.6918,812,123.901,1176.0
+tractor,Tractor,tractor_042.png,Manual (T=127),0.0179,127.0,64.23,0.7733,154,23.499,4567.7
+tractor,Tractor,tractor_042.png,Otsu Estandar,0.0313,145.0,60.17,0.786,182,27.771,2991.6
+tractor,Tractor,tractor_042.png,Otsu + Gaussiano,0.1419,146.0,59.79,0.7557,49,7.477,4292.4
+tractor,Tractor,tractor_042.png,Otsu + CLAHE,0.0336,148.0,58.03,0.6422,295,45.013,1762.9
+tractor,Tractor,tractor_043.png,Manual (T=127),0.0167,127.0,81.64,0.867,30,4.578,10541.3
+tractor,Tractor,tractor_043.png,Otsu Estandar,0.03,138.0,80.96,0.8691,24,3.662,10510.4
+tractor,Tractor,tractor_043.png,Otsu + Gaussiano,0.1454,138.0,81.6,0.8546,10,1.526,10538.4
+tractor,Tractor,tractor_043.png,Otsu + CLAHE,0.0327,147.0,68.47,0.6622,123,18.768,3626.0
+tractor,Tractor,tractor_044.png,Manual (T=127),0.0195,127.0,85.95,0.653,3,0.458,31502.5
+tractor,Tractor,tractor_044.png,Otsu Estandar,0.0298,153.0,77.72,0.6935,13,1.984,19527.3
+tractor,Tractor,tractor_044.png,Otsu + Gaussiano,0.1452,154.0,78.3,0.654,6,0.916,19491.5
+tractor,Tractor,tractor_044.png,Otsu + CLAHE,0.034,149.0,69.62,0.6085,31,4.73,18274.5
+tractor,Tractor,tractor_045.png,Manual (T=127),0.0185,127.0,70.67,0.8589,328,50.049,46725.5
+tractor,Tractor,tractor_045.png,Otsu Estandar,0.0317,139.0,69.19,0.8627,240,36.621,46046.0
+tractor,Tractor,tractor_045.png,Otsu + Gaussiano,0.1499,141.0,68.34,0.8422,10,1.526,14630.0
+tractor,Tractor,tractor_045.png,Otsu + CLAHE,0.037,139.0,73.98,0.7902,430,65.613,8011.5
+tractor,Tractor,tractor_046.png,Manual (T=127),0.0126,127.0,63.56,0.721,66,10.071,5035.3
+tractor,Tractor,tractor_046.png,Otsu Estandar,0.031,160.0,51.9,0.7683,121,18.463,2117.9
+tractor,Tractor,tractor_046.png,Otsu + Gaussiano,0.1395,160.0,52.05,0.7466,51,7.782,2107.4
+tractor,Tractor,tractor_046.png,Otsu + CLAHE,0.0354,157.0,51.4,0.7207,184,28.076,1537.4
+tractor,Tractor,tractor_047.png,Manual (T=127),0.0142,127.0,56.88,0.6847,116,17.7,5306.8
+tractor,Tractor,tractor_047.png,Otsu Estandar,0.0284,159.0,40.83,0.7608,131,19.989,4290.8
+tractor,Tractor,tractor_047.png,Otsu + Gaussiano,0.139,158.0,41.46,0.7374,28,4.272,6537.8
+tractor,Tractor,tractor_047.png,Otsu + CLAHE,0.0318,151.0,43.22,0.6179,251,38.3,1707.3
+tractor,Tractor,tractor_048.png,Manual (T=127),0.0164,127.0,71.14,0.8114,235,35.858,5104.0
+tractor,Tractor,tractor_048.png,Otsu Estandar,0.0305,134.0,69.54,0.8138,217,33.112,4988.8
+tractor,Tractor,tractor_048.png,Otsu + Gaussiano,0.1451,137.0,69.1,0.7479,43,6.561,5519.0
+tractor,Tractor,tractor_048.png,Otsu + CLAHE,0.0326,135.0,68.95,0.7166,282,43.03,5636.9
+tractor,Tractor,tractor_049.png,Manual (T=127),0.0144,127.0,63.75,0.7657,228,34.79,2817.6
+tractor,Tractor,tractor_049.png,Otsu Estandar,0.0307,142.0,59.19,0.7763,244,37.231,1663.8
+tractor,Tractor,tractor_049.png,Otsu + Gaussiano,0.1353,143.0,58.94,0.7156,46,7.019,2167.8
+tractor,Tractor,tractor_049.png,Otsu + CLAHE,0.0327,136.0,60.42,0.7092,317,48.37,1975.3
+tractor,Tractor,tractor_050.png,Manual (T=127),0.0214,127.0,68.83,0.7474,257,39.215,5057.4
+tractor,Tractor,tractor_050.png,Otsu Estandar,0.0384,135.0,67.13,0.7512,198,30.212,4418.2
+tractor,Tractor,tractor_050.png,Otsu + Gaussiano,0.1774,135.0,68.67,0.6785,33,5.035,5575.1
+tractor,Tractor,tractor_050.png,Otsu + CLAHE,0.0346,131.0,68.16,0.678,427,65.155,4040.9
+space_shuttle,Cohete,cohete_001.png,Manual (T=127),0.0141,127.0,46.65,0.5058,314,47.913,3686.9
+space_shuttle,Cohete,cohete_001.png,Otsu Estandar,0.0294,88.0,69.11,0.8036,92,14.038,5523.2
+space_shuttle,Cohete,cohete_001.png,Otsu + Gaussiano,0.1352,90.0,68.68,0.7675,20,3.052,6250.2
+space_shuttle,Cohete,cohete_001.png,Otsu + CLAHE,0.0325,101.0,74.28,0.6906,123,18.768,8483.9
+space_shuttle,Cohete,cohete_002.png,Manual (T=127),0.0171,127.0,29.44,0.5912,448,68.359,758.7
+space_shuttle,Cohete,cohete_002.png,Otsu Estandar,0.029,96.0,50.84,0.6905,299,45.624,3805.9
+space_shuttle,Cohete,cohete_002.png,Otsu + Gaussiano,0.1607,98.0,48.24,0.6262,51,7.782,2050.8
+space_shuttle,Cohete,cohete_002.png,Otsu + CLAHE,0.0332,123.0,49.78,0.5883,338,51.575,2515.9
+space_shuttle,Cohete,cohete_003.png,Manual (T=127),0.0141,127.0,71.04,0.469,524,79.956,7616.2
+space_shuttle,Cohete,cohete_003.png,Otsu Estandar,0.0325,169.0,13.51,0.5401,193,29.449,1098.6
+space_shuttle,Cohete,cohete_003.png,Otsu + Gaussiano,0.1448,166.0,13.18,0.4984,15,2.289,1117.7
+space_shuttle,Cohete,cohete_003.png,Otsu + CLAHE,0.0339,115.0,78.03,0.4445,241,36.774,13120.0
+space_shuttle,Cohete,cohete_004.png,Manual (T=127),0.0144,127.0,31.99,0.684,133,20.294,1633.5
+space_shuttle,Cohete,cohete_004.png,Otsu Estandar,0.0287,145.0,21.27,0.7195,59,9.003,1170.5
+space_shuttle,Cohete,cohete_004.png,Otsu + Gaussiano,0.1318,143.0,21.81,0.7088,22,3.357,1688.6
+space_shuttle,Cohete,cohete_004.png,Otsu + CLAHE,0.0316,128.0,46.89,0.5595,222,33.875,1407.8
+space_shuttle,Cohete,cohete_005.png,Manual (T=127),0.0156,127.0,12.06,0.5437,327,49.896,312.2
+space_shuttle,Cohete,cohete_005.png,Otsu Estandar,0.0301,125.0,12.48,0.5439,354,54.016,294.3
+space_shuttle,Cohete,cohete_005.png,Otsu + Gaussiano,0.1588,116.0,14.4,0.4653,60,9.155,390.4
+space_shuttle,Cohete,cohete_005.png,Otsu + CLAHE,0.0337,120.0,38.13,0.4115,375,57.22,926.5
+space_shuttle,Cohete,cohete_006.png,Manual (T=127),0.0117,127.0,38.54,0.7156,53,8.087,5005.6
+space_shuttle,Cohete,cohete_006.png,Otsu Estandar,0.0309,108.0,44.42,0.7605,13,1.984,9678.0
+space_shuttle,Cohete,cohete_006.png,Otsu + Gaussiano,0.1492,108.0,44.5,0.7394,6,0.916,14621.8
+space_shuttle,Cohete,cohete_006.png,Otsu + CLAHE,0.0344,124.0,44.57,0.7203,76,11.597,4819.1
+space_shuttle,Cohete,cohete_007.png,Manual (T=127),0.019,127.0,32.19,0.4211,310,47.302,1707.4
+space_shuttle,Cohete,cohete_007.png,Otsu Estandar,0.0315,91.0,68.06,0.7734,270,41.199,2997.5
+space_shuttle,Cohete,cohete_007.png,Otsu + Gaussiano,0.1553,93.0,66.34,0.7193,63,9.613,2592.9
+space_shuttle,Cohete,cohete_007.png,Otsu + CLAHE,0.0332,107.0,74.83,0.6924,220,33.569,6299.1
+space_shuttle,Cohete,cohete_008.png,Manual (T=127),0.0149,127.0,47.32,0.7205,219,33.417,1674.8
+space_shuttle,Cohete,cohete_008.png,Otsu Estandar,0.0309,121.0,50.97,0.7238,207,31.586,1828.7
+space_shuttle,Cohete,cohete_008.png,Otsu + Gaussiano,0.1525,122.0,49.96,0.6822,46,7.019,1838.5
+space_shuttle,Cohete,cohete_008.png,Otsu + CLAHE,0.0352,128.0,60.95,0.6261,153,23.346,3169.8
+space_shuttle,Cohete,cohete_009.png,Manual (T=127),0.0133,127.0,51.86,0.6015,50,7.629,11154.3
+space_shuttle,Cohete,cohete_009.png,Otsu Estandar,0.0318,130.0,48.8,0.6027,44,6.714,6324.5
+space_shuttle,Cohete,cohete_009.png,Otsu + Gaussiano,0.1407,129.0,50.2,0.5834,10,1.526,10960.0
+space_shuttle,Cohete,cohete_009.png,Otsu + CLAHE,0.034,139.0,42.13,0.538,110,16.785,2859.6
+space_shuttle,Cohete,cohete_010.png,Manual (T=127),0.0195,127.0,44.54,0.6045,22,3.357,9509.8
+space_shuttle,Cohete,cohete_010.png,Otsu Estandar,0.0404,123.0,50.72,0.6095,23,3.51,10805.0
+space_shuttle,Cohete,cohete_010.png,Otsu + Gaussiano,0.1867,123.0,51.11,0.5879,5,0.763,10870.2
+space_shuttle,Cohete,cohete_010.png,Otsu + CLAHE,0.0431,127.0,50.03,0.5725,49,7.477,10530.2
+space_shuttle,Cohete,cohete_011.png,Manual (T=127),0.0149,127.0,3.67,0.5194,212,32.349,800.2
+space_shuttle,Cohete,cohete_011.png,Otsu Estandar,0.0277,150.0,2.71,0.5467,53,8.087,1282.5
+space_shuttle,Cohete,cohete_011.png,Otsu + Gaussiano,0.1531,136.0,2.86,0.4229,9,1.373,785.0
+space_shuttle,Cohete,cohete_011.png,Otsu + CLAHE,0.033,116.0,35.88,0.3042,793,121.002,319.2
+space_shuttle,Cohete,cohete_012.png,Manual (T=127),0.013,127.0,77.0,0.5918,37,5.646,20518.7
+space_shuttle,Cohete,cohete_012.png,Otsu Estandar,0.0298,109.0,83.13,0.6194,25,3.815,20829.8
+space_shuttle,Cohete,cohete_012.png,Otsu + Gaussiano,0.1383,119.0,81.16,0.49,29,4.425,6924.6
+space_shuttle,Cohete,cohete_012.png,Otsu + CLAHE,0.0334,124.0,69.42,0.5025,48,7.324,18851.8
+space_shuttle,Cohete,cohete_013.png,Manual (T=127),0.0188,127.0,39.99,0.6798,147,22.43,3645.6
+space_shuttle,Cohete,cohete_013.png,Otsu Estandar,0.031,120.0,42.26,0.6832,360,54.932,4309.5
+space_shuttle,Cohete,cohete_013.png,Otsu + Gaussiano,0.1955,122.0,40.16,0.6692,26,3.967,5129.0
+space_shuttle,Cohete,cohete_013.png,Otsu + CLAHE,0.0536,119.0,67.39,0.5047,110,16.785,12754.6
+space_shuttle,Cohete,cohete_014.png,Manual (T=127),0.0145,127.0,66.8,0.6901,147,22.43,8772.1
+space_shuttle,Cohete,cohete_014.png,Otsu Estandar,0.0305,126.0,67.32,0.6902,148,22.583,7345.1
+space_shuttle,Cohete,cohete_014.png,Otsu + Gaussiano,0.1506,126.0,67.78,0.6453,25,3.815,8844.7
+space_shuttle,Cohete,cohete_014.png,Otsu + CLAHE,0.0348,138.0,61.22,0.6355,204,31.128,4540.8
+space_shuttle,Cohete,cohete_015.png,Manual (T=127),0.0134,127.0,20.6,0.5323,328,50.049,960.2
+space_shuttle,Cohete,cohete_015.png,Otsu Estandar,0.0301,104.0,57.67,0.5388,407,62.103,1431.8
+space_shuttle,Cohete,cohete_015.png,Otsu + Gaussiano,0.1367,106.0,54.61,0.4727,127,19.379,1303.7
+space_shuttle,Cohete,cohete_015.png,Otsu + CLAHE,0.0335,140.0,27.68,0.4693,485,74.005,595.4
+space_shuttle,Cohete,cohete_016.png,Manual (T=127),0.0186,127.0,16.86,0.6506,342,52.185,462.2
+space_shuttle,Cohete,cohete_016.png,Otsu Estandar,0.032,87.0,31.6,0.7429,321,48.981,1275.0
+space_shuttle,Cohete,cohete_016.png,Otsu + Gaussiano,0.17,84.0,32.97,0.6633,57,8.698,1185.2
+space_shuttle,Cohete,cohete_016.png,Otsu + CLAHE,0.035,112.0,33.53,0.662,416,63.477,800.4
+space_shuttle,Cohete,cohete_017.png,Manual (T=127),0.0151,127.0,34.02,0.4426,240,36.621,2902.3
+space_shuttle,Cohete,cohete_017.png,Otsu Estandar,0.0308,89.0,82.84,0.5504,72,10.986,11709.7
+space_shuttle,Cohete,cohete_017.png,Otsu + Gaussiano,0.1438,94.0,81.92,0.5017,22,3.357,14468.0
+space_shuttle,Cohete,cohete_017.png,Otsu + CLAHE,0.0336,98.0,84.14,0.4605,16,2.441,63664.5
+space_shuttle,Cohete,cohete_018.png,Manual (T=127),0.0162,127.0,19.61,0.6689,290,44.25,451.8
+space_shuttle,Cohete,cohete_018.png,Otsu Estandar,0.0312,81.0,34.18,0.8006,137,20.905,2751.2
+space_shuttle,Cohete,cohete_018.png,Otsu + Gaussiano,0.1437,75.0,38.04,0.739,26,3.967,4390.8
+space_shuttle,Cohete,cohete_018.png,Otsu + CLAHE,0.035,102.0,36.78,0.7709,119,18.158,4788.4
+space_shuttle,Cohete,cohete_019.png,Manual (T=127),0.016,127.0,11.56,0.7947,91,13.885,1477.2
+space_shuttle,Cohete,cohete_019.png,Otsu Estandar,0.0292,110.0,12.86,0.8019,139,21.21,992.2
+space_shuttle,Cohete,cohete_019.png,Otsu + Gaussiano,0.155,106.0,13.06,0.772,22,3.357,1141.9
+space_shuttle,Cohete,cohete_019.png,Otsu + CLAHE,0.0331,105.0,25.12,0.6147,360,54.932,556.4
+space_shuttle,Cohete,cohete_020.png,Manual (T=127),0.0149,127.0,14.93,0.5092,178,27.161,535.8
+space_shuttle,Cohete,cohete_020.png,Otsu Estandar,0.0301,75.0,41.02,0.7493,130,19.836,2599.9
+space_shuttle,Cohete,cohete_020.png,Otsu + Gaussiano,0.1518,73.0,42.66,0.7184,30,4.578,2472.8
+space_shuttle,Cohete,cohete_020.png,Otsu + CLAHE,0.0342,99.0,41.95,0.6551,231,35.248,1562.9
+space_shuttle,Cohete,cohete_021.png,Manual (T=127),0.0191,127.0,18.95,0.7552,111,16.937,949.7
+space_shuttle,Cohete,cohete_021.png,Otsu Estandar,0.0332,98.0,25.91,0.7851,109,16.632,1277.7
+space_shuttle,Cohete,cohete_021.png,Otsu + Gaussiano,0.1659,93.0,27.37,0.7563,28,4.272,1264.5
+space_shuttle,Cohete,cohete_021.png,Otsu + CLAHE,0.0358,105.0,31.95,0.7281,123,18.768,1695.1
+space_shuttle,Cohete,cohete_022.png,Manual (T=127),0.0182,127.0,5.64,0.7945,17,2.594,3436.0
+space_shuttle,Cohete,cohete_022.png,Otsu Estandar,0.0346,145.0,5.38,0.7977,17,2.594,1664.8
+space_shuttle,Cohete,cohete_022.png,Otsu + Gaussiano,0.1491,142.0,5.45,0.7883,3,0.458,1699.2
+space_shuttle,Cohete,cohete_022.png,Otsu + CLAHE,0.0383,145.0,6.12,0.7712,25,3.815,1815.5
+space_shuttle,Cohete,cohete_023.png,Manual (T=127),0.0126,127.0,2.28,0.3026,128,19.531,107.4
+space_shuttle,Cohete,cohete_023.png,Otsu Estandar,0.0285,66.0,12.64,0.7113,194,29.602,419.8
+space_shuttle,Cohete,cohete_023.png,Otsu + Gaussiano,0.1333,62.0,13.04,0.6539,57,8.698,447.8
+space_shuttle,Cohete,cohete_023.png,Otsu + CLAHE,0.0331,93.0,19.65,0.6416,240,36.621,601.2
+space_shuttle,Cohete,cohete_024.png,Manual (T=127),0.0188,127.0,14.83,0.6958,191,29.144,1675.3
+space_shuttle,Cohete,cohete_024.png,Otsu Estandar,0.0406,83.0,24.82,0.7638,381,58.136,1629.7
+space_shuttle,Cohete,cohete_024.png,Otsu + Gaussiano,0.175,83.0,23.66,0.7162,50,7.629,1624.4
+space_shuttle,Cohete,cohete_024.png,Otsu + CLAHE,0.0439,88.0,37.45,0.6446,144,21.973,5327.1
+space_shuttle,Cohete,cohete_025.png,Manual (T=127),0.0153,127.0,4.18,0.3437,41,6.256,372.6
+space_shuttle,Cohete,cohete_025.png,Otsu Estandar,0.0305,52.0,47.32,0.6911,78,11.902,3817.6
+space_shuttle,Cohete,cohete_025.png,Otsu + Gaussiano,0.1356,51.0,47.73,0.6674,22,3.357,3845.8
+space_shuttle,Cohete,cohete_025.png,Otsu + CLAHE,0.0339,77.0,48.02,0.6419,108,16.479,3047.8
+space_shuttle,Cohete,cohete_026.png,Manual (T=127),0.013,127.0,16.15,0.721,203,30.975,855.9
+space_shuttle,Cohete,cohete_026.png,Otsu Estandar,0.0284,98.0,22.09,0.7711,251,38.3,788.7
+space_shuttle,Cohete,cohete_026.png,Otsu + Gaussiano,0.1624,95.0,22.25,0.7177,41,6.256,1120.2
+space_shuttle,Cohete,cohete_026.png,Otsu + CLAHE,0.0506,111.0,35.67,0.5882,480,73.242,971.8
+space_shuttle,Cohete,cohete_027.png,Manual (T=127),0.0159,127.0,17.63,0.8308,46,7.019,2767.6
+space_shuttle,Cohete,cohete_027.png,Otsu Estandar,0.0335,103.0,19.88,0.8478,52,7.935,4147.2
+space_shuttle,Cohete,cohete_027.png,Otsu + Gaussiano,0.154,101.0,20.26,0.8368,6,0.916,6332.0
+space_shuttle,Cohete,cohete_027.png,Otsu + CLAHE,0.0354,110.0,19.63,0.7872,48,7.324,4063.0
+space_shuttle,Cohete,cohete_028.png,Manual (T=127),0.0157,127.0,16.11,0.7478,95,14.496,1128.1
+space_shuttle,Cohete,cohete_028.png,Otsu Estandar,0.0319,98.0,19.84,0.776,154,23.499,1205.2
+space_shuttle,Cohete,cohete_028.png,Otsu + Gaussiano,0.1487,98.0,19.26,0.758,44,6.714,1209.0
+space_shuttle,Cohete,cohete_028.png,Otsu + CLAHE,0.0351,98.0,33.07,0.6492,217,33.112,830.1
+space_shuttle,Cohete,cohete_029.png,Manual (T=127),0.013,127.0,6.61,0.6376,35,5.341,661.7
+space_shuttle,Cohete,cohete_029.png,Otsu Estandar,0.0289,96.0,11.25,0.7041,57,8.698,548.9
+space_shuttle,Cohete,cohete_029.png,Otsu + Gaussiano,0.1371,95.0,11.28,0.6924,14,2.136,762.4
+space_shuttle,Cohete,cohete_029.png,Otsu + CLAHE,0.0334,97.0,26.73,0.5946,65,9.918,1086.0
+space_shuttle,Cohete,cohete_030.png,Manual (T=127),0.0182,127.0,17.62,0.7065,51,7.782,2278.5
+space_shuttle,Cohete,cohete_030.png,Otsu Estandar,0.0316,94.0,29.12,0.7654,23,3.51,6223.5
+space_shuttle,Cohete,cohete_030.png,Otsu + Gaussiano,0.1519,93.0,29.65,0.7613,7,1.068,4748.2
+space_shuttle,Cohete,cohete_030.png,Otsu + CLAHE,0.035,110.0,25.57,0.7188,51,7.782,1496.9
+space_shuttle,Cohete,cohete_031.png,Manual (T=127),0.0182,127.0,9.47,0.6526,136,20.752,435.4
+space_shuttle,Cohete,cohete_031.png,Otsu Estandar,0.0314,91.0,17.94,0.6979,166,25.33,1539.8
+space_shuttle,Cohete,cohete_031.png,Otsu + Gaussiano,0.1655,86.0,19.65,0.6644,20,3.052,1619.2
+space_shuttle,Cohete,cohete_031.png,Otsu + CLAHE,0.0361,112.0,23.22,0.6615,192,29.297,1674.8
+space_shuttle,Cohete,cohete_032.png,Manual (T=127),0.0143,127.0,10.45,0.5393,210,32.043,229.2
+space_shuttle,Cohete,cohete_032.png,Otsu Estandar,0.0274,80.0,29.5,0.6638,179,27.313,1063.0
+space_shuttle,Cohete,cohete_032.png,Otsu + Gaussiano,0.143,77.0,31.11,0.6229,42,6.409,1285.8
+space_shuttle,Cohete,cohete_032.png,Otsu + CLAHE,0.0341,99.0,39.81,0.5879,178,27.161,1064.7
+space_shuttle,Cohete,cohete_033.png,Manual (T=127),0.0226,127.0,14.27,0.6652,67,10.223,4205.5
+space_shuttle,Cohete,cohete_033.png,Otsu Estandar,0.0396,87.0,29.56,0.7447,19,2.899,6732.5
+space_shuttle,Cohete,cohete_033.png,Otsu + Gaussiano,0.1539,86.0,30.27,0.7413,3,0.458,6799.3
+space_shuttle,Cohete,cohete_033.png,Otsu + CLAHE,0.0364,100.0,28.25,0.7097,39,5.951,9505.0
+space_shuttle,Cohete,cohete_034.png,Manual (T=127),0.0133,127.0,67.09,0.8284,93,14.191,8752.6
+space_shuttle,Cohete,cohete_034.png,Otsu Estandar,0.0295,145.0,64.0,0.8399,85,12.97,6926.8
+space_shuttle,Cohete,cohete_034.png,Otsu + Gaussiano,0.1698,149.0,61.97,0.8163,23,3.51,6784.5
+space_shuttle,Cohete,cohete_034.png,Otsu + CLAHE,0.0335,142.0,66.03,0.8018,98,14.954,6209.5
+space_shuttle,Cohete,cohete_035.png,Manual (T=127),0.0121,127.0,74.8,0.5399,320,48.828,8349.9
+space_shuttle,Cohete,cohete_035.png,Otsu Estandar,0.03,159.0,51.93,0.7471,142,21.667,3879.5
+space_shuttle,Cohete,cohete_035.png,Otsu + Gaussiano,0.1416,160.0,50.4,0.7125,26,3.967,3142.2
+space_shuttle,Cohete,cohete_035.png,Otsu + CLAHE,0.0343,157.0,50.79,0.6728,211,32.196,3074.6
+space_shuttle,Cohete,cohete_036.png,Manual (T=127),0.0187,127.0,66.45,0.7286,272,41.504,7108.8
+space_shuttle,Cohete,cohete_036.png,Otsu Estandar,0.0315,171.0,53.44,0.8268,203,30.975,4203.5
+space_shuttle,Cohete,cohete_036.png,Otsu + Gaussiano,0.1625,172.0,52.64,0.7962,30,4.578,4210.8
+space_shuttle,Cohete,cohete_036.png,Otsu + CLAHE,0.0368,167.0,54.19,0.7879,359,54.779,2082.9
+space_shuttle,Cohete,cohete_037.png,Manual (T=127),0.0132,127.0,93.03,0.4301,43,6.561,20723.3
+space_shuttle,Cohete,cohete_037.png,Otsu Estandar,0.0297,165.0,60.39,0.6005,274,41.809,2513.6
+space_shuttle,Cohete,cohete_037.png,Otsu + Gaussiano,0.1329,167.0,57.37,0.5496,41,6.256,2451.2
+space_shuttle,Cohete,cohete_037.png,Otsu + CLAHE,0.0335,152.0,60.63,0.5344,224,34.18,2546.3
+space_shuttle,Cohete,cohete_038.png,Manual (T=127),0.013,127.0,91.11,0.5509,34,5.188,20702.2
+space_shuttle,Cohete,cohete_038.png,Otsu Estandar,0.0359,158.0,84.67,0.6039,67,10.223,6226.3
+space_shuttle,Cohete,cohete_038.png,Otsu + Gaussiano,0.1385,166.0,82.17,0.5381,29,4.425,5359.9
+space_shuttle,Cohete,cohete_038.png,Otsu + CLAHE,0.0371,146.0,82.74,0.5859,96,14.648,4597.4
+space_shuttle,Cohete,cohete_039.png,Manual (T=127),0.0172,127.0,90.48,0.4245,25,3.815,15335.2
+space_shuttle,Cohete,cohete_039.png,Otsu Estandar,0.0323,165.0,64.98,0.7364,81,12.36,4416.4
+space_shuttle,Cohete,cohete_039.png,Otsu + Gaussiano,0.1879,165.0,65.75,0.7053,36,5.493,5568.2
+space_shuttle,Cohete,cohete_039.png,Otsu + CLAHE,0.0522,148.0,64.31,0.6515,49,7.477,14143.6
+space_shuttle,Cohete,cohete_040.png,Manual (T=127),0.0116,127.0,76.65,0.5113,15,2.289,26619.2
+space_shuttle,Cohete,cohete_040.png,Otsu Estandar,0.0315,168.0,43.36,0.7024,36,5.493,5777.1
+space_shuttle,Cohete,cohete_040.png,Otsu + Gaussiano,0.1429,168.0,43.17,0.6897,13,1.984,5442.2
+space_shuttle,Cohete,cohete_040.png,Otsu + CLAHE,0.0345,162.0,38.08,0.6424,104,15.869,1923.8
+space_shuttle,Cohete,cohete_041.png,Manual (T=127),0.0119,127.0,81.66,0.6389,336,51.27,13088.2
+space_shuttle,Cohete,cohete_041.png,Otsu Estandar,0.0348,156.0,70.27,0.7505,171,26.093,45469.0
+space_shuttle,Cohete,cohete_041.png,Otsu + Gaussiano,0.1317,157.0,69.97,0.7161,11,1.678,15128.7
+space_shuttle,Cohete,cohete_041.png,Otsu + CLAHE,0.0355,146.0,76.4,0.6386,360,54.932,4893.7
+space_shuttle,Cohete,cohete_042.png,Manual (T=127),0.0166,127.0,67.7,0.7983,107,16.327,4771.2
+space_shuttle,Cohete,cohete_042.png,Otsu Estandar,0.0375,154.0,59.05,0.852,109,16.632,4125.8
+space_shuttle,Cohete,cohete_042.png,Otsu + Gaussiano,0.1549,156.0,57.43,0.8308,16,2.441,5189.4
+space_shuttle,Cohete,cohete_042.png,Otsu + CLAHE,0.0382,154.0,64.15,0.795,286,43.64,3938.9
+space_shuttle,Cohete,cohete_043.png,Manual (T=127),0.0144,127.0,68.69,0.8851,55,8.392,11289.2
+space_shuttle,Cohete,cohete_043.png,Otsu Estandar,0.0288,129.0,68.59,0.8851,56,8.545,11277.1
+space_shuttle,Cohete,cohete_043.png,Otsu + Gaussiano,0.1261,130.0,68.26,0.8641,8,1.221,11188.6
+space_shuttle,Cohete,cohete_043.png,Otsu + CLAHE,0.0334,132.0,72.14,0.7579,358,54.626,4323.3
+space_shuttle,Cohete,cohete_044.png,Manual (T=127),0.0129,127.0,69.19,0.8425,398,60.73,6245.1
+space_shuttle,Cohete,cohete_044.png,Otsu Estandar,0.0298,124.0,69.48,0.8427,393,59.967,5471.6
+space_shuttle,Cohete,cohete_044.png,Otsu + Gaussiano,0.1347,128.0,68.01,0.8046,26,3.967,4872.1
+space_shuttle,Cohete,cohete_044.png,Otsu + CLAHE,0.0338,131.0,65.57,0.6855,318,48.523,3875.5
+space_shuttle,Cohete,cohete_045.png,Manual (T=127),0.0165,127.0,61.88,0.8965,96,14.648,4974.1
+space_shuttle,Cohete,cohete_045.png,Otsu Estandar,0.0352,150.0,59.64,0.905,69,10.529,4764.9
+space_shuttle,Cohete,cohete_045.png,Otsu + Gaussiano,0.1623,153.0,57.97,0.8883,23,3.51,9499.6
+space_shuttle,Cohete,cohete_045.png,Otsu + CLAHE,0.0367,154.0,63.08,0.8405,149,22.736,3983.6
+space_shuttle,Cohete,cohete_046.png,Manual (T=127),0.0127,127.0,64.8,0.8648,131,19.989,5877.2
+space_shuttle,Cohete,cohete_046.png,Otsu Estandar,0.0284,124.0,65.11,0.8651,133,20.294,6887.5
+space_shuttle,Cohete,cohete_046.png,Otsu + Gaussiano,0.1309,125.0,64.77,0.8384,20,3.052,6893.8
+space_shuttle,Cohete,cohete_046.png,Otsu + CLAHE,0.0316,128.0,66.01,0.767,308,46.997,4242.9
+space_shuttle,Cohete,cohete_047.png,Manual (T=127),0.0117,127.0,87.84,0.5821,70,10.681,20396.8
+space_shuttle,Cohete,cohete_047.png,Otsu Estandar,0.0345,171.0,68.51,0.7189,316,48.218,7434.5
+space_shuttle,Cohete,cohete_047.png,Otsu + Gaussiano,0.1385,178.0,61.75,0.6723,60,9.155,3984.8
+space_shuttle,Cohete,cohete_047.png,Otsu + CLAHE,0.0396,155.0,74.88,0.6432,220,33.569,4880.1
+space_shuttle,Cohete,cohete_048.png,Manual (T=127),0.0151,127.0,86.94,0.5158,193,29.449,14534.1
+space_shuttle,Cohete,cohete_048.png,Otsu Estandar,0.0289,127.0,86.94,0.5158,193,29.449,14534.1
+space_shuttle,Cohete,cohete_048.png,Otsu + Gaussiano,0.1469,168.0,44.56,0.3948,78,11.902,3469.2
+space_shuttle,Cohete,cohete_048.png,Otsu + CLAHE,0.0321,157.0,48.21,0.4103,585,89.264,1276.7
+space_shuttle,Cohete,cohete_049.png,Manual (T=127),0.0116,127.0,78.02,0.6868,118,18.005,13001.9
+space_shuttle,Cohete,cohete_049.png,Otsu Estandar,0.0406,134.0,77.01,0.6897,128,19.531,25718.5
+space_shuttle,Cohete,cohete_049.png,Otsu + Gaussiano,0.1446,137.0,77.27,0.6199,7,1.068,12925.1
+space_shuttle,Cohete,cohete_049.png,Otsu + CLAHE,0.0376,131.0,75.46,0.5935,156,23.804,8677.4
+space_shuttle,Cohete,cohete_050.png,Manual (T=127),0.0156,127.0,65.4,0.8668,148,22.583,8540.4
+space_shuttle,Cohete,cohete_050.png,Otsu Estandar,0.03,126.0,65.5,0.8668,145,22.125,8544.4
+space_shuttle,Cohete,cohete_050.png,Otsu + Gaussiano,0.1463,129.0,64.47,0.8423,13,1.984,10551.1
+space_shuttle,Cohete,cohete_050.png,Otsu + CLAHE,0.0339,131.0,68.65,0.7868,154,23.499,4538.9

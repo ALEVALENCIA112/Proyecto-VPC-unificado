@@ -1,0 +1,17 @@
+nombre_clase,tecnica,umbral_promedio,umbral_std,separabilidad_prom,densidad_contornos_prom
+Bus,Manual (T=127),127.0,0.0,0.6076,35.5408
+Bus,Otsu + CLAHE,121.64,19.3167,0.6376,33.4442
+Bus,Otsu + Gaussiano,112.14,34.911,0.6613,6.4941
+Bus,Otsu Estandar,111.3,31.1974,0.7143,30.9326
+Cohete,Manual (T=127),127.0,0.0,0.6384,25.0152
+Cohete,Otsu + CLAHE,124.06,21.9939,0.6349,32.4524
+Cohete,Otsu + Gaussiano,119.98,33.0056,0.6826,4.48
+Cohete,Otsu Estandar,119.28,31.1933,0.7232,23.2758
+Jeep,Manual (T=127),127.0,0.0,0.6544,50.6958
+Jeep,Otsu + CLAHE,123.54,16.8259,0.6091,52.3377
+Jeep,Otsu + Gaussiano,114.68,29.2222,0.6501,7.3364
+Jeep,Otsu Estandar,114.92,26.9003,0.7115,45.7886
+Tractor,Manual (T=127),127.0,0.0,0.6399,49.6735
+Tractor,Otsu + CLAHE,124.78,18.6955,0.6186,53.4331
+Tractor,Otsu + Gaussiano,115.1,30.7745,0.6623,8.4808
+Tractor,Otsu Estandar,114.84,29.698,0.7207,50.0122

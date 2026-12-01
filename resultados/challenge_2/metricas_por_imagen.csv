@@ -1,0 +1,361 @@
+clase,clase_nombre,grupo,archivo,tecnica,media,desviacion,entropia,saturacion_pct
+school_bus,Bus,Subexpuesta,bus_028.png,Original,24.164,20.701,5.6819,5.913
+school_bus,Bus,Subexpuesta,bus_028.png,Funcion Cuadrada,3.944,7.789,3.135,81.937
+school_bus,Bus,Subexpuesta,bus_028.png,Funcion Raiz Cuadrada,72.84,29.318,5.6694,0.191
+school_bus,Bus,Subexpuesta,bus_025.png,Original,49.702,44.574,6.7768,21.814
+school_bus,Bus,Subexpuesta,bus_025.png,Funcion Cuadrada,17.452,25.945,4.9597,44.749
+school_bus,Bus,Subexpuesta,bus_025.png,Funcion Raiz Cuadrada,97.276,56.662,6.6542,4.453
+school_bus,Bus,Subexpuesta,bus_019.png,Original,55.598,82.523,6.0647,45.52
+school_bus,Bus,Subexpuesta,bus_019.png,Funcion Cuadrada,38.8,72.736,3.9079,68.016
+school_bus,Bus,Subexpuesta,bus_019.png,Funcion Raiz Cuadrada,83.892,84.497,5.861,15.833
+school_bus,Bus,Subexpuesta,bus_029.png,Original,56.418,29.792,6.7341,0.363
+school_bus,Bus,Subexpuesta,bus_029.png,Funcion Cuadrada,15.989,18.972,5.3364,28.427
+school_bus,Bus,Subexpuesta,bus_029.png,Funcion Raiz Cuadrada,115.666,31.848,6.6438,0.092
+school_bus,Bus,Subexpuesta,bus_032.png,Original,58.208,43.133,6.9442,2.245
+school_bus,Bus,Subexpuesta,bus_032.png,Funcion Cuadrada,20.579,28.134,5.4107,49.864
+school_bus,Bus,Subexpuesta,bus_032.png,Funcion Raiz Cuadrada,113.492,44.187,6.7902,0.087
+school_bus,Bus,Subexpuesta,bus_022.png,Original,60.027,46.376,7.0271,1.353
+school_bus,Bus,Subexpuesta,bus_022.png,Funcion Cuadrada,22.548,31.306,5.4763,47.687
+school_bus,Bus,Subexpuesta,bus_022.png,Funcion Raiz Cuadrada,114.238,47.431,6.851,0.238
+school_bus,Bus,Subexpuesta,bus_023.png,Original,62.225,70.336,6.506,38.319
+school_bus,Bus,Subexpuesta,bus_023.png,Funcion Cuadrada,34.558,52.598,4.9263,53.947
+school_bus,Bus,Subexpuesta,bus_023.png,Funcion Raiz Cuadrada,96.417,81.045,6.27,19.374
+school_bus,Bus,Subexpuesta,bus_031.png,Original,65.595,46.209,7.328,4.793
+school_bus,Bus,Subexpuesta,bus_031.png,Funcion Cuadrada,25.223,30.998,5.9119,33.777
+school_bus,Bus,Subexpuesta,bus_031.png,Funcion Raiz Cuadrada,119.687,48.962,7.1341,0.313
+school_bus,Bus,Subexpuesta,bus_027.png,Original,66.154,48.367,7.3155,6.488
+school_bus,Bus,Subexpuesta,bus_027.png,Funcion Cuadrada,26.326,35.021,5.9008,32.401
+school_bus,Bus,Subexpuesta,bus_027.png,Funcion Raiz Cuadrada,119.677,50.407,7.1266,0.424
+school_bus,Bus,Subexpuesta,bus_030.png,Original,66.167,63.381,7.2315,2.956
+school_bus,Bus,Subexpuesta,bus_030.png,Funcion Cuadrada,32.913,58.114,5.607,48.122
+school_bus,Bus,Subexpuesta,bus_030.png,Funcion Raiz Cuadrada,116.608,57.188,7.0374,0.739
+school_bus,Bus,Sobreexpuesta,bus_045.png,Original,182.146,56.867,6.7458,0.52
+school_bus,Bus,Sobreexpuesta,bus_045.png,Funcion Cuadrada,142.811,69.182,6.586,4.372
+school_bus,Bus,Sobreexpuesta,bus_045.png,Funcion Raiz Cuadrada,211.565,40.865,5.9833,1.347
+school_bus,Bus,Sobreexpuesta,bus_048.png,Original,180.962,75.534,6.8537,34.492
+school_bus,Bus,Sobreexpuesta,bus_048.png,Funcion Cuadrada,150.769,94.097,6.5751,28.693
+school_bus,Bus,Sobreexpuesta,bus_048.png,Funcion Raiz Cuadrada,207.687,54.327,6.1678,37.518
+school_bus,Bus,Sobreexpuesta,bus_034.png,Original,170.914,67.872,7.5005,9.874
+school_bus,Bus,Sobreexpuesta,bus_034.png,Funcion Cuadrada,132.617,81.146,7.2407,10.883
+school_bus,Bus,Sobreexpuesta,bus_034.png,Funcion Raiz Cuadrada,203.291,47.408,6.8502,11.275
+school_bus,Bus,Sobreexpuesta,bus_040.png,Original,169.959,68.098,7.4853,4.579
+school_bus,Bus,Sobreexpuesta,bus_040.png,Funcion Cuadrada,131.462,73.07,7.1635,7.584
+school_bus,Bus,Sobreexpuesta,bus_040.png,Funcion Raiz Cuadrada,200.006,57.75,6.7701,2.621
+school_bus,Bus,Sobreexpuesta,bus_042.png,Original,169.553,73.819,6.9283,26.268
+school_bus,Bus,Sobreexpuesta,bus_042.png,Funcion Cuadrada,134.088,91.837,6.6315,29.289
+school_bus,Bus,Sobreexpuesta,bus_042.png,Funcion Raiz Cuadrada,201.26,52.143,6.4544,27.95
+school_bus,Bus,Sobreexpuesta,bus_037.png,Original,168.677,68.783,7.102,0.433
+school_bus,Bus,Sobreexpuesta,bus_037.png,Funcion Cuadrada,130.141,73.469,6.7541,9.561
+school_bus,Bus,Sobreexpuesta,bus_037.png,Funcion Raiz Cuadrada,200.404,53.516,6.4242,0.697
+school_bus,Bus,Sobreexpuesta,bus_036.png,Original,164.413,55.505,7.6853,4.449
+school_bus,Bus,Sobreexpuesta,bus_036.png,Funcion Cuadrada,118.072,66.982,7.5038,5.022
+school_bus,Bus,Sobreexpuesta,bus_036.png,Funcion Raiz Cuadrada,200.978,39.042,6.9981,6.239
+school_bus,Bus,Sobreexpuesta,bus_049.png,Original,162.917,65.181,7.5156,0.731
+school_bus,Bus,Sobreexpuesta,bus_049.png,Funcion Cuadrada,120.748,70.473,7.1949,7.887
+school_bus,Bus,Sobreexpuesta,bus_049.png,Funcion Raiz Cuadrada,197.531,50.262,6.8374,0.45
+school_bus,Bus,Sobreexpuesta,bus_035.png,Original,149.677,79.121,7.348,16.328
+school_bus,Bus,Sobreexpuesta,bus_035.png,Funcion Cuadrada,112.359,94.244,6.8799,19.115
+school_bus,Bus,Sobreexpuesta,bus_035.png,Funcion Raiz Cuadrada,186.541,57.754,6.7697,25.101
+school_bus,Bus,Sobreexpuesta,bus_041.png,Original,147.907,81.921,7.4461,6.023
+school_bus,Bus,Sobreexpuesta,bus_041.png,Funcion Cuadrada,112.078,90.9,6.8548,15.68
+school_bus,Bus,Sobreexpuesta,bus_041.png,Funcion Raiz Cuadrada,182.933,64.987,6.8511,13.484
+school_bus,Bus,Bajo contraste,bus_005.png,Original,88.56,32.794,6.9249,0.018
+school_bus,Bus,Bajo contraste,bus_005.png,Funcion Cuadrada,34.955,25.565,6.2228,4.567
+school_bus,Bus,Bajo contraste,bus_005.png,Funcion Raiz Cuadrada,147.497,28.698,6.6392,0.038
+school_bus,Bus,Bajo contraste,bus_016.png,Original,90.637,37.54,7.1642,1.457
+school_bus,Bus,Bajo contraste,bus_016.png,Funcion Cuadrada,37.711,28.944,6.4354,6.226
+school_bus,Bus,Bajo contraste,bus_016.png,Funcion Raiz Cuadrada,147.9,35.071,6.8485,0.114
+school_bus,Bus,Bajo contraste,bus_011.png,Original,129.535,37.854,7.1176,0.011
+school_bus,Bus,Bajo contraste,bus_011.png,Funcion Cuadrada,71.38,38.251,6.8857,0.063
+school_bus,Bus,Bajo contraste,bus_011.png,Funcion Raiz Cuadrada,179.611,27.84,6.5689,0.017
+school_bus,Bus,Bajo contraste,bus_026.png,Original,66.654,37.958,7.014,0.475
+school_bus,Bus,Bajo contraste,bus_026.png,Funcion Cuadrada,23.07,29.174,5.8188,20.723
+school_bus,Bus,Bajo contraste,bus_026.png,Funcion Raiz Cuadrada,125.225,36.198,6.861,0.374
+school_bus,Bus,Bajo contraste,bus_002.png,Original,110.647,39.566,7.2651,0.041
+school_bus,Bus,Bajo contraste,bus_002.png,Funcion Cuadrada,54.102,33.935,6.83,3.853
+school_bus,Bus,Bajo contraste,bus_002.png,Funcion Raiz Cuadrada,164.757,32.663,6.822,0.078
+school_bus,Bus,Bajo contraste,bus_013.png,Original,112.576,42.568,7.2809,0.044
+school_bus,Bus,Bajo contraste,bus_013.png,Funcion Cuadrada,56.777,40.933,6.8491,0.728
+school_bus,Bus,Bajo contraste,bus_013.png,Funcion Raiz Cuadrada,166.241,32.63,6.8394,0.09
+school_bus,Bus,Bajo contraste,bus_014.png,Original,143.908,42.616,7.0603,0.092
+school_bus,Bus,Bajo contraste,bus_014.png,Funcion Cuadrada,88.276,45.099,6.8752,0.786
+school_bus,Bus,Bajo contraste,bus_014.png,Funcion Raiz Cuadrada,189.028,30.949,6.4411,0.232
+school_bus,Bus,Bajo contraste,bus_004.png,Original,137.478,43.045,6.9493,1.318
+school_bus,Bus,Bajo contraste,bus_004.png,Funcion Cuadrada,81.373,49.032,6.7516,2.347
+school_bus,Bus,Bajo contraste,bus_004.png,Funcion Raiz Cuadrada,184.469,31.996,6.3432,4.105
+school_bus,Bus,Bajo contraste,bus_010.png,Original,99.953,47.194,7.5592,0.401
+school_bus,Bus,Bajo contraste,bus_010.png,Funcion Cuadrada,47.893,42.159,6.8871,8.781
+school_bus,Bus,Bajo contraste,bus_010.png,Funcion Raiz Cuadrada,154.558,39.94,7.194,0.256
+school_bus,Bus,Bajo contraste,bus_008.png,Original,109.198,47.265,7.4683,2.51
+school_bus,Bus,Bajo contraste,bus_008.png,Funcion Cuadrada,55.499,43.158,6.9459,5.745
+school_bus,Bus,Bajo contraste,bus_008.png,Funcion Raiz Cuadrada,161.566,41.668,7.0447,0.708
+jeep,Jeep,Subexpuesta,jeep_023.png,Original,32.674,39.823,6.2735,23.822
+jeep,Jeep,Subexpuesta,jeep_023.png,Funcion Cuadrada,10.4,28.759,4.0696,71.216
+jeep,Jeep,Subexpuesta,jeep_023.png,Funcion Raiz Cuadrada,75.596,51.136,6.2208,13.347
+jeep,Jeep,Subexpuesta,jeep_024.png,Original,49.262,63.038,6.7355,10.03
+jeep,Jeep,Subexpuesta,jeep_024.png,Funcion Cuadrada,25.067,58.517,4.5958,69.353
+jeep,Jeep,Subexpuesta,jeep_024.png,Funcion Raiz Cuadrada,95.481,58.62,6.6125,3.688
+jeep,Jeep,Subexpuesta,jeep_020.png,Original,50.419,39.623,6.9728,7.394
+jeep,Jeep,Subexpuesta,jeep_020.png,Funcion Cuadrada,16.118,29.308,5.2247,43.867
+jeep,Jeep,Subexpuesta,jeep_020.png,Funcion Raiz Cuadrada,104.389,44.233,6.8759,1.476
+jeep,Jeep,Subexpuesta,jeep_028.png,Original,51.835,47.495,6.9611,17.036
+jeep,Jeep,Subexpuesta,jeep_028.png,Funcion Cuadrada,19.365,31.631,5.1498,45.122
+jeep,Jeep,Subexpuesta,jeep_028.png,Funcion Raiz Cuadrada,101.395,54.226,6.8361,0.539
+jeep,Jeep,Subexpuesta,jeep_026.png,Original,52.264,53.33,6.7323,0.078
+jeep,Jeep,Subexpuesta,jeep_026.png,Funcion Cuadrada,21.853,44.063,5.019,56.111
+jeep,Jeep,Subexpuesta,jeep_026.png,Funcion Raiz Cuadrada,103.772,50.551,6.6083,0.002
+jeep,Jeep,Subexpuesta,jeep_021.png,Original,60.031,46.719,7.2145,3.282
+jeep,Jeep,Subexpuesta,jeep_021.png,Funcion Cuadrada,22.682,35.405,5.6637,42.143
+jeep,Jeep,Subexpuesta,jeep_021.png,Funcion Raiz Cuadrada,114.307,47.282,7.0555,1.054
+jeep,Jeep,Subexpuesta,jeep_033.png,Original,62.669,64.639,7.2803,8.919
+jeep,Jeep,Subexpuesta,jeep_033.png,Funcion Cuadrada,31.759,55.539,5.4823,51.193
+jeep,Jeep,Subexpuesta,jeep_033.png,Funcion Raiz Cuadrada,109.997,62.27,7.0864,1.521
+jeep,Jeep,Subexpuesta,jeep_027.png,Original,63.882,48.997,7.2059,0.795
+jeep,Jeep,Subexpuesta,jeep_027.png,Funcion Cuadrada,25.422,37.658,5.7595,39.819
+jeep,Jeep,Subexpuesta,jeep_027.png,Funcion Raiz Cuadrada,118.9,46.364,7.0358,0.006
+jeep,Jeep,Subexpuesta,jeep_019.png,Original,64.145,64.105,7.3285,13.85
+jeep,Jeep,Subexpuesta,jeep_019.png,Funcion Cuadrada,32.234,53.74,5.5834,47.664
+jeep,Jeep,Subexpuesta,jeep_019.png,Funcion Raiz Cuadrada,110.929,63.633,7.1347,2.638
+jeep,Jeep,Subexpuesta,jeep_032.png,Original,64.354,53.132,7.3261,2.791
+jeep,Jeep,Subexpuesta,jeep_032.png,Funcion Cuadrada,27.308,45.594,5.8267,38.658
+jeep,Jeep,Subexpuesta,jeep_032.png,Funcion Raiz Cuadrada,118.017,49.794,7.1568,1.077
+jeep,Jeep,Sobreexpuesta,jeep_046.png,Original,174.428,64.029,6.7364,2.986
+jeep,Jeep,Sobreexpuesta,jeep_046.png,Funcion Cuadrada,135.402,64.695,6.4184,7.788
+jeep,Jeep,Sobreexpuesta,jeep_046.png,Funcion Raiz Cuadrada,203.836,54.184,6.0068,0.83
+jeep,Jeep,Sobreexpuesta,jeep_035.png,Original,166.344,61.828,7.6299,8.255
+jeep,Jeep,Sobreexpuesta,jeep_035.png,Funcion Cuadrada,123.462,77.558,7.4301,7.112
+jeep,Jeep,Sobreexpuesta,jeep_035.png,Funcion Raiz Cuadrada,201.413,42.748,6.9357,13.506
+jeep,Jeep,Sobreexpuesta,jeep_048.png,Original,165.913,82.751,7.5458,12.369
+jeep,Jeep,Sobreexpuesta,jeep_048.png,Funcion Cuadrada,134.787,91.765,7.0495,18.704
+jeep,Jeep,Sobreexpuesta,jeep_048.png,Funcion Raiz Cuadrada,195.458,63.87,6.9167,18.243
+jeep,Jeep,Sobreexpuesta,jeep_037.png,Original,162.976,81.235,7.2081,5.777
+jeep,Jeep,Sobreexpuesta,jeep_037.png,Funcion Cuadrada,130.047,84.753,6.6742,13.914
+jeep,Jeep,Sobreexpuesta,jeep_037.png,Funcion Raiz Cuadrada,192.653,66.628,6.5857,4.59
+jeep,Jeep,Sobreexpuesta,jeep_008.png,Original,161.03,46.838,7.1989,0.328
+jeep,Jeep,Sobreexpuesta,jeep_008.png,Funcion Cuadrada,110.271,48.692,7.0261,4.059
+jeep,Jeep,Sobreexpuesta,jeep_008.png,Funcion Raiz Cuadrada,199.273,36.823,6.5019,0.014
+jeep,Jeep,Sobreexpuesta,jeep_036.png,Original,160.532,52.776,7.2666,0.22
+jeep,Jeep,Sobreexpuesta,jeep_036.png,Funcion Cuadrada,111.96,59.813,7.087,4.457
+jeep,Jeep,Sobreexpuesta,jeep_036.png,Funcion Raiz Cuadrada,198.454,39.452,6.5764,0.154
+jeep,Jeep,Sobreexpuesta,jeep_044.png,Original,159.03,68.603,6.7715,0.514
+jeep,Jeep,Sobreexpuesta,jeep_044.png,Funcion Cuadrada,117.515,80.695,6.447,6.842
+jeep,Jeep,Sobreexpuesta,jeep_044.png,Funcion Raiz Cuadrada,194.736,50.785,6.2912,1.996
+jeep,Jeep,Sobreexpuesta,jeep_050.png,Original,158.165,44.162,6.5288,0.529
+jeep,Jeep,Sobreexpuesta,jeep_050.png,Funcion Cuadrada,105.735,39.433,6.3179,5.962
+jeep,Jeep,Sobreexpuesta,jeep_050.png,Funcion Raiz Cuadrada,197.18,38.045,5.8356,0.07
+jeep,Jeep,Sobreexpuesta,jeep_038.png,Original,158.116,57.458,7.2613,0.56
+jeep,Jeep,Sobreexpuesta,jeep_038.png,Funcion Cuadrada,110.977,66.511,7.0376,3.291
+jeep,Jeep,Sobreexpuesta,jeep_038.png,Funcion Raiz Cuadrada,196.43,41.597,6.6038,0.327
+jeep,Jeep,Sobreexpuesta,jeep_043.png,Original,157.546,61.589,6.3684,2.37
+jeep,Jeep,Sobreexpuesta,jeep_043.png,Funcion Cuadrada,112.261,55.406,5.9705,10.699
+jeep,Jeep,Sobreexpuesta,jeep_043.png,Funcion Raiz Cuadrada,193.118,53.704,5.704,0.655
+jeep,Jeep,Bajo contraste,jeep_017.png,Original,128.345,35.024,7.0666,0.302
+jeep,Jeep,Bajo contraste,jeep_017.png,Funcion Cuadrada,69.36,39.298,6.8521,0.156
+jeep,Jeep,Bajo contraste,jeep_017.png,Funcion Raiz Cuadrada,179.255,24.319,6.513,0.604
+jeep,Jeep,Bajo contraste,jeep_025.png,Original,69.154,37.93,6.7888,1.097
+jeep,Jeep,Bajo contraste,jeep_025.png,Funcion Cuadrada,24.407,30.331,5.6406,17.221
+jeep,Jeep,Bajo contraste,jeep_025.png,Funcion Raiz Cuadrada,128.051,35.24,6.626,0.073
+jeep,Jeep,Bajo contraste,jeep_013.png,Original,74.806,40.337,7.0738,0.142
+jeep,Jeep,Bajo contraste,jeep_013.png,Funcion Cuadrada,28.326,32.117,6.0529,13.765
+jeep,Jeep,Bajo contraste,jeep_013.png,Funcion Raiz Cuadrada,133.5,35.333,6.8817,0.18
+jeep,Jeep,Bajo contraste,jeep_009.png,Original,117.289,41.319,7.0703,0.285
+jeep,Jeep,Bajo contraste,jeep_009.png,Funcion Cuadrada,60.616,42.793,6.6889,0.081
+jeep,Jeep,Bajo contraste,jeep_009.png,Funcion Raiz Cuadrada,170.326,29.894,6.6043,0.551
+jeep,Jeep,Bajo contraste,jeep_001.png,Original,118.639,41.377,7.2461,0.04
+jeep,Jeep,Bajo contraste,jeep_001.png,Funcion Cuadrada,61.86,39.333,6.8885,2.734
+jeep,Jeep,Bajo contraste,jeep_001.png,Funcion Raiz Cuadrada,170.846,32.551,6.7567,0.038
+jeep,Jeep,Bajo contraste,jeep_002.png,Original,84.783,42.878,7.3137,1.854
+jeep,Jeep,Bajo contraste,jeep_002.png,Funcion Cuadrada,35.37,28.124,6.3898,19.186
+jeep,Jeep,Bajo contraste,jeep_002.png,Funcion Raiz Cuadrada,140.515,43.237,7.0128,0.105
+jeep,Jeep,Bajo contraste,jeep_022.png,Original,70.009,43.372,7.2624,0.401
+jeep,Jeep,Bajo contraste,jeep_022.png,Funcion Cuadrada,26.585,29.869,6.032,30.821
+jeep,Jeep,Bajo contraste,jeep_022.png,Funcion Raiz Cuadrada,126.609,42.63,7.0561,0.072
+jeep,Jeep,Bajo contraste,jeep_003.png,Original,96.424,43.578,7.4397,0.853
+jeep,Jeep,Bajo contraste,jeep_003.png,Funcion Cuadrada,43.878,35.622,6.7423,10.179
+jeep,Jeep,Bajo contraste,jeep_003.png,Funcion Raiz Cuadrada,151.797,39.275,7.0823,0.211
+jeep,Jeep,Bajo contraste,jeep_016.png,Original,121.179,44.035,7.4219,0.612
+jeep,Jeep,Bajo contraste,jeep_016.png,Funcion Cuadrada,65.154,46.8,7.0733,2.054
+jeep,Jeep,Bajo contraste,jeep_016.png,Funcion Raiz Cuadrada,172.706,32.661,6.921,1.149
+jeep,Jeep,Bajo contraste,jeep_012.png,Original,133.164,44.295,7.3265,0.607
+jeep,Jeep,Bajo contraste,jeep_012.png,Funcion Cuadrada,77.196,42.951,7.045,3.302
+jeep,Jeep,Bajo contraste,jeep_012.png,Funcion Raiz Cuadrada,180.944,34.773,6.7597,0.536
+tractor,Tractor,Subexpuesta,tractor_020.png,Original,13.67,15.936,4.784,19.397
+tractor,Tractor,Subexpuesta,tractor_020.png,Funcion Cuadrada,1.644,5.886,1.9007,92.746
+tractor,Tractor,Subexpuesta,tractor_020.png,Funcion Raiz Cuadrada,53.594,24.734,4.7778,0.012
+tractor,Tractor,Subexpuesta,tractor_019.png,Original,48.206,39.143,6.7812,1.622
+tractor,Tractor,Subexpuesta,tractor_019.png,Funcion Cuadrada,15.13,30.6,5.0217,50.485
+tractor,Tractor,Subexpuesta,tractor_019.png,Funcion Raiz Cuadrada,103.785,38.913,6.699,0.482
+tractor,Tractor,Subexpuesta,tractor_032.png,Original,51.215,28.03,6.6914,1.833
+tractor,Tractor,Subexpuesta,tractor_032.png,Funcion Cuadrada,13.37,14.322,5.15,34.23
+tractor,Tractor,Subexpuesta,tractor_032.png,Funcion Raiz Cuadrada,109.591,32.265,6.6174,0.0
+tractor,Tractor,Subexpuesta,tractor_028.png,Original,57.601,53.017,7.2401,8.189
+tractor,Tractor,Subexpuesta,tractor_028.png,Funcion Cuadrada,24.024,43.187,5.5234,45.016
+tractor,Tractor,Subexpuesta,tractor_028.png,Funcion Raiz Cuadrada,108.897,53.156,7.0913,1.288
+tractor,Tractor,Subexpuesta,tractor_023.png,Original,58.312,68.577,6.8728,26.871
+tractor,Tractor,Subexpuesta,tractor_023.png,Funcion Cuadrada,31.738,54.267,4.8676,58.205
+tractor,Tractor,Subexpuesta,tractor_023.png,Funcion Raiz Cuadrada,98.998,71.198,6.6679,1.154
+tractor,Tractor,Subexpuesta,tractor_030.png,Original,61.352,58.89,7.2172,8.232
+tractor,Tractor,Subexpuesta,tractor_030.png,Funcion Cuadrada,28.356,52.867,5.5536,43.091
+tractor,Tractor,Subexpuesta,tractor_030.png,Funcion Raiz Cuadrada,112.028,55.588,7.0593,0.522
+tractor,Tractor,Subexpuesta,tractor_024.png,Original,61.606,57.352,7.2217,6.624
+tractor,Tractor,Subexpuesta,tractor_024.png,Funcion Cuadrada,27.769,43.013,5.5063,48.502
+tractor,Tractor,Subexpuesta,tractor_024.png,Funcion Raiz Cuadrada,111.58,57.064,7.0422,0.465
+tractor,Tractor,Subexpuesta,tractor_018.png,Original,64.322,41.333,7.2387,3.311
+tractor,Tractor,Subexpuesta,tractor_018.png,Funcion Cuadrada,22.912,27.326,5.8724,29.72
+tractor,Tractor,Subexpuesta,tractor_018.png,Funcion Raiz Cuadrada,120.387,43.647,7.0721,0.192
+tractor,Tractor,Subexpuesta,tractor_031.png,Original,64.831,62.621,7.2036,18.372
+tractor,Tractor,Subexpuesta,tractor_031.png,Funcion Cuadrada,31.837,55.137,5.6169,45.912
+tractor,Tractor,Subexpuesta,tractor_031.png,Funcion Raiz Cuadrada,110.52,65.662,7.0174,11.256
+tractor,Tractor,Subexpuesta,tractor_025.png,Original,64.996,53.547,7.2329,5.634
+tractor,Tractor,Subexpuesta,tractor_025.png,Funcion Cuadrada,27.811,50.58,5.7815,31.766
+tractor,Tractor,Subexpuesta,tractor_025.png,Funcion Raiz Cuadrada,118.999,49.076,7.0808,2.361
+tractor,Tractor,Sobreexpuesta,tractor_043.png,Original,189.405,69.206,7.0528,1.744
+tractor,Tractor,Sobreexpuesta,tractor_043.png,Funcion Cuadrada,159.476,77.315,6.7786,7.301
+tractor,Tractor,Sobreexpuesta,tractor_043.png,Funcion Raiz Cuadrada,213.598,51.567,6.2762,5.333
+tractor,Tractor,Sobreexpuesta,tractor_044.png,Original,182.154,51.885,7.2879,4.573
+tractor,Tractor,Sobreexpuesta,tractor_044.png,Funcion Cuadrada,140.668,62.064,7.1543,5.367
+tractor,Tractor,Sobreexpuesta,tractor_044.png,Funcion Raiz Cuadrada,212.292,37.134,6.5302,6.819
+tractor,Tractor,Sobreexpuesta,tractor_037.png,Original,175.263,76.17,7.4759,10.956
+tractor,Tractor,Sobreexpuesta,tractor_037.png,Funcion Cuadrada,143.187,89.627,7.1384,12.343
+tractor,Tractor,Sobreexpuesta,tractor_037.png,Funcion Raiz Cuadrada,203.932,55.498,6.7859,18.657
+tractor,Tractor,Sobreexpuesta,tractor_045.png,Original,168.415,75.431,7.1212,0.966
+tractor,Tractor,Sobreexpuesta,tractor_045.png,Funcion Cuadrada,133.564,81.013,6.7046,10.573
+tractor,Tractor,Sobreexpuesta,tractor_045.png,Funcion Raiz Cuadrada,198.728,58.721,6.4544,0.574
+tractor,Tractor,Sobreexpuesta,tractor_039.png,Original,166.53,64.727,7.6394,10.44
+tractor,Tractor,Sobreexpuesta,tractor_039.png,Funcion Cuadrada,125.169,80.193,7.4154,8.571
+tractor,Tractor,Sobreexpuesta,tractor_039.png,Funcion Raiz Cuadrada,201.324,43.813,6.9873,12.804
+tractor,Tractor,Sobreexpuesta,tractor_046.png,Original,162.937,71.854,6.9573,23.851
+tractor,Tractor,Sobreexpuesta,tractor_046.png,Funcion Cuadrada,124.341,91.692,6.6851,21.637
+tractor,Tractor,Sobreexpuesta,tractor_046.png,Funcion Raiz Cuadrada,198.09,47.89,6.488,25.807
+tractor,Tractor,Sobreexpuesta,tractor_034.png,Original,161.607,42.809,6.8807,0.519
+tractor,Tractor,Sobreexpuesta,tractor_034.png,Funcion Cuadrada,109.59,43.546,6.7263,2.29
+tractor,Tractor,Sobreexpuesta,tractor_034.png,Funcion Raiz Cuadrada,200.185,33.676,6.1798,0.037
+tractor,Tractor,Sobreexpuesta,tractor_036.png,Original,161.575,61.184,6.9419,0.067
+tractor,Tractor,Sobreexpuesta,tractor_036.png,Funcion Cuadrada,117.038,72.778,6.7005,3.067
+tractor,Tractor,Sobreexpuesta,tractor_036.png,Funcion Raiz Cuadrada,198.274,43.327,6.2797,0.124
+tractor,Tractor,Sobreexpuesta,tractor_048.png,Original,160.26,66.576,7.4327,1.318
+tractor,Tractor,Sobreexpuesta,tractor_048.png,Funcion Cuadrada,118.102,69.316,7.0672,7.84
+tractor,Tractor,Sobreexpuesta,tractor_048.png,Funcion Raiz Cuadrada,195.203,52.634,6.7757,0.633
+tractor,Tractor,Sobreexpuesta,tractor_041.png,Original,159.5,79.633,6.5425,33.875
+tractor,Tractor,Sobreexpuesta,tractor_041.png,Funcion Cuadrada,124.589,98.791,6.161,10.329
+tractor,Tractor,Sobreexpuesta,tractor_041.png,Funcion Raiz Cuadrada,193.542,56.303,5.9335,36.429
+tractor,Tractor,Bajo contraste,tractor_008.png,Original,138.551,31.861,6.775,0.029
+tractor,Tractor,Bajo contraste,tractor_008.png,Funcion Cuadrada,79.213,30.394,6.6333,1.83
+tractor,Tractor,Bajo contraste,tractor_008.png,Funcion Raiz Cuadrada,186.29,25.089,6.1561,0.101
+tractor,Tractor,Bajo contraste,tractor_003.png,Original,81.83,38.799,7.1484,0.0
+tractor,Tractor,Bajo contraste,tractor_003.png,Funcion Cuadrada,32.147,28.437,6.2794,11.906
+tractor,Tractor,Bajo contraste,tractor_003.png,Funcion Raiz Cuadrada,140.247,34.527,6.8992,0.0
+tractor,Tractor,Bajo contraste,tractor_009.png,Original,131.705,39.618,7.3231,0.179
+tractor,Tractor,Bajo contraste,tractor_009.png,Funcion Cuadrada,74.137,43.047,7.0984,0.261
+tractor,Tractor,Bajo contraste,tractor_009.png,Funcion Raiz Cuadrada,181.084,28.116,6.7629,0.296
+tractor,Tractor,Bajo contraste,tractor_026.png,Original,73.041,39.865,7.1613,0.574
+tractor,Tractor,Bajo contraste,tractor_026.png,Funcion Cuadrada,27.149,31.583,6.0832,16.299
+tractor,Tractor,Bajo contraste,tractor_026.png,Funcion Raiz Cuadrada,131.464,36.605,6.9684,0.183
+tractor,Tractor,Bajo contraste,tractor_006.png,Original,135.71,41.219,6.9222,0.771
+tractor,Tractor,Bajo contraste,tractor_006.png,Funcion Cuadrada,78.841,38.942,6.6702,3.217
+tractor,Tractor,Bajo contraste,tractor_006.png,Funcion Raiz Cuadrada,182.862,34.036,6.3474,0.363
+tractor,Tractor,Bajo contraste,tractor_027.png,Original,76.206,42.812,7.3705,1.303
+tractor,Tractor,Bajo contraste,tractor_027.png,Funcion Cuadrada,29.951,31.719,6.3012,19.852
+tractor,Tractor,Bajo contraste,tractor_027.png,Funcion Raiz Cuadrada,133.221,40.992,7.1433,0.024
+tractor,Tractor,Bajo contraste,tractor_012.png,Original,106.332,42.896,7.3829,0.002
+tractor,Tractor,Bajo contraste,tractor_012.png,Funcion Cuadrada,51.531,39.29,6.8646,2.722
+tractor,Tractor,Bajo contraste,tractor_012.png,Funcion Raiz Cuadrada,161.16,33.762,6.9856,0.002
+tractor,Tractor,Bajo contraste,tractor_011.png,Original,105.156,44.257,7.3693,1.46
+tractor,Tractor,Bajo contraste,tractor_011.png,Funcion Cuadrada,50.997,35.388,6.7844,9.514
+tractor,Tractor,Bajo contraste,tractor_011.png,Funcion Raiz Cuadrada,158.529,40.987,6.9513,0.134
+tractor,Tractor,Bajo contraste,tractor_001.png,Original,128.893,45.181,6.8999,0.0
+tractor,Tractor,Bajo contraste,tractor_001.png,Funcion Cuadrada,73.115,46.723,6.5805,0.0
+tractor,Tractor,Bajo contraste,tractor_001.png,Funcion Raiz Cuadrada,178.347,32.393,6.3671,0.0
+tractor,Tractor,Bajo contraste,tractor_002.png,Original,108.106,46.327,7.1003,0.946
+tractor,Tractor,Bajo contraste,tractor_002.png,Funcion Cuadrada,54.217,40.242,6.5608,10.686
+tractor,Tractor,Bajo contraste,tractor_002.png,Funcion Raiz Cuadrada,160.889,40.956,6.6666,0.755
+space_shuttle,Cohete,Subexpuesta,cohete_023.png,Original,37.915,30.142,6.1756,0.732
+space_shuttle,Cohete,Subexpuesta,cohete_023.png,Funcion Cuadrada,9.205,17.235,4.1349,65.616
+space_shuttle,Cohete,Subexpuesta,cohete_023.png,Funcion Raiz Cuadrada,92.45,33.44,6.1244,0.085
+space_shuttle,Cohete,Subexpuesta,cohete_025.png,Original,50.293,42.565,6.7381,3.807
+space_shuttle,Cohete,Subexpuesta,cohete_025.png,Funcion Cuadrada,16.983,27.594,4.9645,47.777
+space_shuttle,Cohete,Subexpuesta,cohete_025.png,Funcion Raiz Cuadrada,102.266,48.63,6.617,0.365
+space_shuttle,Cohete,Subexpuesta,cohete_024.png,Original,51.248,63.136,5.8414,41.36
+space_shuttle,Cohete,Subexpuesta,cohete_024.png,Funcion Cuadrada,25.927,45.917,4.6698,55.406
+space_shuttle,Cohete,Subexpuesta,cohete_024.png,Funcion Raiz Cuadrada,83.24,78.344,5.673,34.505
+space_shuttle,Cohete,Subexpuesta,cohete_019.png,Original,53.174,57.456,6.9109,2.47
+space_shuttle,Cohete,Subexpuesta,cohete_019.png,Funcion Cuadrada,24.035,50.74,5.043,56.694
+space_shuttle,Cohete,Subexpuesta,cohete_019.png,Funcion Raiz Cuadrada,103.746,52.839,6.784,1.088
+space_shuttle,Cohete,Subexpuesta,cohete_022.png,Original,54.582,51.368,6.3811,4.478
+space_shuttle,Cohete,Subexpuesta,cohete_022.png,Funcion Cuadrada,22.042,53.765,4.7432,48.804
+space_shuttle,Cohete,Subexpuesta,cohete_022.png,Funcion Raiz Cuadrada,109.783,43.163,6.3233,4.697
+space_shuttle,Cohete,Subexpuesta,cohete_031.png,Original,54.909,52.493,6.7996,2.052
+space_shuttle,Cohete,Subexpuesta,cohete_031.png,Funcion Cuadrada,22.629,46.531,5.0695,57.523
+space_shuttle,Cohete,Subexpuesta,cohete_031.png,Funcion Raiz Cuadrada,108.188,47.87,6.6709,2.086
+space_shuttle,Cohete,Subexpuesta,cohete_028.png,Original,58.119,61.061,7.0439,2.881
+space_shuttle,Cohete,Subexpuesta,cohete_028.png,Funcion Cuadrada,27.845,51.592,5.2539,54.28
+space_shuttle,Cohete,Subexpuesta,cohete_028.png,Funcion Raiz Cuadrada,106.964,58.106,6.8784,1.407
+space_shuttle,Cohete,Subexpuesta,cohete_027.png,Original,58.738,63.836,6.8432,0.409
+space_shuttle,Cohete,Subexpuesta,cohete_027.png,Funcion Cuadrada,29.486,54.767,5.071,60.234
+space_shuttle,Cohete,Subexpuesta,cohete_027.png,Funcion Raiz Cuadrada,107.738,58.019,6.6775,0.031
+space_shuttle,Cohete,Subexpuesta,cohete_029.png,Original,59.559,35.999,6.3239,0.325
+space_shuttle,Cohete,Subexpuesta,cohete_029.png,Funcion Cuadrada,19.019,29.533,5.0144,23.416
+space_shuttle,Cohete,Subexpuesta,cohete_029.png,Funcion Raiz Cuadrada,119.123,31.406,6.2192,0.409
+space_shuttle,Cohete,Subexpuesta,cohete_032.png,Original,61.03,53.449,7.2553,7.576
+space_shuttle,Cohete,Subexpuesta,cohete_032.png,Funcion Cuadrada,25.783,42.882,5.6378,41.902
+space_shuttle,Cohete,Subexpuesta,cohete_032.png,Funcion Raiz Cuadrada,112.175,54.557,7.0813,1.079
+space_shuttle,Cohete,Sobreexpuesta,cohete_038.png,Original,191.423,43.739,5.7244,13.654
+space_shuttle,Cohete,Sobreexpuesta,cohete_038.png,Funcion Cuadrada,151.25,58.29,5.6579,12.01
+space_shuttle,Cohete,Sobreexpuesta,cohete_038.png,Funcion Raiz Cuadrada,218.948,29.458,5.0373,15.79
+space_shuttle,Cohete,Sobreexpuesta,cohete_047.png,Original,187.791,47.62,6.2757,3.094
+space_shuttle,Cohete,Sobreexpuesta,cohete_047.png,Funcion Cuadrada,147.212,59.803,6.1902,3.384
+space_shuttle,Cohete,Sobreexpuesta,cohete_047.png,Funcion Raiz Cuadrada,216.307,32.877,5.5033,3.783
+space_shuttle,Cohete,Sobreexpuesta,cohete_036.png,Original,176.058,74.026,6.5879,34.122
+space_shuttle,Cohete,Sobreexpuesta,cohete_036.png,Funcion Cuadrada,143.021,96.532,6.346,34.59
+space_shuttle,Cohete,Sobreexpuesta,cohete_036.png,Funcion Raiz Cuadrada,205.968,49.446,6.0786,36.462
+space_shuttle,Cohete,Sobreexpuesta,cohete_039.png,Original,173.545,30.298,6.3754,0.09
+space_shuttle,Cohete,Sobreexpuesta,cohete_039.png,Funcion Cuadrada,121.73,38.902,6.3514,0.04
+space_shuttle,Cohete,Sobreexpuesta,cohete_039.png,Funcion Raiz Cuadrada,209.48,19.29,5.6792,0.226
+space_shuttle,Cohete,Sobreexpuesta,cohete_041.png,Original,173.086,42.583,6.3438,3.317
+space_shuttle,Cohete,Sobreexpuesta,cohete_041.png,Funcion Cuadrada,124.635,52.754,6.2614,2.837
+space_shuttle,Cohete,Sobreexpuesta,cohete_041.png,Funcion Raiz Cuadrada,208.125,28.636,5.6073,4.509
+space_shuttle,Cohete,Sobreexpuesta,cohete_037.png,Original,171.413,37.11,7.0544,0.555
+space_shuttle,Cohete,Sobreexpuesta,cohete_037.png,Funcion Cuadrada,120.613,44.662,6.9936,1.282
+space_shuttle,Cohete,Sobreexpuesta,cohete_037.png,Funcion Raiz Cuadrada,207.415,26.324,6.2983,0.673
+space_shuttle,Cohete,Sobreexpuesta,cohete_045.png,Original,167.15,91.1,6.6937,23.111
+space_shuttle,Cohete,Sobreexpuesta,cohete_045.png,Funcion Cuadrada,142.1,106.696,6.184,22.241
+space_shuttle,Cohete,Sobreexpuesta,cohete_045.png,Funcion Raiz Cuadrada,195.714,65.311,6.1162,34.755
+space_shuttle,Cohete,Sobreexpuesta,cohete_048.png,Original,165.351,48.317,7.1426,7.365
+space_shuttle,Cohete,Sobreexpuesta,cohete_048.png,Funcion Cuadrada,116.35,59.187,7.0082,7.149
+space_shuttle,Cohete,Sobreexpuesta,cohete_048.png,Funcion Raiz Cuadrada,202.197,35.617,6.4298,8.711
+space_shuttle,Cohete,Sobreexpuesta,cohete_034.png,Original,165.136,72.575,7.4634,1.007
+space_shuttle,Cohete,Sobreexpuesta,cohete_034.png,Funcion Cuadrada,127.601,82.185,7.1097,6.709
+space_shuttle,Cohete,Sobreexpuesta,cohete_034.png,Funcion Raiz Cuadrada,198.189,53.128,6.7989,3.096
+space_shuttle,Cohete,Sobreexpuesta,cohete_042.png,Original,163.706,53.985,5.8758,0.021
+space_shuttle,Cohete,Sobreexpuesta,cohete_042.png,Funcion Cuadrada,116.514,62.042,5.6972,0.7
+space_shuttle,Cohete,Sobreexpuesta,cohete_042.png,Funcion Raiz Cuadrada,200.824,37.358,5.1864,0.043
+space_shuttle,Cohete,Bajo contraste,cohete_011.png,Original,92.275,27.056,6.0972,0.682
+space_shuttle,Cohete,Bajo contraste,cohete_011.png,Funcion Cuadrada,36.219,27.637,5.4815,2.768
+space_shuttle,Cohete,Bajo contraste,cohete_011.png,Funcion Raiz Cuadrada,151.663,22.614,5.777,0.533
+space_shuttle,Cohete,Bajo contraste,cohete_010.png,Original,123.778,28.261,6.4574,0.015
+space_shuttle,Cohete,Bajo contraste,cohete_010.png,Funcion Cuadrada,63.098,29.816,6.2422,0.163
+space_shuttle,Cohete,Bajo contraste,cohete_010.png,Funcion Raiz Cuadrada,176.495,20.144,5.9713,0.011
+space_shuttle,Cohete,Bajo contraste,cohete_007.png,Original,104.026,36.476,6.9011,0.171
+space_shuttle,Cohete,Bajo contraste,cohete_007.png,Funcion Cuadrada,47.595,27.33,6.4181,5.338
+space_shuttle,Cohete,Bajo contraste,cohete_007.png,Funcion Raiz Cuadrada,159.615,32.371,6.499,0.041
+space_shuttle,Cohete,Bajo contraste,cohete_015.png,Original,108.548,37.454,6.9837,0.516
+space_shuttle,Cohete,Bajo contraste,cohete_015.png,Funcion Cuadrada,51.704,35.573,6.5642,2.756
+space_shuttle,Cohete,Bajo contraste,cohete_015.png,Funcion Raiz Cuadrada,163.513,30.493,6.5881,0.278
+space_shuttle,Cohete,Bajo contraste,cohete_009.png,Original,129.711,39.912,6.938,0.34
+space_shuttle,Cohete,Bajo contraste,cohete_009.png,Funcion Cuadrada,72.146,39.852,6.6728,3.854
+space_shuttle,Cohete,Bajo contraste,cohete_009.png,Funcion Raiz Cuadrada,178.992,32.114,6.3945,0.168
+space_shuttle,Cohete,Bajo contraste,cohete_013.png,Original,115.541,40.907,7.0125,0.578
+space_shuttle,Cohete,Bajo contraste,cohete_013.png,Funcion Cuadrada,58.893,38.502,6.6038,3.088
+space_shuttle,Cohete,Bajo contraste,cohete_013.png,Funcion Raiz Cuadrada,168.443,32.91,6.5619,0.592
+space_shuttle,Cohete,Bajo contraste,cohete_035.png,Original,160.782,44.558,7.074,0.499
+space_shuttle,Cohete,Bajo contraste,cohete_035.png,Funcion Cuadrada,109.118,52.932,6.9643,1.183
+space_shuttle,Cohete,Bajo contraste,cohete_035.png,Funcion Raiz Cuadrada,200.048,31.39,6.3839,0.395
+space_shuttle,Cohete,Bajo contraste,cohete_006.png,Original,104.298,44.671,7.0655,0.087
+space_shuttle,Cohete,Bajo contraste,cohete_006.png,Funcion Cuadrada,50.459,35.55,6.4647,9.431
+space_shuttle,Cohete,Bajo contraste,cohete_006.png,Funcion Raiz Cuadrada,158.275,39.344,6.6725,0.002
+space_shuttle,Cohete,Bajo contraste,cohete_005.png,Original,87.873,44.802,7.2083,0.752
+space_shuttle,Cohete,Bajo contraste,cohete_005.png,Funcion Cuadrada,38.128,41.193,6.3608,13.214
+space_shuttle,Cohete,Bajo contraste,cohete_005.png,Funcion Raiz Cuadrada,144.414,39.249,6.9255,0.679
+space_shuttle,Cohete,Bajo contraste,cohete_003.png,Original,133.565,45.961,6.5233,2.992
+space_shuttle,Cohete,Bajo contraste,cohete_003.png,Funcion Cuadrada,78.263,53.089,6.2955,4.196
+space_shuttle,Cohete,Bajo contraste,cohete_003.png,Funcion Raiz Cuadrada,181.359,34.234,5.9608,3.891

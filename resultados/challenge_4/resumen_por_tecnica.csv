@@ -1,0 +1,5 @@
+tecnica,umbral_promedio,umbral_std,porcentaje_blanco_prom,separabilidad_prom,separabilidad_std,densidad_contornos_prom,tiempo_ms_prom
+Manual (T=127),127.0,0.0,40.5293,0.6351,0.1511,40.2313,0.0196
+Otsu + CLAHE,123.505,19.1865,50.9182,0.625,0.0961,42.9169,0.0365
+Otsu + Gaussiano,115.475,31.9357,45.4658,0.6641,0.1022,6.6979,0.2043
+Otsu Estandar,115.085,29.7091,46.3215,0.7174,0.0824,37.5023,0.0317

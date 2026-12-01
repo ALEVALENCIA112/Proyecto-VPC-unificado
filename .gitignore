@@ -1,12 +1,16 @@
 .venv/
+venv/
 __pycache__/
-*.pyc
+*.py[cod]
 .ipynb_checkpoints/
 .vscode/
 
-# Datos e imágenes locales
+# Datos crudos, comprimidos y salidas masivas de imagenes
 data/
+*.zip
 resultados/challenge_1/
+resultados/challenge_3/clahe/
 
 # Archivos temporales
 .DS_Store
+Thumbs.db

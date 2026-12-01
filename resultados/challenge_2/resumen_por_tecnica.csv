@@ -1,0 +1,4 @@
+tecnica,n_imagenes,media_media,media_de,desviacion_media,desviacion_de,entropia_media,entropia_de,saturacion_pct_media,saturacion_pct_de
+Original,120,110.532,48.949,51.221,14.868,6.966,0.462,6.005,9.681
+Funcion Cuadrada,120,68.359,46.129,49.77,21.333,6.12,0.93,22.185,22.06
+Funcion Raiz Cuadrada,120,155.934,42.217,43.926,12.956,6.559,0.475,4.424,8.747

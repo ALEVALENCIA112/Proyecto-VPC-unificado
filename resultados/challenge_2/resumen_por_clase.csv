@@ -1,0 +1,13 @@
+clase,clase_nombre,tecnica,n_imagenes,media_media,media_de,desviacion_media,desviacion_de,entropia_media,entropia_de,saturacion_pct_media,saturacion_pct_de
+school_bus,Bus,Original,30,110.684,48.606,53.216,16.747,7.067,0.435,7.994,12.522
+school_bus,Bus,Funcion Cuadrada,30,69.15,46.976,51.442,24.777,6.215,1.015,22.694,22.1
+school_bus,Bus,Funcion Raiz Cuadrada,30,155.428,42.177,46.242,14.425,6.658,0.379,5.815,9.872
+jeep,Jeep,Original,30,106.314,47.25,51.877,12.481,7.085,0.335,4.27,5.969
+jeep,Jeep,Funcion Cuadrada,30,63.913,43.277,48.559,17.821,6.175,0.834,22.916,21.825
+jeep,Jeep,Funcion Raiz Cuadrada,30,152.663,40.803,45.529,10.962,6.693,0.379,2.308,4.51
+tractor,Tractor,Original,30,110.643,50.496,51.692,15.593,7.042,0.496,6.455,9.08
+tractor,Tractor,Funcion Cuadrada,30,69.054,48.028,50.309,23.32,6.173,1.057,21.509,22.101
+tractor,Tractor,Funcion Raiz Cuadrada,30,155.921,43.455,43.978,11.862,6.635,0.484,4.227,8.673
+space_shuttle,Cohete,Original,30,114.487,51.499,48.097,14.59,6.67,0.453,5.302,10.087
+space_shuttle,Cohete,Funcion Cuadrada,30,71.32,48.11,48.769,19.658,5.916,0.806,21.62,23.285
+space_shuttle,Cohete,Funcion Raiz Cuadrada,30,159.722,44.218,39.956,13.975,6.251,0.52,5.346,10.648

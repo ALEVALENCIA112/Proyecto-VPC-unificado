@@ -1,0 +1,10 @@
+grupo,tecnica,n_imagenes,media_media,media_de,desviacion_media,desviacion_de,entropia_media,entropia_de,saturacion_pct_media,saturacion_pct_de
+Subexpuesta,Original,40,55.037,11.21,50.156,13.922,6.811,0.539,9.598,11.587
+Subexpuesta,Funcion Cuadrada,40,22.952,8.047,39.489,15.218,5.084,0.783,49.635,14.24
+Subexpuesta,Funcion Raiz Cuadrada,40,104.916,14.444,51.433,13.387,6.671,0.505,3.264,6.763
+Sobreexpuesta,Original,40,167.838,9.85,62.87,14.249,7.0,0.485,7.806,10.238
+Sobreexpuesta,Funcion Cuadrada,40,127.108,13.379,72.553,17.429,6.729,0.454,10.029,8.11
+Sobreexpuesta,Funcion Raiz Cuadrada,40,201.077,7.431,46.597,11.481,6.337,0.495,9.558,11.931
+Bajo contraste,Original,40,108.722,23.62,40.636,4.736,7.088,0.288,0.611,0.693
+Bajo contraste,Funcion Cuadrada,40,55.018,20.294,37.268,7.225,6.546,0.388,6.89,7.215
+Bajo contraste,Funcion Raiz Cuadrada,40,161.808,19.476,33.747,5.455,6.67,0.335,0.449,0.867

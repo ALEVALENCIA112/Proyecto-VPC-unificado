@@ -1,0 +1,801 @@
+clase,clase_nombre,grupo,archivo,tecnica,media,desviacion,entropia,gradiente_medio,rango_dinamico,saturacion_pct
+school_bus,Bus,Normal,bus_001.png,Original,97.071,51.694,7.6363,149.922,227.65,1.103
+school_bus,Bus,Normal,bus_001.png,Ampliacion,109.572,64.049,7.4561,186.747,255.0,5.595
+school_bus,Bus,Normal,bus_001.png,Ecualizacion Global,128.177,73.597,7.4658,215.127,249.65,4.34
+school_bus,Bus,Normal,bus_001.png,CLAHE,124.054,65.43,7.9429,245.607,243.0,1.654
+school_bus,Bus,Bajo contraste,bus_002.png,Original,110.647,39.566,7.2651,104.113,171.0,0.041
+school_bus,Bus,Bajo contraste,bus_002.png,Ampliacion,131.923,64.708,7.0534,169.666,255.0,5.45
+school_bus,Bus,Bajo contraste,bus_002.png,Ecualizacion Global,128.473,73.732,7.1287,201.364,250.0,4.111
+school_bus,Bus,Bajo contraste,bus_002.png,CLAHE,129.414,60.159,7.8538,182.484,229.0,0.423
+school_bus,Bus,Bajo contraste,bus_003.png,Original,124.829,49.223,7.3595,41.789,214.0,1.093
+school_bus,Bus,Bajo contraste,bus_003.png,Ampliacion,157.034,68.751,7.1667,57.375,255.0,5.266
+school_bus,Bus,Bajo contraste,bus_003.png,Ecualizacion Global,128.495,73.968,7.1735,61.763,249.0,4.204
+school_bus,Bus,Bajo contraste,bus_003.png,CLAHE,137.295,56.361,7.646,70.373,227.0,0.792
+school_bus,Bus,Bajo contraste,bus_004.png,Original,137.478,43.045,6.9493,85.506,230.0,1.318
+school_bus,Bus,Bajo contraste,bus_004.png,Ampliacion,121.356,50.531,6.803,100.512,255.0,6.775
+school_bus,Bus,Bajo contraste,bus_004.png,Ecualizacion Global,129.267,73.755,6.6863,177.242,251.0,4.774
+school_bus,Bus,Bajo contraste,bus_004.png,CLAHE,142.573,53.499,7.6251,139.086,233.0,1.453
+school_bus,Bus,Bajo contraste,bus_005.png,Original,88.56,32.794,6.9249,61.544,165.0,0.018
+school_bus,Bus,Bajo contraste,bus_005.png,Ampliacion,113.357,55.48,6.7239,104.099,255.0,5.24
+school_bus,Bus,Bajo contraste,bus_005.png,Ecualizacion Global,128.76,73.646,6.7262,141.974,250.0,4.164
+school_bus,Bus,Bajo contraste,bus_005.png,CLAHE,109.544,45.395,7.5159,121.829,209.0,0.168
+school_bus,Bus,Bajo contraste,bus_006.png,Original,113.306,49.572,7.5953,149.675,220.0,0.847
+school_bus,Bus,Bajo contraste,bus_006.png,Ampliacion,124.207,60.204,7.4186,181.864,255.0,5.98
+school_bus,Bus,Bajo contraste,bus_006.png,Ecualizacion Global,128.251,73.664,7.3346,234.091,250.0,4.262
+school_bus,Bus,Bajo contraste,bus_006.png,CLAHE,129.19,64.217,7.9319,244.36,243.0,1.778
+school_bus,Bus,Normal,bus_007.png,Original,117.339,51.789,7.3074,72.926,181.0,0.116
+school_bus,Bus,Normal,bus_007.png,Ampliacion,94.043,74.526,7.1533,103.687,255.0,12.671
+school_bus,Bus,Normal,bus_007.png,Ecualizacion Global,128.44,73.269,7.1538,103.616,249.0,3.967
+school_bus,Bus,Normal,bus_007.png,CLAHE,120.859,57.403,7.6881,113.914,217.0,0.444
+school_bus,Bus,Bajo contraste,bus_008.png,Original,109.198,47.265,7.4683,54.013,218.0,2.51
+school_bus,Bus,Bajo contraste,bus_008.png,Ampliacion,133.836,58.453,7.3336,66.427,255.0,4.851
+school_bus,Bus,Bajo contraste,bus_008.png,Ecualizacion Global,127.459,74.052,7.284,85.163,249.0,5.002
+school_bus,Bus,Bajo contraste,bus_008.png,CLAHE,121.124,58.452,7.7831,90.666,234.0,2.028
+school_bus,Bus,Bajo contraste,bus_009.png,Original,100.988,47.686,7.3916,80.104,216.65,1.051
+school_bus,Bus,Bajo contraste,bus_009.png,Ampliacion,85.845,61.178,7.2313,102.413,255.0,8.577
+school_bus,Bus,Bajo contraste,bus_009.png,Ecualizacion Global,128.358,73.436,7.2176,119.7,249.65,3.841
+school_bus,Bus,Bajo contraste,bus_009.png,CLAHE,113.684,56.046,7.7319,131.231,230.0,1.105
+school_bus,Bus,Bajo contraste,bus_010.png,Original,99.953,47.194,7.5592,152.724,211.0,0.401
+school_bus,Bus,Bajo contraste,bus_010.png,Ampliacion,110.728,61.226,7.3659,198.404,255.0,5.542
+school_bus,Bus,Bajo contraste,bus_010.png,Ecualizacion Global,128.238,73.553,7.353,239.86,249.0,4.152
+school_bus,Bus,Bajo contraste,bus_010.png,CLAHE,124.356,65.857,7.948,239.083,243.0,1.758
+school_bus,Bus,Bajo contraste,bus_011.png,Original,129.535,37.854,7.1176,58.184,163.0,0.011
+school_bus,Bus,Bajo contraste,bus_011.png,Ampliacion,127.807,63.954,6.9316,96.848,255.0,5.417
+school_bus,Bus,Bajo contraste,bus_011.png,Ecualizacion Global,128.708,73.825,7.0111,109.065,250.0,4.16
+school_bus,Bus,Bajo contraste,bus_011.png,CLAHE,140.251,51.697,7.5808,109.881,210.0,0.214
+school_bus,Bus,Normal,bus_012.png,Original,91.381,50.621,7.5113,88.681,194.0,0.977
+school_bus,Bus,Normal,bus_012.png,Ampliacion,112.181,67.259,7.3902,117.635,255.0,6.029
+school_bus,Bus,Normal,bus_012.png,Ecualizacion Global,128.167,73.561,7.3915,129.195,250.0,4.512
+school_bus,Bus,Normal,bus_012.png,CLAHE,115.107,62.658,7.8276,155.787,221.0,0.249
+school_bus,Bus,Bajo contraste,bus_013.png,Original,112.576,42.568,7.2809,89.267,175.0,0.044
+school_bus,Bus,Bajo contraste,bus_013.png,Ampliacion,109.455,66.16,7.1,138.321,255.0,6.02
+school_bus,Bus,Bajo contraste,bus_013.png,Ecualizacion Global,128.476,73.487,7.1528,156.995,250.0,4.362
+school_bus,Bus,Bajo contraste,bus_013.png,CLAHE,123.597,58.302,7.7702,152.978,221.0,0.2
+school_bus,Bus,Bajo contraste,bus_014.png,Original,143.908,42.616,7.0603,72.559,192.0,0.092
+school_bus,Bus,Bajo contraste,bus_014.png,Ampliacion,140.495,60.197,6.8719,101.333,255.0,4.939
+school_bus,Bus,Bajo contraste,bus_014.png,Ecualizacion Global,128.891,74.124,6.8633,136.193,250.0,4.23
+school_bus,Bus,Bajo contraste,bus_014.png,CLAHE,146.471,51.41,7.6007,127.29,219.0,0.41
+school_bus,Bus,Bajo contraste,bus_015.png,Original,133.09,48.388,7.4086,68.234,208.0,0.931
+school_bus,Bus,Bajo contraste,bus_015.png,Ampliacion,121.256,66.933,7.2324,94.351,255.0,5.292
+school_bus,Bus,Bajo contraste,bus_015.png,Ecualizacion Global,128.305,73.676,7.2433,108.332,249.0,4.285
+school_bus,Bus,Bajo contraste,bus_015.png,CLAHE,136.666,58.84,7.7297,114.211,224.0,0.958
+school_bus,Bus,Bajo contraste,bus_016.png,Original,90.637,37.54,7.1642,32.931,174.0,1.457
+school_bus,Bus,Bajo contraste,bus_016.png,Ampliacion,133.059,58.469,6.9827,48.304,255.0,5.095
+school_bus,Bus,Bajo contraste,bus_016.png,Ecualizacion Global,128.477,73.644,6.9875,55.966,249.0,4.349
+school_bus,Bus,Bajo contraste,bus_016.png,CLAHE,104.66,39.507,7.2159,53.19,214.0,0.615
+school_bus,Bus,Normal,bus_017.png,Original,101.404,51.638,7.5783,101.744,236.0,0.951
+school_bus,Bus,Normal,bus_017.png,Ampliacion,95.175,57.9,7.4232,113.948,255.0,6.56
+school_bus,Bus,Normal,bus_017.png,Ecualizacion Global,128.256,73.606,7.3456,157.214,250.0,4.024
+school_bus,Bus,Normal,bus_017.png,CLAHE,123.877,61.355,7.8834,165.621,238.0,1.059
+school_bus,Bus,Normal,bus_018.png,Original,74.612,59.076,7.4439,136.181,213.0,6.944
+school_bus,Bus,Normal,bus_018.png,Ampliacion,92.705,75.195,7.3023,172.491,255.0,10.567
+school_bus,Bus,Normal,bus_018.png,Ecualizacion Global,127.975,73.398,7.2572,175.604,250.0,3.732
+school_bus,Bus,Normal,bus_018.png,CLAHE,103.307,69.104,7.8518,183.109,239.0,2.58
+school_bus,Bus,Subexpuesta,bus_019.png,Original,55.598,82.523,6.0647,163.775,243.0,45.52
+school_bus,Bus,Subexpuesta,bus_019.png,Ampliacion,58.69,87.418,5.9947,173.288,255.0,49.356
+school_bus,Bus,Subexpuesta,bus_019.png,Ecualizacion Global,111.547,79.491,5.7288,153.463,253.0,17.4
+school_bus,Bus,Subexpuesta,bus_019.png,CLAHE,66.127,80.316,6.6713,173.664,244.0,22.728
+school_bus,Bus,Subexpuesta,bus_020.png,Original,69.372,47.817,7.1087,75.004,203.0,9.569
+school_bus,Bus,Subexpuesta,bus_020.png,Ampliacion,109.952,74.799,6.9524,116.135,255.0,10.474
+school_bus,Bus,Subexpuesta,bus_020.png,Ecualizacion Global,127.315,74.213,6.9485,120.204,252.0,3.189
+school_bus,Bus,Subexpuesta,bus_020.png,CLAHE,98.59,56.004,7.535,125.29,227.0,3.494
+school_bus,Bus,Subexpuesta,bus_021.png,Original,68.224,47.756,7.3426,118.618,205.0,4.037
+school_bus,Bus,Subexpuesta,bus_021.png,Ampliacion,88.781,62.99,7.1914,156.482,255.0,6.795
+school_bus,Bus,Subexpuesta,bus_021.png,Ecualizacion Global,127.964,73.715,7.0995,187.625,249.0,4.379
+school_bus,Bus,Subexpuesta,bus_021.png,CLAHE,104.571,62.621,7.8591,182.742,242.0,2.605
+school_bus,Bus,Subexpuesta,bus_022.png,Original,60.027,46.376,7.0271,84.743,193.0,1.353
+school_bus,Bus,Subexpuesta,bus_022.png,Ampliacion,86.74,73.12,6.836,130.321,255.0,7.367
+school_bus,Bus,Subexpuesta,bus_022.png,Ecualizacion Global,128.718,73.05,6.8586,156.831,249.0,3.865
+school_bus,Bus,Subexpuesta,bus_022.png,CLAHE,90.594,56.35,7.6495,147.855,222.0,0.925
+school_bus,Bus,Subexpuesta,bus_023.png,Original,62.225,70.336,6.506,100.975,246.0,38.319
+school_bus,Bus,Subexpuesta,bus_023.png,Ampliacion,69.444,78.247,6.4107,111.616,255.0,39.934
+school_bus,Bus,Subexpuesta,bus_023.png,Ecualizacion Global,106.246,81.327,6.3067,119.513,252.0,20.032
+school_bus,Bus,Subexpuesta,bus_023.png,CLAHE,79.212,78.872,6.9472,136.709,242.0,24.721
+school_bus,Bus,Normal,bus_024.png,Original,72.158,65.277,7.4339,139.924,234.0,17.014
+school_bus,Bus,Normal,bus_024.png,Ampliacion,82.128,74.211,7.3339,158.644,255.0,19.249
+school_bus,Bus,Normal,bus_024.png,Ecualizacion Global,125.112,74.585,7.1871,161.882,253.0,4.834
+school_bus,Bus,Normal,bus_024.png,CLAHE,99.172,73.87,7.7823,194.32,246.0,7.207
+school_bus,Bus,Subexpuesta,bus_025.png,Original,49.702,44.574,6.7768,78.495,180.0,21.814
+school_bus,Bus,Subexpuesta,bus_025.png,Ampliacion,80.018,70.754,6.6611,123.611,255.0,19.708
+school_bus,Bus,Subexpuesta,bus_025.png,Ecualizacion Global,123.637,75.382,6.5815,144.542,252.0,6.554
+school_bus,Bus,Subexpuesta,bus_025.png,CLAHE,79.649,60.328,7.4269,133.093,221.0,10.614
+school_bus,Bus,Subexpuesta,bus_026.png,Original,66.654,37.958,7.014,48.468,193.0,0.475
+school_bus,Bus,Subexpuesta,bus_026.png,Ampliacion,91.107,58.048,6.8215,73.874,255.0,5.365
+school_bus,Bus,Subexpuesta,bus_026.png,Ecualizacion Global,128.83,73.337,6.8475,93.079,249.0,4.018
+school_bus,Bus,Subexpuesta,bus_026.png,CLAHE,92.893,49.354,7.4694,91.011,221.0,0.479
+school_bus,Bus,Subexpuesta,bus_027.png,Original,66.154,48.367,7.3155,83.729,210.0,6.488
+school_bus,Bus,Subexpuesta,bus_027.png,Ampliacion,85.511,63.468,7.1667,109.527,255.0,10.005
+school_bus,Bus,Subexpuesta,bus_027.png,Ecualizacion Global,127.97,73.626,7.1078,133.946,251.0,4.283
+school_bus,Bus,Subexpuesta,bus_027.png,CLAHE,98.4,62.137,7.7775,134.352,229.0,1.756
+school_bus,Bus,Subexpuesta,bus_028.png,Original,24.164,20.701,5.6819,36.992,102.0,5.913
+school_bus,Bus,Subexpuesta,bus_028.png,Ampliacion,59.546,57.859,5.5038,104.453,255.0,8.005
+school_bus,Bus,Subexpuesta,bus_028.png,Ecualizacion Global,130.678,72.741,5.5617,158.831,250.0,4.181
+school_bus,Bus,Subexpuesta,bus_028.png,CLAHE,49.459,38.491,6.5851,78.205,162.0,0.76
+school_bus,Bus,Subexpuesta,bus_029.png,Original,56.418,29.792,6.7341,51.108,127.0,0.363
+school_bus,Bus,Subexpuesta,bus_029.png,Ampliacion,105.577,62.73,6.5426,107.639,255.0,6.015
+school_bus,Bus,Subexpuesta,bus_029.png,Ecualizacion Global,128.924,73.524,6.6154,126.598,249.0,4.436
+school_bus,Bus,Subexpuesta,bus_029.png,CLAHE,90.137,44.771,7.4453,100.134,197.0,0.356
+school_bus,Bus,Subexpuesta,bus_030.png,Original,66.167,63.381,7.2315,98.038,239.0,2.956
+school_bus,Bus,Subexpuesta,bus_030.png,Ampliacion,67.456,68.968,7.1045,106.146,255.0,9.375
+school_bus,Bus,Subexpuesta,bus_030.png,Ecualizacion Global,128.62,73.005,6.9821,147.688,250.0,4.179
+school_bus,Bus,Subexpuesta,bus_030.png,CLAHE,90.246,63.852,7.6893,144.681,241.0,1.643
+school_bus,Bus,Subexpuesta,bus_031.png,Original,65.595,46.209,7.328,122.241,182.0,4.793
+school_bus,Bus,Subexpuesta,bus_031.png,Ampliacion,95.546,69.151,7.1659,183.792,255.0,8.345
+school_bus,Bus,Subexpuesta,bus_031.png,Ecualizacion Global,128.19,73.437,7.1789,196.41,249.0,4.413
+school_bus,Bus,Subexpuesta,bus_031.png,CLAHE,104.65,66.467,7.8788,201.719,237.0,1.935
+school_bus,Bus,Subexpuesta,bus_032.png,Original,58.208,43.133,6.9442,68.427,173.0,2.245
+school_bus,Bus,Subexpuesta,bus_032.png,Ampliacion,90.805,71.594,6.7628,114.287,255.0,6.107
+school_bus,Bus,Subexpuesta,bus_032.png,Ecualizacion Global,128.936,73.051,6.7987,143.799,250.0,3.969
+school_bus,Bus,Subexpuesta,bus_032.png,CLAHE,88.706,56.421,7.5428,115.194,210.0,0.879
+school_bus,Bus,Normal,bus_033.png,Original,71.382,61.218,7.2112,89.167,234.0,20.935
+school_bus,Bus,Normal,bus_033.png,Ampliacion,83.747,71.361,7.1036,103.656,255.0,22.89
+school_bus,Bus,Normal,bus_033.png,Ecualizacion Global,123.354,75.397,6.9186,119.969,252.0,6.514
+school_bus,Bus,Normal,bus_033.png,CLAHE,91.662,67.985,7.6076,137.694,239.0,10.129
+school_bus,Bus,Sobreexpuesta,bus_034.png,Original,170.914,67.872,7.5005,96.549,231.0,9.874
+school_bus,Bus,Sobreexpuesta,bus_034.png,Ampliacion,159.395,76.601,7.4185,108.753,255.0,12.189
+school_bus,Bus,Sobreexpuesta,bus_034.png,Ecualizacion Global,128.543,74.343,7.2358,102.995,252.0,6.136
+school_bus,Bus,Sobreexpuesta,bus_034.png,CLAHE,164.573,70.37,7.6844,132.663,241.0,8.443
+school_bus,Bus,Normal,bus_035.png,Original,149.677,79.121,7.348,72.473,242.0,16.328
+school_bus,Bus,Normal,bus_035.png,Ampliacion,142.849,84.499,7.2448,76.901,255.0,19.951
+school_bus,Bus,Normal,bus_035.png,Ecualizacion Global,128.828,74.861,7.109,75.835,251.0,5.083
+school_bus,Bus,Normal,bus_035.png,CLAHE,160.255,72.722,7.667,117.395,240.0,9.77
+school_bus,Bus,Sobreexpuesta,bus_036.png,Original,164.413,55.505,7.6853,158.06,228.0,4.449
+school_bus,Bus,Sobreexpuesta,bus_036.png,Ampliacion,150.009,64.165,7.5653,182.499,255.0,6.952
+school_bus,Bus,Sobreexpuesta,bus_036.png,Ecualizacion Global,128.209,73.749,7.4937,210.177,250.0,5.022
+school_bus,Bus,Sobreexpuesta,bus_036.png,CLAHE,147.636,67.794,7.9152,229.27,246.0,4.723
+school_bus,Bus,Sobreexpuesta,bus_037.png,Original,168.677,68.783,7.102,89.615,233.0,0.433
+school_bus,Bus,Sobreexpuesta,bus_037.png,Ampliacion,172.963,77.237,6.9546,99.843,255.0,7.568
+school_bus,Bus,Sobreexpuesta,bus_037.png,Ecualizacion Global,129.455,75.05,6.7727,90.62,250.0,4.291
+school_bus,Bus,Sobreexpuesta,bus_037.png,CLAHE,168.931,66.791,7.4922,113.098,237.0,0.969
+school_bus,Bus,Normal,bus_038.png,Original,147.765,64.749,7.5399,98.112,211.0,1.291
+school_bus,Bus,Normal,bus_038.png,Ampliacion,129.373,81.99,7.3765,123.39,255.0,6.538
+school_bus,Bus,Normal,bus_038.png,Ecualizacion Global,128.341,73.815,7.345,123.233,250.0,4.292
+school_bus,Bus,Normal,bus_038.png,CLAHE,144.597,62.825,7.8065,143.765,227.0,1.357
+school_bus,Bus,Normal,bus_039.png,Original,140.647,67.544,7.5107,104.787,236.0,12.799
+school_bus,Bus,Normal,bus_039.png,Ampliacion,130.01,73.954,7.4091,114.433,255.0,16.153
+school_bus,Bus,Normal,bus_039.png,Ecualizacion Global,128.939,74.876,7.2548,123.676,251.0,12.047
+school_bus,Bus,Normal,bus_039.png,CLAHE,146.789,70.071,7.7113,150.527,239.0,10.652
+school_bus,Bus,Sobreexpuesta,bus_040.png,Original,169.959,68.098,7.4853,97.448,245.0,4.579
+school_bus,Bus,Sobreexpuesta,bus_040.png,Ampliacion,177.507,71.6,7.3877,102.116,255.0,10.231
+school_bus,Bus,Sobreexpuesta,bus_040.png,Ecualizacion Global,126.642,75.076,7.1871,131.636,253.0,5.777
+school_bus,Bus,Sobreexpuesta,bus_040.png,CLAHE,155.798,67.204,7.7603,156.395,246.0,3.893
+school_bus,Bus,Normal,bus_041.png,Original,147.907,81.921,7.4461,94.2,249.0,6.023
+school_bus,Bus,Normal,bus_041.png,Ampliacion,148.24,85.05,7.3186,97.359,255.0,16.235
+school_bus,Bus,Normal,bus_041.png,Ecualizacion Global,128.424,74.337,7.157,94.354,250.0,6.023
+school_bus,Bus,Normal,bus_041.png,CLAHE,157.134,71.703,7.8094,140.635,246.0,2.586
+school_bus,Bus,Sobreexpuesta,bus_042.png,Original,169.553,73.819,6.9283,133.693,240.0,26.268
+school_bus,Bus,Sobreexpuesta,bus_042.png,Ampliacion,161.281,80.48,6.837,144.759,255.0,28.5
+school_bus,Bus,Sobreexpuesta,bus_042.png,Ecualizacion Global,133.662,81.457,6.6543,128.162,252.0,23.354
+school_bus,Bus,Sobreexpuesta,bus_042.png,CLAHE,164.375,76.812,6.9773,193.211,244.0,24.971
+school_bus,Bus,Normal,bus_043.png,Original,145.671,75.996,7.5165,102.467,236.0,0.829
+school_bus,Bus,Normal,bus_043.png,Ampliacion,145.574,83.974,7.3712,112.411,255.0,10.643
+school_bus,Bus,Normal,bus_043.png,Ecualizacion Global,128.717,74.456,7.218,104.465,250.0,4.698
+school_bus,Bus,Normal,bus_043.png,CLAHE,152.292,71.972,7.7699,128.626,239.0,1.279
+school_bus,Bus,Normal,bus_044.png,Original,143.557,54.825,7.5045,87.662,231.0,4.33
+school_bus,Bus,Normal,bus_044.png,Ampliacion,128.416,61.787,7.4183,98.368,255.0,6.944
+school_bus,Bus,Normal,bus_044.png,Ecualizacion Global,128.378,73.927,7.273,120.821,252.0,5.338
+school_bus,Bus,Normal,bus_044.png,CLAHE,144.201,61.158,7.7371,131.375,238.0,4.422
+school_bus,Bus,Sobreexpuesta,bus_045.png,Original,182.146,56.867,6.7458,65.713,225.0,0.52
+school_bus,Bus,Sobreexpuesta,bus_045.png,Ampliacion,182.583,65.706,6.6003,75.052,255.0,19.508
+school_bus,Bus,Sobreexpuesta,bus_045.png,Ecualizacion Global,129.543,74.865,6.3995,88.127,250.0,6.227
+school_bus,Bus,Sobreexpuesta,bus_045.png,CLAHE,179.395,58.119,7.2407,98.164,229.0,0.644
+school_bus,Bus,Normal,bus_046.png,Original,143.124,57.01,6.7,84.703,203.0,0.456
+school_bus,Bus,Normal,bus_046.png,Ampliacion,172.646,74.786,6.535,109.687,255.0,6.775
+school_bus,Bus,Normal,bus_046.png,Ecualizacion Global,129.713,74.802,6.3664,123.764,250.0,4.428
+school_bus,Bus,Normal,bus_046.png,CLAHE,151.946,55.749,7.3632,119.282,222.0,0.418
+school_bus,Bus,Normal,bus_047.png,Original,142.857,73.939,7.6849,111.179,249.0,10.402
+school_bus,Bus,Normal,bus_047.png,Ampliacion,140.027,77.302,7.5597,115.949,255.0,16.38
+school_bus,Bus,Normal,bus_047.png,Ecualizacion Global,128.014,74.307,7.4501,115.767,251.0,5.698
+school_bus,Bus,Normal,bus_047.png,CLAHE,148.637,72.675,7.8665,144.68,246.0,4.025
+school_bus,Bus,Sobreexpuesta,bus_048.png,Original,180.962,75.534,6.8537,91.188,252.0,34.492
+school_bus,Bus,Sobreexpuesta,bus_048.png,Ampliacion,178.021,78.895,6.709,95.198,255.0,35.565
+school_bus,Bus,Sobreexpuesta,bus_048.png,Ecualizacion Global,131.704,78.828,6.4821,105.8,253.0,19.032
+school_bus,Bus,Sobreexpuesta,bus_048.png,CLAHE,177.53,75.857,7.1712,121.347,248.0,25.298
+school_bus,Bus,Sobreexpuesta,bus_049.png,Original,162.917,65.181,7.5156,88.139,232.0,0.731
+school_bus,Bus,Sobreexpuesta,bus_049.png,Ampliacion,166.461,74.953,7.3483,100.524,255.0,8.02
+school_bus,Bus,Sobreexpuesta,bus_049.png,Ecualizacion Global,128.446,74.16,7.2129,90.147,251.0,4.288
+school_bus,Bus,Sobreexpuesta,bus_049.png,CLAHE,163.476,65.477,7.6238,119.724,235.0,0.89
+school_bus,Bus,Normal,bus_050.png,Original,143.482,74.241,7.0278,93.394,234.0,1.357
+school_bus,Bus,Normal,bus_050.png,Ampliacion,152.584,84.159,6.8766,104.595,255.0,6.259
+school_bus,Bus,Normal,bus_050.png,Ecualizacion Global,129.944,75.674,6.7183,109.271,250.0,4.266
+school_bus,Bus,Normal,bus_050.png,CLAHE,154.628,67.729,7.6017,130.896,239.0,1.199
+jeep,Jeep,Bajo contraste,jeep_001.png,Original,118.639,41.377,7.2461,48.749,187.0,0.04
+jeep,Jeep,Bajo contraste,jeep_001.png,Ampliacion,119.786,59.205,7.0678,68.508,255.0,6.628
+jeep,Jeep,Bajo contraste,jeep_001.png,Ecualizacion Global,128.494,73.649,7.0438,91.357,250.0,3.877
+jeep,Jeep,Bajo contraste,jeep_001.png,CLAHE,126.473,45.483,7.4779,95.752,201.0,0.143
+jeep,Jeep,Bajo contraste,jeep_002.png,Original,84.783,42.878,7.3137,99.315,162.0,1.854
+jeep,Jeep,Bajo contraste,jeep_002.png,Ampliacion,131.405,70.956,7.1515,163.276,255.0,5.888
+jeep,Jeep,Bajo contraste,jeep_002.png,Ecualizacion Global,128.266,73.757,7.2351,172.236,250.0,4.536
+jeep,Jeep,Bajo contraste,jeep_002.png,CLAHE,117.008,57.545,7.7947,194.267,223.0,0.993
+jeep,Jeep,Bajo contraste,jeep_003.png,Original,96.424,43.578,7.4397,122.31,205.0,0.853
+jeep,Jeep,Bajo contraste,jeep_003.png,Ampliacion,121.289,60.214,7.2484,169.938,255.0,5.238
+jeep,Jeep,Bajo contraste,jeep_003.png,Ecualizacion Global,128.237,73.702,7.2538,211.315,250.0,4.228
+jeep,Jeep,Bajo contraste,jeep_003.png,CLAHE,123.848,62.838,7.9042,213.467,240.0,1.36
+jeep,Jeep,Bajo contraste,jeep_004.png,Original,116.26,44.965,7.3227,90.406,198.0,0.735
+jeep,Jeep,Bajo contraste,jeep_004.png,Ampliacion,87.071,60.545,7.1726,121.421,255.0,5.943
+jeep,Jeep,Bajo contraste,jeep_004.png,Ecualizacion Global,128.443,73.395,7.1069,155.41,250.0,4.265
+jeep,Jeep,Bajo contraste,jeep_004.png,CLAHE,121.115,54.076,7.7113,156.283,223.0,0.926
+jeep,Jeep,Bajo contraste,jeep_005.png,Original,102.522,47.107,7.4011,89.751,227.0,0.526
+jeep,Jeep,Bajo contraste,jeep_005.png,Ampliacion,104.4,56.058,7.2269,106.139,255.0,5.746
+jeep,Jeep,Bajo contraste,jeep_005.png,Ecualizacion Global,128.479,73.706,7.1239,145.166,250.0,4.295
+jeep,Jeep,Bajo contraste,jeep_005.png,CLAHE,121.101,53.21,7.6987,143.8,235.0,0.978
+jeep,Jeep,Normal,jeep_006.png,Original,108.529,50.464,7.6266,112.845,217.0,1.932
+jeep,Jeep,Normal,jeep_006.png,Ampliacion,128.675,62.708,7.4632,139.415,255.0,5.461
+jeep,Jeep,Normal,jeep_006.png,Ecualizacion Global,127.929,73.756,7.4363,161.788,251.0,4.517
+jeep,Jeep,Normal,jeep_006.png,CLAHE,125.3,60.167,7.8708,180.88,242.0,1.723
+jeep,Jeep,Normal,jeep_007.png,Original,106.557,50.238,7.5899,118.106,217.0,1.314
+jeep,Jeep,Normal,jeep_007.png,Ampliacion,129.822,64.489,7.4144,151.82,255.0,6.314
+jeep,Jeep,Normal,jeep_007.png,Ecualizacion Global,128.239,73.725,7.4124,183.475,249.0,3.859
+jeep,Jeep,Normal,jeep_007.png,CLAHE,122.626,62.73,7.9066,205.419,238.0,1.094
+jeep,Jeep,Sobreexpuesta,jeep_008.png,Original,161.03,46.838,7.1989,59.875,207.0,0.328
+jeep,Jeep,Sobreexpuesta,jeep_008.png,Ampliacion,181.104,60.6,7.0307,76.927,255.0,7.249
+jeep,Jeep,Sobreexpuesta,jeep_008.png,Ecualizacion Global,128.512,73.909,6.954,107.815,250.0,4.485
+jeep,Jeep,Sobreexpuesta,jeep_008.png,CLAHE,158.168,50.832,7.538,102.379,221.0,0.206
+jeep,Jeep,Bajo contraste,jeep_009.png,Original,117.289,41.319,7.0703,30.681,170.0,0.285
+jeep,Jeep,Bajo contraste,jeep_009.png,Ampliacion,91.779,68.736,6.9047,49.78,255.0,8.02
+jeep,Jeep,Bajo contraste,jeep_009.png,Ecualizacion Global,128.595,73.296,6.9179,57.32,248.0,3.802
+jeep,Jeep,Bajo contraste,jeep_009.png,CLAHE,120.769,44.159,7.1492,62.943,175.0,0.272
+jeep,Jeep,Bajo contraste,jeep_010.png,Original,126.209,49.413,7.553,143.055,245.0,2.579
+jeep,Jeep,Bajo contraste,jeep_010.png,Ampliacion,119.636,53.631,7.4195,155.875,255.0,5.197
+jeep,Jeep,Bajo contraste,jeep_010.png,Ecualizacion Global,128.322,73.668,7.2776,229.276,250.0,4.266
+jeep,Jeep,Bajo contraste,jeep_010.png,CLAHE,135.221,62.947,7.8995,229.141,247.0,3.217
+jeep,Jeep,Bajo contraste,jeep_011.png,Original,107.695,48.235,7.4343,104.647,194.0,1.143
+jeep,Jeep,Bajo contraste,jeep_011.png,Ampliacion,143.551,68.968,7.2455,147.656,255.0,6.364
+jeep,Jeep,Bajo contraste,jeep_011.png,Ecualizacion Global,128.251,73.838,7.2669,161.793,249.0,4.37
+jeep,Jeep,Bajo contraste,jeep_011.png,CLAHE,128.011,56.053,7.761,181.234,235.0,1.099
+jeep,Jeep,Bajo contraste,jeep_012.png,Original,133.164,44.295,7.3265,93.079,185.0,0.607
+jeep,Jeep,Bajo contraste,jeep_012.png,Ampliacion,157.107,66.209,7.1202,138.246,255.0,5.576
+jeep,Jeep,Bajo contraste,jeep_012.png,Ecualizacion Global,128.479,73.86,7.1191,153.779,249.0,4.477
+jeep,Jeep,Bajo contraste,jeep_012.png,CLAHE,139.906,53.298,7.692,170.915,232.0,0.932
+jeep,Jeep,Bajo contraste,jeep_013.png,Original,74.806,40.337,7.0738,66.637,169.0,0.142
+jeep,Jeep,Bajo contraste,jeep_013.png,Ampliacion,87.06,64.835,6.8896,106.33,255.0,6.375
+jeep,Jeep,Bajo contraste,jeep_013.png,Ecualizacion Global,128.702,73.228,6.8773,122.683,250.0,4.311
+jeep,Jeep,Bajo contraste,jeep_013.png,CLAHE,97.615,54.42,7.6086,122.163,215.0,0.189
+jeep,Jeep,Bajo contraste,jeep_014.png,Original,76.379,48.935,7.22,106.816,222.0,0.504
+jeep,Jeep,Bajo contraste,jeep_014.png,Ampliacion,74.36,59.504,7.032,129.363,255.0,6.67
+jeep,Jeep,Bajo contraste,jeep_014.png,Ecualizacion Global,128.585,73.38,6.9025,181.206,250.0,4.219
+jeep,Jeep,Bajo contraste,jeep_014.png,CLAHE,102.481,56.365,7.725,166.523,236.0,1.038
+jeep,Jeep,Bajo contraste,jeep_015.png,Original,83.378,45.405,7.4145,90.606,223.65,1.302
+jeep,Jeep,Bajo contraste,jeep_015.png,Ampliacion,93.541,56.381,7.2292,113.06,255.0,5.89
+jeep,Jeep,Bajo contraste,jeep_015.png,Ecualizacion Global,128.308,73.61,7.1903,151.141,249.65,4.129
+jeep,Jeep,Bajo contraste,jeep_015.png,CLAHE,112.203,54.614,7.7563,150.225,236.0,1.17
+jeep,Jeep,Bajo contraste,jeep_016.png,Original,121.179,44.035,7.4219,110.779,213.0,0.612
+jeep,Jeep,Bajo contraste,jeep_016.png,Ampliacion,107.083,55.913,7.2478,140.615,255.0,5.4
+jeep,Jeep,Bajo contraste,jeep_016.png,Ecualizacion Global,128.371,73.541,7.1845,183.928,250.0,4.285
+jeep,Jeep,Bajo contraste,jeep_016.png,CLAHE,129.641,54.285,7.7503,189.449,235.0,1.149
+jeep,Jeep,Bajo contraste,jeep_017.png,Original,128.345,35.024,7.0666,90.6,168.0,0.302
+jeep,Jeep,Bajo contraste,jeep_017.png,Ampliacion,94.08,58.964,6.8658,152.509,255.0,5.977
+jeep,Jeep,Bajo contraste,jeep_017.png,Ecualizacion Global,128.613,73.541,6.8872,186.195,250.0,4.152
+jeep,Jeep,Bajo contraste,jeep_017.png,CLAHE,127.802,51.445,7.6639,171.056,213.0,0.574
+jeep,Jeep,Subexpuesta,jeep_018.png,Original,69.842,60.319,7.3022,81.182,251.0,4.515
+jeep,Jeep,Subexpuesta,jeep_018.png,Ampliacion,65.989,62.568,7.1836,83.885,255.0,9.328
+jeep,Jeep,Subexpuesta,jeep_018.png,Ecualizacion Global,128.434,73.252,7.0548,132.657,252.0,4.164
+jeep,Jeep,Subexpuesta,jeep_018.png,CLAHE,101.168,63.768,7.8013,136.746,247.0,2.309
+jeep,Jeep,Subexpuesta,jeep_019.png,Original,64.145,64.105,7.3285,123.411,249.0,13.85
+jeep,Jeep,Subexpuesta,jeep_019.png,Ampliacion,71.923,72.525,7.1963,140.116,255.0,16.644
+jeep,Jeep,Subexpuesta,jeep_019.png,Ecualizacion Global,126.767,73.888,7.0243,165.964,252.0,3.601
+jeep,Jeep,Subexpuesta,jeep_019.png,CLAHE,95.047,71.822,7.8028,177.866,248.0,5.536
+jeep,Jeep,Subexpuesta,jeep_020.png,Original,50.419,39.623,6.9728,67.105,212.0,7.394
+jeep,Jeep,Subexpuesta,jeep_020.png,Ampliacion,77.112,56.865,6.8314,100.322,255.0,7.654
+jeep,Jeep,Subexpuesta,jeep_020.png,Ecualizacion Global,127.707,73.877,6.7976,130.321,249.0,4.243
+jeep,Jeep,Subexpuesta,jeep_020.png,CLAHE,83.507,51.945,7.5759,119.216,236.0,2.707
+jeep,Jeep,Subexpuesta,jeep_021.png,Original,60.031,46.719,7.2145,86.578,230.0,3.282
+jeep,Jeep,Subexpuesta,jeep_021.png,Ampliacion,79.022,62.952,7.0469,117.25,255.0,6.989
+jeep,Jeep,Subexpuesta,jeep_021.png,Ecualizacion Global,128.229,73.368,7.0258,137.626,249.0,4.367
+jeep,Jeep,Subexpuesta,jeep_021.png,CLAHE,91.351,57.584,7.7081,145.594,236.0,1.668
+jeep,Jeep,Bajo contraste,jeep_022.png,Original,70.009,43.372,7.2624,73.637,169.0,0.401
+jeep,Jeep,Bajo contraste,jeep_022.png,Ampliacion,96.604,69.698,7.0745,116.438,255.0,7.13
+jeep,Jeep,Bajo contraste,jeep_022.png,Ecualizacion Global,128.432,73.322,7.1205,127.072,250.0,3.969
+jeep,Jeep,Bajo contraste,jeep_022.png,CLAHE,100.357,55.833,7.717,136.389,218.0,0.519
+jeep,Jeep,Subexpuesta,jeep_023.png,Original,32.674,39.823,6.2735,81.964,206.0,23.822
+jeep,Jeep,Subexpuesta,jeep_023.png,Ampliacion,45.024,52.546,6.1495,110.571,255.0,24.46
+jeep,Jeep,Subexpuesta,jeep_023.png,Ecualizacion Global,112.409,80.556,6.0468,209.11,252.0,14.99
+jeep,Jeep,Subexpuesta,jeep_023.png,CLAHE,66.648,57.41,7.1422,146.63,234.0,16.698
+jeep,Jeep,Subexpuesta,jeep_024.png,Original,49.262,63.038,6.7355,90.158,253.0,10.03
+jeep,Jeep,Subexpuesta,jeep_024.png,Ampliacion,47.682,63.87,6.6741,91.022,255.0,15.361
+jeep,Jeep,Subexpuesta,jeep_024.png,Ecualizacion Global,129.279,72.576,6.3698,163.804,250.0,3.831
+jeep,Jeep,Subexpuesta,jeep_024.png,CLAHE,76.135,64.832,7.4587,136.05,250.0,4.543
+jeep,Jeep,Subexpuesta,jeep_025.png,Original,69.154,37.93,6.7888,70.881,188.0,1.097
+jeep,Jeep,Subexpuesta,jeep_025.png,Ampliacion,86.062,53.605,6.6214,99.701,255.0,5.962
+jeep,Jeep,Subexpuesta,jeep_025.png,Ecualizacion Global,129.055,73.732,6.5201,179.369,250.0,4.33
+jeep,Jeep,Subexpuesta,jeep_025.png,CLAHE,98.405,47.711,7.4869,132.67,226.0,0.635
+jeep,Jeep,Subexpuesta,jeep_026.png,Original,52.264,53.33,6.7323,36.981,213.0,0.078
+jeep,Jeep,Subexpuesta,jeep_026.png,Ampliacion,52.736,65.266,6.589,44.57,255.0,23.45
+jeep,Jeep,Subexpuesta,jeep_026.png,Ecualizacion Global,129.455,72.058,6.4717,78.763,249.0,3.87
+jeep,Jeep,Subexpuesta,jeep_026.png,CLAHE,74.618,57.799,7.39,67.781,230.0,0.244
+jeep,Jeep,Subexpuesta,jeep_027.png,Original,63.882,48.997,7.2059,88.218,201.0,0.795
+jeep,Jeep,Subexpuesta,jeep_027.png,Ampliacion,75.212,66.457,7.0279,118.538,255.0,8.38
+jeep,Jeep,Subexpuesta,jeep_027.png,Ecualizacion Global,128.413,73.218,6.9474,158.602,250.0,3.986
+jeep,Jeep,Subexpuesta,jeep_027.png,CLAHE,94.621,56.126,7.703,160.452,231.0,0.868
+jeep,Jeep,Subexpuesta,jeep_028.png,Original,51.835,47.495,6.9611,91.318,198.0,17.036
+jeep,Jeep,Subexpuesta,jeep_028.png,Ampliacion,71.084,65.838,6.8364,127.102,255.0,19.264
+jeep,Jeep,Subexpuesta,jeep_028.png,Ecualizacion Global,128.44,72.852,6.7067,155.439,248.0,4.715
+jeep,Jeep,Subexpuesta,jeep_028.png,CLAHE,85.554,63.799,7.6241,154.431,235.0,3.036
+jeep,Jeep,Subexpuesta,jeep_029.png,Original,69.565,54.791,7.4369,119.358,218.0,2.504
+jeep,Jeep,Subexpuesta,jeep_029.png,Ampliacion,82.609,69.318,7.2645,150.098,255.0,7.721
+jeep,Jeep,Subexpuesta,jeep_029.png,Ecualizacion Global,128.186,73.318,7.2307,163.303,250.0,4.497
+jeep,Jeep,Subexpuesta,jeep_029.png,CLAHE,101.421,65.818,7.8495,186.352,244.0,2.042
+jeep,Jeep,Subexpuesta,jeep_030.png,Original,64.565,49.178,7.361,96.906,217.0,4.872
+jeep,Jeep,Subexpuesta,jeep_030.png,Ampliacion,84.896,65.947,7.1889,130.617,255.0,8.734
+jeep,Jeep,Subexpuesta,jeep_030.png,Ecualizacion Global,128.207,73.423,7.1813,151.51,250.0,4.024
+jeep,Jeep,Subexpuesta,jeep_030.png,CLAHE,98.789,61.534,7.8153,165.593,236.0,1.892
+jeep,Jeep,Normal,jeep_031.png,Original,73.497,51.287,7.5127,147.274,212.0,5.467
+jeep,Jeep,Normal,jeep_031.png,Ampliacion,91.141,64.048,7.3883,184.566,255.0,7.713
+jeep,Jeep,Normal,jeep_031.png,Ecualizacion Global,127.452,73.825,7.3248,222.175,249.0,4.237
+jeep,Jeep,Normal,jeep_031.png,CLAHE,114.601,68.231,7.9445,232.59,245.0,3.796
+jeep,Jeep,Subexpuesta,jeep_032.png,Original,64.354,53.132,7.3261,121.052,240.65,2.791
+jeep,Jeep,Subexpuesta,jeep_032.png,Ampliacion,67.726,60.03,7.1703,136.936,255.0,8.177
+jeep,Jeep,Subexpuesta,jeep_032.png,Ecualizacion Global,128.232,73.288,7.0342,172.088,250.65,4.393
+jeep,Jeep,Subexpuesta,jeep_032.png,CLAHE,97.2,61.587,7.7844,178.976,243.0,2.005
+jeep,Jeep,Subexpuesta,jeep_033.png,Original,62.669,64.639,7.2803,136.992,246.0,8.919
+jeep,Jeep,Subexpuesta,jeep_033.png,Ampliacion,65.418,69.764,7.1595,147.768,255.0,14.929
+jeep,Jeep,Subexpuesta,jeep_033.png,Ecualizacion Global,128.523,72.832,6.9558,169.032,249.0,3.452
+jeep,Jeep,Subexpuesta,jeep_033.png,CLAHE,91.403,71.179,7.7602,190.716,246.0,3.044
+jeep,Jeep,Sobreexpuesta,jeep_034.png,Original,155.927,86.997,6.6705,72.632,236.0,32.794
+jeep,Jeep,Sobreexpuesta,jeep_034.png,Ampliacion,146.158,95.048,6.5953,78.803,255.0,38.124
+jeep,Jeep,Sobreexpuesta,jeep_034.png,Ecualizacion Global,131.812,78.288,6.3334,66.021,252.0,13.635
+jeep,Jeep,Sobreexpuesta,jeep_034.png,CLAHE,162.972,83.18,6.9947,108.392,239.0,30.817
+jeep,Jeep,Sobreexpuesta,jeep_035.png,Original,166.344,61.828,7.6299,85.394,234.0,8.255
+jeep,Jeep,Sobreexpuesta,jeep_035.png,Ampliacion,155.644,70.057,7.4791,96.087,255.0,11.725
+jeep,Jeep,Sobreexpuesta,jeep_035.png,Ecualizacion Global,128.285,73.953,7.4059,102.566,251.0,6.5
+jeep,Jeep,Sobreexpuesta,jeep_035.png,CLAHE,158.184,64.811,7.8259,133.996,239.0,5.408
+jeep,Jeep,Sobreexpuesta,jeep_036.png,Original,160.532,52.776,7.2666,53.448,219.0,0.22
+jeep,Jeep,Sobreexpuesta,jeep_036.png,Ampliacion,166.206,63.686,7.0983,63.356,255.0,7.3
+jeep,Jeep,Sobreexpuesta,jeep_036.png,Ecualizacion Global,128.536,73.657,6.9773,77.898,250.0,4.253
+jeep,Jeep,Sobreexpuesta,jeep_036.png,CLAHE,160.478,47.594,7.2708,81.188,226.0,0.529
+jeep,Jeep,Sobreexpuesta,jeep_037.png,Original,162.976,81.235,7.2081,75.566,252.0,5.777
+jeep,Jeep,Sobreexpuesta,jeep_037.png,Ampliacion,165.081,83.437,7.1233,77.301,255.0,8.432
+jeep,Jeep,Sobreexpuesta,jeep_037.png,Ecualizacion Global,128.82,74.857,6.8322,64.51,250.0,4.875
+jeep,Jeep,Sobreexpuesta,jeep_037.png,CLAHE,167.819,71.412,7.4809,108.297,247.0,3.13
+jeep,Jeep,Sobreexpuesta,jeep_038.png,Original,158.116,57.458,7.2613,74.584,211.65,0.56
+jeep,Jeep,Sobreexpuesta,jeep_038.png,Ampliacion,167.229,72.945,7.0561,92.606,255.0,12.796
+jeep,Jeep,Sobreexpuesta,jeep_038.png,Ecualizacion Global,128.706,74.447,7.0015,99.833,250.65,5.493
+jeep,Jeep,Sobreexpuesta,jeep_038.png,CLAHE,163.284,58.51,7.5124,115.062,230.0,0.844
+jeep,Jeep,Sobreexpuesta,jeep_039.png,Original,153.861,46.419,7.2614,63.607,202.0,1.021
+jeep,Jeep,Sobreexpuesta,jeep_039.png,Ampliacion,140.658,66.81,7.0763,89.528,255.0,5.046
+jeep,Jeep,Sobreexpuesta,jeep_039.png,Ecualizacion Global,128.553,74.071,7.0944,98.641,250.0,4.271
+jeep,Jeep,Sobreexpuesta,jeep_039.png,CLAHE,154.642,53.697,7.4803,105.789,221.0,0.922
+jeep,Jeep,Sobreexpuesta,jeep_040.png,Original,156.419,44.899,6.664,82.876,206.0,0.51
+jeep,Jeep,Sobreexpuesta,jeep_040.png,Ampliacion,177.658,61.388,6.4565,111.769,255.0,4.855
+jeep,Jeep,Sobreexpuesta,jeep_040.png,Ecualizacion Global,130.178,74.974,6.3761,171.425,250.0,4.346
+jeep,Jeep,Sobreexpuesta,jeep_040.png,CLAHE,159.237,51.98,7.3274,134.55,230.0,0.801
+jeep,Jeep,Normal,jeep_041.png,Original,146.847,64.123,7.5174,96.789,226.0,11.653
+jeep,Jeep,Normal,jeep_041.png,Ampliacion,128.805,74.345,7.4223,111.239,255.0,14.767
+jeep,Jeep,Normal,jeep_041.png,Ecualizacion Global,128.815,74.732,7.3346,115.931,252.0,9.65
+jeep,Jeep,Normal,jeep_041.png,CLAHE,148.31,68.381,7.6688,149.436,241.0,10.822
+jeep,Jeep,Sobreexpuesta,jeep_042.png,Original,155.474,78.401,7.1693,91.191,247.0,20.712
+jeep,Jeep,Sobreexpuesta,jeep_042.png,Ampliacion,150.264,82.142,7.0904,95.031,255.0,23.201
+jeep,Jeep,Sobreexpuesta,jeep_042.png,Ecualizacion Global,131.298,78.63,6.8897,87.016,252.0,18.48
+jeep,Jeep,Sobreexpuesta,jeep_042.png,CLAHE,162.078,75.336,7.2349,135.015,244.0,19.696
+jeep,Jeep,Sobreexpuesta,jeep_043.png,Original,157.546,61.589,6.3684,75.609,235.0,2.37
+jeep,Jeep,Sobreexpuesta,jeep_043.png,Ampliacion,179.313,72.09,6.2136,87.036,255.0,5.833
+jeep,Jeep,Sobreexpuesta,jeep_043.png,Ecualizacion Global,130.495,75.511,5.9575,147.958,250.0,4.291
+jeep,Jeep,Sobreexpuesta,jeep_043.png,CLAHE,164.198,58.243,6.9414,110.065,239.0,1.53
+jeep,Jeep,Sobreexpuesta,jeep_044.png,Original,159.03,68.603,6.7715,78.153,235.0,0.514
+jeep,Jeep,Sobreexpuesta,jeep_044.png,Ampliacion,160.476,75.914,6.5648,85.767,255.0,28.59
+jeep,Jeep,Sobreexpuesta,jeep_044.png,Ecualizacion Global,133.925,81.326,6.4519,84.603,251.0,25.665
+jeep,Jeep,Sobreexpuesta,jeep_044.png,CLAHE,162.334,68.273,7.3449,125.635,236.0,0.784
+jeep,Jeep,Normal,jeep_045.png,Original,149.162,74.833,7.7837,124.141,250.0,3.822
+jeep,Jeep,Normal,jeep_045.png,Ampliacion,150.777,78.289,7.661,129.335,255.0,7.712
+jeep,Jeep,Normal,jeep_045.png,Ecualizacion Global,127.962,74.035,7.5072,135.057,251.0,4.495
+jeep,Jeep,Normal,jeep_045.png,CLAHE,145.817,67.549,7.9005,173.833,247.0,2.913
+jeep,Jeep,Sobreexpuesta,jeep_046.png,Original,174.428,64.029,6.7364,60.841,232.0,2.986
+jeep,Jeep,Sobreexpuesta,jeep_046.png,Ampliacion,192.035,71.689,6.6129,67.441,255.0,8.208
+jeep,Jeep,Sobreexpuesta,jeep_046.png,Ecualizacion Global,128.651,74.84,6.3644,70.5,251.0,4.842
+jeep,Jeep,Sobreexpuesta,jeep_046.png,CLAHE,175.048,57.558,7.0352,82.037,235.65,1.656
+jeep,Jeep,Sobreexpuesta,jeep_047.png,Original,150.866,82.319,7.3892,120.097,234.0,1.291
+jeep,Jeep,Sobreexpuesta,jeep_047.png,Ampliacion,146.177,92.47,7.2324,133.569,255.0,11.424
+jeep,Jeep,Sobreexpuesta,jeep_047.png,Ecualizacion Global,128.369,74.072,7.0672,117.713,251.0,4.504
+jeep,Jeep,Sobreexpuesta,jeep_047.png,CLAHE,146.295,75.584,7.7735,149.539,240.0,1.534
+jeep,Jeep,Sobreexpuesta,jeep_048.png,Original,165.913,82.751,7.5458,86.742,251.0,12.369
+jeep,Jeep,Sobreexpuesta,jeep_048.png,Ampliacion,162.598,85.208,7.4784,88.968,255.0,13.11
+jeep,Jeep,Sobreexpuesta,jeep_048.png,Ecualizacion Global,128.355,74.329,7.2951,83.784,252.0,5.58
+jeep,Jeep,Sobreexpuesta,jeep_048.png,CLAHE,163.246,70.409,7.7562,110.486,247.0,8.852
+jeep,Jeep,Sobreexpuesta,jeep_049.png,Original,156.086,70.174,7.8194,164.717,240.0,7.481
+jeep,Jeep,Sobreexpuesta,jeep_049.png,Ampliacion,146.633,77.011,7.6897,180.188,255.0,9.93
+jeep,Jeep,Sobreexpuesta,jeep_049.png,Ecualizacion Global,128.058,73.926,7.6595,174.64,252.0,5.91
+jeep,Jeep,Sobreexpuesta,jeep_049.png,CLAHE,146.767,71.865,7.9091,217.342,247.0,6.58
+jeep,Jeep,Sobreexpuesta,jeep_050.png,Original,158.165,44.162,6.5288,46.186,190.0,0.529
+jeep,Jeep,Sobreexpuesta,jeep_050.png,Ampliacion,199.067,60.794,6.3749,62.506,255.0,7.388
+jeep,Jeep,Sobreexpuesta,jeep_050.png,Ecualizacion Global,129.312,74.169,6.2376,113.376,250.0,4.755
+jeep,Jeep,Sobreexpuesta,jeep_050.png,CLAHE,162.06,43.28,7.0458,81.474,203.0,0.294
+tractor,Tractor,Bajo contraste,tractor_001.png,Original,128.893,45.181,6.8999,60.361,141.0,0.0
+tractor,Tractor,Bajo contraste,tractor_001.png,Ampliacion,112.715,84.959,6.7464,112.534,255.0,11.507
+tractor,Tractor,Bajo contraste,tractor_001.png,Ecualizacion Global,128.845,73.193,6.8424,112.347,250.0,4.192
+tractor,Tractor,Bajo contraste,tractor_001.png,CLAHE,133.002,58.09,7.4681,108.074,190.0,0.0
+tractor,Tractor,Bajo contraste,tractor_002.png,Original,108.106,46.327,7.1003,87.586,233.0,0.946
+tractor,Tractor,Bajo contraste,tractor_002.png,Ampliacion,116.343,55.459,6.9184,105.505,255.0,5.292
+tractor,Tractor,Bajo contraste,tractor_002.png,Ecualizacion Global,129.027,74.332,6.8606,134.637,250.0,4.324
+tractor,Tractor,Bajo contraste,tractor_002.png,CLAHE,129.943,54.242,7.5427,136.223,238.0,1.213
+tractor,Tractor,Bajo contraste,tractor_003.png,Original,81.83,38.799,7.1484,77.274,151.0,0.0
+tractor,Tractor,Bajo contraste,tractor_003.png,Ampliacion,100.898,69.453,6.9727,137.369,255.0,7.127
+tractor,Tractor,Bajo contraste,tractor_003.png,Ecualizacion Global,128.448,73.409,7.0377,147.54,249.0,4.126
+tractor,Tractor,Bajo contraste,tractor_003.png,CLAHE,109.195,57.659,7.7647,148.674,219.0,0.151
+tractor,Tractor,Bajo contraste,tractor_004.png,Original,111.498,46.423,7.2508,72.752,221.0,2.257
+tractor,Tractor,Bajo contraste,tractor_004.png,Ampliacion,135.523,57.794,7.1053,91.461,255.0,5.182
+tractor,Tractor,Bajo contraste,tractor_004.png,Ecualizacion Global,128.591,74.136,7.014,120.844,249.0,4.454
+tractor,Tractor,Bajo contraste,tractor_004.png,CLAHE,131.544,55.266,7.6432,119.934,239.0,1.578
+tractor,Tractor,Bajo contraste,tractor_005.png,Original,78.438,46.443,7.2296,83.432,215.0,0.885
+tractor,Tractor,Bajo contraste,tractor_005.png,Ampliacion,91.155,65.433,7.0257,114.142,255.0,8.635
+tractor,Tractor,Bajo contraste,tractor_005.png,Ecualizacion Global,128.563,73.333,7.0135,135.105,250.0,4.06
+tractor,Tractor,Bajo contraste,tractor_005.png,CLAHE,100.664,54.072,7.6806,133.395,230.0,0.961
+tractor,Tractor,Bajo contraste,tractor_006.png,Original,135.71,41.219,6.9222,77.447,219.0,0.771
+tractor,Tractor,Bajo contraste,tractor_006.png,Ampliacion,158.896,55.798,6.7154,105.154,255.0,4.52
+tractor,Tractor,Bajo contraste,tractor_006.png,Ecualizacion Global,129.233,74.296,6.6598,131.078,249.0,4.312
+tractor,Tractor,Bajo contraste,tractor_006.png,CLAHE,145.801,50.442,7.3241,132.749,230.0,0.714
+tractor,Tractor,Bajo contraste,tractor_007.png,Original,135.034,49.103,7.5691,118.54,219.0,0.656
+tractor,Tractor,Bajo contraste,tractor_007.png,Ampliacion,145.037,61.896,7.3739,149.04,255.0,5.067
+tractor,Tractor,Bajo contraste,tractor_007.png,Ecualizacion Global,128.202,73.719,7.3244,178.72,250.0,4.271
+tractor,Tractor,Bajo contraste,tractor_007.png,CLAHE,140.37,58.789,7.833,185.328,237.0,1.204
+tractor,Tractor,Bajo contraste,tractor_008.png,Original,138.551,31.861,6.775,81.988,171.65,0.029
+tractor,Tractor,Bajo contraste,tractor_008.png,Ampliacion,167.483,51.295,6.5702,132.192,255.0,4.57
+tractor,Tractor,Bajo contraste,tractor_008.png,Ecualizacion Global,129.139,73.887,6.509,213.426,249.0,4.41
+tractor,Tractor,Bajo contraste,tractor_008.png,CLAHE,143.114,44.339,7.4453,160.718,220.0,0.464
+tractor,Tractor,Bajo contraste,tractor_009.png,Original,131.705,39.618,7.3231,112.643,173.0,0.179
+tractor,Tractor,Bajo contraste,tractor_009.png,Ampliacion,118.935,63.436,7.1249,179.839,255.0,5.17
+tractor,Tractor,Bajo contraste,tractor_009.png,Ecualizacion Global,128.376,73.53,7.1934,208.628,250.0,4.352
+tractor,Tractor,Bajo contraste,tractor_009.png,CLAHE,134.655,60.042,7.8539,202.515,229.0,0.835
+tractor,Tractor,Bajo contraste,tractor_010.png,Original,104.285,48.981,7.5176,99.871,225.0,1.596
+tractor,Tractor,Bajo contraste,tractor_010.png,Ampliacion,117.201,59.416,7.3407,121.556,255.0,5.322
+tractor,Tractor,Bajo contraste,tractor_010.png,Ecualizacion Global,128.275,73.575,7.2488,167.249,250.0,4.318
+tractor,Tractor,Bajo contraste,tractor_010.png,CLAHE,125.465,58.201,7.8304,175.478,236.0,1.143
+tractor,Tractor,Bajo contraste,tractor_011.png,Original,105.156,44.257,7.3693,113.393,198.0,1.46
+tractor,Tractor,Bajo contraste,tractor_011.png,Ampliacion,135.891,60.351,7.1984,153.981,255.0,5.56
+tractor,Tractor,Bajo contraste,tractor_011.png,Ecualizacion Global,128.416,73.836,7.1636,181.781,249.0,4.175
+tractor,Tractor,Bajo contraste,tractor_011.png,CLAHE,125.623,56.316,7.7606,181.708,238.0,1.222
+tractor,Tractor,Bajo contraste,tractor_012.png,Original,106.332,42.896,7.3829,102.439,174.0,0.002
+tractor,Tractor,Bajo contraste,tractor_012.png,Ampliacion,112.938,67.2,7.2046,159.664,255.0,5.8
+tractor,Tractor,Bajo contraste,tractor_012.png,Ecualizacion Global,128.301,73.494,7.2635,174.079,250.0,4.355
+tractor,Tractor,Bajo contraste,tractor_012.png,CLAHE,122.175,60.452,7.8353,188.65,226.65,0.357
+tractor,Tractor,Bajo contraste,tractor_013.png,Original,92.714,49.406,7.4773,128.128,242.0,1.691
+tractor,Tractor,Bajo contraste,tractor_013.png,Ampliacion,86.395,54.512,7.3272,141.515,255.0,6.02
+tractor,Tractor,Bajo contraste,tractor_013.png,Ecualizacion Global,128.319,73.56,7.2264,208.123,250.0,4.291
+tractor,Tractor,Bajo contraste,tractor_013.png,CLAHE,120.696,59.813,7.8622,222.468,243.0,1.765
+tractor,Tractor,Bajo contraste,tractor_014.png,Original,84.503,48.257,7.4635,110.085,241.0,1.649
+tractor,Tractor,Bajo contraste,tractor_014.png,Ampliacion,85.282,54.435,7.3015,125.232,255.0,5.795
+tractor,Tractor,Bajo contraste,tractor_014.png,Ecualizacion Global,128.288,73.515,7.2506,183.68,250.0,4.298
+tractor,Tractor,Bajo contraste,tractor_014.png,CLAHE,114.729,57.486,7.8181,196.771,240.0,1.332
+tractor,Tractor,Normal,tractor_015.png,Original,112.201,52.161,7.5423,102.707,229.0,3.667
+tractor,Tractor,Normal,tractor_015.png,Ampliacion,137.346,64.104,7.3946,126.24,255.0,5.759
+tractor,Tractor,Normal,tractor_015.png,Ecualizacion Global,127.827,74.003,7.3334,152.505,249.0,4.565
+tractor,Tractor,Normal,tractor_015.png,CLAHE,125.964,62.37,7.8693,158.774,238.0,2.367
+tractor,Tractor,Bajo contraste,tractor_016.png,Original,71.598,49.882,7.4311,84.171,215.0,2.852
+tractor,Tractor,Bajo contraste,tractor_016.png,Ampliacion,88.686,64.377,7.275,108.589,255.0,7.164
+tractor,Tractor,Bajo contraste,tractor_016.png,Ecualizacion Global,128.357,73.362,7.2295,123.251,249.0,4.247
+tractor,Tractor,Bajo contraste,tractor_016.png,CLAHE,97.851,58.108,7.7616,152.496,233.0,0.948
+tractor,Tractor,Bajo contraste,tractor_017.png,Original,82.374,48.794,7.5315,177.836,219.65,2.493
+tractor,Tractor,Bajo contraste,tractor_017.png,Ampliacion,97.583,59.962,7.3778,219.423,255.0,5.692
+tractor,Tractor,Bajo contraste,tractor_017.png,Ecualizacion Global,128.028,73.606,7.3195,274.85,249.65,4.533
+tractor,Tractor,Bajo contraste,tractor_017.png,CLAHE,118.873,66.981,7.9544,280.114,246.0,2.661
+tractor,Tractor,Subexpuesta,tractor_018.png,Original,64.322,41.333,7.2387,82.55,176.0,3.311
+tractor,Tractor,Subexpuesta,tractor_018.png,Ampliacion,95.65,64.212,7.0692,128.06,255.0,7.323
+tractor,Tractor,Subexpuesta,tractor_018.png,Ecualizacion Global,128.229,73.572,7.0815,148.194,251.0,3.862
+tractor,Tractor,Subexpuesta,tractor_018.png,CLAHE,101.102,57.486,7.7704,145.029,224.0,1.01
+tractor,Tractor,Subexpuesta,tractor_019.png,Original,48.206,39.143,6.7812,83.156,210.0,1.622
+tractor,Tractor,Subexpuesta,tractor_019.png,Ampliacion,60.923,54.152,6.5841,119.061,255.0,7.188
+tractor,Tractor,Subexpuesta,tractor_019.png,Ecualizacion Global,128.979,73.163,6.5137,190.279,249.0,4.045
+tractor,Tractor,Subexpuesta,tractor_019.png,CLAHE,84.014,51.94,7.5446,156.136,235.0,1.198
+tractor,Tractor,Subexpuesta,tractor_020.png,Original,13.67,15.936,4.784,20.852,82.0,19.397
+tractor,Tractor,Subexpuesta,tractor_020.png,Ampliacion,42.878,52.494,4.6481,70.072,255.0,8.577
+tractor,Tractor,Subexpuesta,tractor_020.png,Ecualizacion Global,134.704,70.673,4.6378,92.669,241.0,2.505
+tractor,Tractor,Subexpuesta,tractor_020.png,CLAHE,28.639,30.041,5.7359,44.442,148.0,0.587
+tractor,Tractor,Subexpuesta,tractor_021.png,Original,67.29,49.938,7.2726,92.983,234.0,1.515
+tractor,Tractor,Subexpuesta,tractor_021.png,Ampliacion,71.129,58.905,7.1051,109.443,255.0,6.239
+tractor,Tractor,Subexpuesta,tractor_021.png,Ecualizacion Global,128.492,73.247,6.9808,150.721,249.0,4.201
+tractor,Tractor,Subexpuesta,tractor_021.png,CLAHE,99.213,57.748,7.7412,147.704,235.0,1.149
+tractor,Tractor,Normal,tractor_022.png,Original,70.81,68.148,7.3663,104.713,246.0,6.659
+tractor,Tractor,Normal,tractor_022.png,Ampliacion,70.946,71.524,7.2468,109.475,255.0,15.195
+tractor,Tractor,Normal,tractor_022.png,Ecualizacion Global,128.144,73.249,7.0935,137.374,249.0,4.169
+tractor,Tractor,Normal,tractor_022.png,CLAHE,97.366,69.306,7.822,157.879,244.0,2.335
+tractor,Tractor,Subexpuesta,tractor_023.png,Original,58.312,68.577,6.8728,93.992,232.0,26.871
+tractor,Tractor,Subexpuesta,tractor_023.png,Ampliacion,65.158,78.118,6.7353,106.486,255.0,33.205
+tractor,Tractor,Subexpuesta,tractor_023.png,Ecualizacion Global,128.756,71.917,6.4959,139.547,242.0,3.131
+tractor,Tractor,Subexpuesta,tractor_023.png,CLAHE,77.773,71.415,7.445,141.283,241.0,5.56
+tractor,Tractor,Subexpuesta,tractor_024.png,Original,61.606,57.352,7.2217,114.93,204.0,6.624
+tractor,Tractor,Subexpuesta,tractor_024.png,Ampliacion,79.0,75.69,7.0712,150.867,255.0,10.234
+tractor,Tractor,Subexpuesta,tractor_024.png,Ecualizacion Global,128.068,73.324,6.9519,185.983,250.0,3.934
+tractor,Tractor,Subexpuesta,tractor_024.png,CLAHE,97.238,65.902,7.8172,182.906,238.0,2.719
+tractor,Tractor,Subexpuesta,tractor_025.png,Original,64.996,53.547,7.2329,106.941,251.0,5.634
+tractor,Tractor,Subexpuesta,tractor_025.png,Ampliacion,64.752,55.902,7.1146,111.682,255.0,8.882
+tractor,Tractor,Subexpuesta,tractor_025.png,Ecualizacion Global,128.217,73.532,6.9645,169.578,250.0,4.187
+tractor,Tractor,Subexpuesta,tractor_025.png,CLAHE,95.258,59.357,7.7404,167.938,246.0,2.78
+tractor,Tractor,Bajo contraste,tractor_026.png,Original,73.041,39.865,7.1613,118.168,183.0,0.574
+tractor,Tractor,Bajo contraste,tractor_026.png,Ampliacion,89.409,57.675,6.9712,172.885,255.0,6.192
+tractor,Tractor,Bajo contraste,tractor_026.png,Ecualizacion Global,128.56,73.461,6.9602,247.867,250.0,4.518
+tractor,Tractor,Bajo contraste,tractor_026.png,CLAHE,111.26,56.733,7.7901,215.441,226.0,0.768
+tractor,Tractor,Bajo contraste,tractor_027.png,Original,76.206,42.812,7.3705,154.382,190.0,1.303
+tractor,Tractor,Bajo contraste,tractor_027.png,Ampliacion,100.726,61.971,7.1884,224.209,255.0,5.98
+tractor,Tractor,Bajo contraste,tractor_027.png,Ecualizacion Global,128.398,73.496,7.2001,265.733,249.0,4.012
+tractor,Tractor,Bajo contraste,tractor_027.png,CLAHE,117.017,64.312,7.9237,255.849,242.0,1.733
+tractor,Tractor,Subexpuesta,tractor_028.png,Original,57.601,53.017,7.2401,105.837,235.0,8.189
+tractor,Tractor,Subexpuesta,tractor_028.png,Ampliacion,65.606,60.828,7.1156,122.355,255.0,11.334
+tractor,Tractor,Subexpuesta,tractor_028.png,Ecualizacion Global,127.642,73.66,6.9351,187.562,248.0,4.608
+tractor,Tractor,Subexpuesta,tractor_028.png,CLAHE,92.348,63.172,7.7851,182.246,239.0,3.171
+tractor,Tractor,Normal,tractor_029.png,Original,71.12,57.824,7.5125,109.553,226.0,6.161
+tractor,Tractor,Normal,tractor_029.png,Ampliacion,78.68,66.76,7.367,126.454,255.0,12.885
+tractor,Tractor,Normal,tractor_029.png,Ecualizacion Global,128.17,73.27,7.2917,151.908,248.0,4.158
+tractor,Tractor,Normal,tractor_029.png,CLAHE,104.044,69.611,7.8953,166.994,242.0,2.67
+tractor,Tractor,Subexpuesta,tractor_030.png,Original,61.352,58.89,7.2172,99.115,235.0,8.232
+tractor,Tractor,Subexpuesta,tractor_030.png,Ampliacion,65.244,64.905,7.0877,108.934,255.0,14.505
+tractor,Tractor,Subexpuesta,tractor_030.png,Ecualizacion Global,128.215,73.387,6.9308,163.509,250.0,3.96
+tractor,Tractor,Subexpuesta,tractor_030.png,CLAHE,94.196,64.503,7.7872,164.851,239.0,1.932
+tractor,Tractor,Subexpuesta,tractor_031.png,Original,64.831,62.621,7.2036,137.834,255.0,18.372
+tractor,Tractor,Subexpuesta,tractor_031.png,Ampliacion,64.836,62.633,7.1881,137.842,255.0,18.372
+tractor,Tractor,Subexpuesta,tractor_031.png,Ecualizacion Global,118.301,78.334,7.0097,198.586,255.0,12.01
+tractor,Tractor,Subexpuesta,tractor_031.png,CLAHE,96.527,71.895,7.6716,218.052,253.0,12.39
+tractor,Tractor,Subexpuesta,tractor_032.png,Original,51.215,28.03,6.6914,24.724,122.0,1.833
+tractor,Tractor,Subexpuesta,tractor_032.png,Ampliacion,102.035,62.059,6.5346,53.401,255.0,6.216
+tractor,Tractor,Subexpuesta,tractor_032.png,Ecualizacion Global,128.988,73.463,6.5995,62.342,250.0,4.099
+tractor,Tractor,Subexpuesta,tractor_032.png,CLAHE,77.408,44.895,7.333,50.584,190.0,0.096
+tractor,Tractor,Subexpuesta,tractor_033.png,Original,68.648,91.272,6.4741,68.02,254.0,34.433
+tractor,Tractor,Subexpuesta,tractor_033.png,Ampliacion,69.4,92.463,6.4191,68.545,255.0,35.315
+tractor,Tractor,Subexpuesta,tractor_033.png,Ecualizacion Global,117.641,77.674,6.2669,137.269,253.0,11.954
+tractor,Tractor,Subexpuesta,tractor_033.png,CLAHE,82.421,83.121,7.1289,110.199,249.0,16.725
+tractor,Tractor,Sobreexpuesta,tractor_034.png,Original,161.607,42.809,6.8807,88.123,209.0,0.519
+tractor,Tractor,Sobreexpuesta,tractor_034.png,Ampliacion,176.684,57.327,6.6893,117.574,255.0,5.028
+tractor,Tractor,Sobreexpuesta,tractor_034.png,Ecualizacion Global,129.171,74.183,6.5485,179.476,250.0,4.396
+tractor,Tractor,Sobreexpuesta,tractor_034.png,CLAHE,156.462,51.85,7.4979,147.191,232.0,0.754
+tractor,Tractor,Sobreexpuesta,tractor_035.png,Original,157.379,64.436,7.7039,60.888,244.0,5.087
+tractor,Tractor,Sobreexpuesta,tractor_035.png,Ampliacion,147.484,70.218,7.6094,65.603,255.0,6.909
+tractor,Tractor,Sobreexpuesta,tractor_035.png,Ecualizacion Global,127.889,74.117,7.4629,68.355,253.0,4.732
+tractor,Tractor,Sobreexpuesta,tractor_035.png,CLAHE,158.267,64.412,7.7358,96.202,240.0,4.042
+tractor,Tractor,Sobreexpuesta,tractor_036.png,Original,161.575,61.184,6.9419,50.058,222.0,0.067
+tractor,Tractor,Sobreexpuesta,tractor_036.png,Ampliacion,158.452,72.75,6.8057,58.467,255.0,16.272
+tractor,Tractor,Sobreexpuesta,tractor_036.png,Ecualizacion Global,129.376,74.561,6.6241,71.757,252.0,5.205
+tractor,Tractor,Sobreexpuesta,tractor_036.png,CLAHE,167.521,60.292,7.4477,84.719,224.0,0.302
+tractor,Tractor,Sobreexpuesta,tractor_037.png,Original,175.263,76.17,7.4759,81.632,244.0,10.956
+tractor,Tractor,Sobreexpuesta,tractor_037.png,Ampliacion,169.937,81.596,7.3589,86.823,255.0,13.647
+tractor,Tractor,Sobreexpuesta,tractor_037.png,Ecualizacion Global,128.536,74.372,7.1132,75.973,252.0,5.336
+tractor,Tractor,Sobreexpuesta,tractor_037.png,CLAHE,171.318,71.368,7.6711,110.096,245.0,6.871
+tractor,Tractor,Normal,tractor_038.png,Original,143.295,59.429,7.4053,101.079,186.0,4.512
+tractor,Tractor,Normal,tractor_038.png,Ampliacion,101.71,82.66,7.2842,139.983,255.0,13.155
+tractor,Tractor,Normal,tractor_038.png,Ecualizacion Global,128.353,73.263,7.2926,132.378,250.0,4.601
+tractor,Tractor,Normal,tractor_038.png,CLAHE,131.503,66.641,7.8291,152.247,229.0,3.281
+tractor,Tractor,Sobreexpuesta,tractor_039.png,Original,166.53,64.727,7.6394,108.697,217.0,10.44
+tractor,Tractor,Sobreexpuesta,tractor_039.png,Ampliacion,147.779,77.838,7.5448,130.133,255.0,12.827
+tractor,Tractor,Sobreexpuesta,tractor_039.png,Ecualizacion Global,128.285,74.101,7.5264,125.428,252.0,4.921
+tractor,Tractor,Sobreexpuesta,tractor_039.png,CLAHE,156.944,68.078,7.7882,171.216,240.0,8.377
+tractor,Tractor,Sobreexpuesta,tractor_040.png,Original,154.864,73.827,7.3182,86.486,239.0,3.796
+tractor,Tractor,Sobreexpuesta,tractor_040.png,Ampliacion,148.758,81.751,7.1859,95.1,255.0,17.844
+tractor,Tractor,Sobreexpuesta,tractor_040.png,Ecualizacion Global,129.005,74.85,7.0201,92.497,252.0,5.438
+tractor,Tractor,Sobreexpuesta,tractor_040.png,CLAHE,162.096,71.873,7.6712,132.433,239.0,3.073
+tractor,Tractor,Sobreexpuesta,tractor_041.png,Original,159.5,79.633,6.5425,88.993,240.0,33.875
+tractor,Tractor,Sobreexpuesta,tractor_041.png,Ampliacion,152.679,86.356,6.4233,95.851,255.0,38.208
+tractor,Tractor,Sobreexpuesta,tractor_041.png,Ecualizacion Global,132.689,78.915,6.2581,96.299,250.0,5.064
+tractor,Tractor,Sobreexpuesta,tractor_041.png,CLAHE,171.768,76.407,7.1533,145.395,243.0,23.749
+tractor,Tractor,Sobreexpuesta,tractor_042.png,Original,158.188,70.097,7.4704,92.228,232.0,13.878
+tractor,Tractor,Sobreexpuesta,tractor_042.png,Ampliacion,145.045,79.084,7.3786,103.198,255.0,16.211
+tractor,Tractor,Sobreexpuesta,tractor_042.png,Ecualizacion Global,129.03,75.184,7.2469,104.998,252.0,10.558
+tractor,Tractor,Sobreexpuesta,tractor_042.png,CLAHE,158.087,68.889,7.6083,152.147,241.0,12.494
+tractor,Tractor,Sobreexpuesta,tractor_043.png,Original,189.405,69.206,7.0528,93.923,235.0,1.744
+tractor,Tractor,Sobreexpuesta,tractor_043.png,Ampliacion,187.95,76.973,6.9104,103.761,255.0,8.646
+tractor,Tractor,Sobreexpuesta,tractor_043.png,Ecualizacion Global,128.95,74.463,6.7245,190.038,250.0,4.565
+tractor,Tractor,Sobreexpuesta,tractor_043.png,CLAHE,169.667,63.698,7.6547,157.639,235.0,1.825
+tractor,Tractor,Sobreexpuesta,tractor_044.png,Original,182.154,51.885,7.2879,71.298,231.0,4.573
+tractor,Tractor,Sobreexpuesta,tractor_044.png,Ampliacion,171.52,59.258,7.1654,81.071,255.0,7.047
+tractor,Tractor,Sobreexpuesta,tractor_044.png,Ecualizacion Global,128.664,74.002,7.015,130.14,252.0,4.282
+tractor,Tractor,Sobreexpuesta,tractor_044.png,CLAHE,169.082,54.874,7.6096,119.555,235.0,3.294
+tractor,Tractor,Sobreexpuesta,tractor_045.png,Original,168.415,75.431,7.1212,64.553,235.0,0.966
+tractor,Tractor,Sobreexpuesta,tractor_045.png,Ampliacion,172.298,83.946,6.9628,71.009,255.0,22.002
+tractor,Tractor,Sobreexpuesta,tractor_045.png,Ecualizacion Global,128.955,74.823,6.7472,79.012,250.0,5.585
+tractor,Tractor,Sobreexpuesta,tractor_045.png,CLAHE,172.156,67.355,7.465,101.143,233.0,0.844
+tractor,Tractor,Sobreexpuesta,tractor_046.png,Original,162.937,71.854,6.9573,95.648,211.0,23.851
+tractor,Tractor,Sobreexpuesta,tractor_046.png,Ampliacion,141.81,88.032,6.887,116.659,255.0,27.582
+tractor,Tractor,Sobreexpuesta,tractor_046.png,Ecualizacion Global,131.831,79.046,6.7848,102.73,252.0,19.379
+tractor,Tractor,Sobreexpuesta,tractor_046.png,CLAHE,159.631,76.01,7.1446,136.875,235.0,21.783
+tractor,Tractor,Sobreexpuesta,tractor_047.png,Original,150.023,58.967,7.5154,74.887,198.0,0.22
+tractor,Tractor,Sobreexpuesta,tractor_047.png,Ampliacion,125.928,79.409,7.3612,100.307,255.0,11.093
+tractor,Tractor,Sobreexpuesta,tractor_047.png,Ecualizacion Global,128.353,73.774,7.3664,97.708,250.0,4.349
+tractor,Tractor,Sobreexpuesta,tractor_047.png,CLAHE,144.427,60.973,7.7471,135.621,218.0,0.626
+tractor,Tractor,Sobreexpuesta,tractor_048.png,Original,160.26,66.576,7.4327,104.959,236.0,1.318
+tractor,Tractor,Sobreexpuesta,tractor_048.png,Ampliacion,168.69,74.956,7.2739,117.049,255.0,7.117
+tractor,Tractor,Sobreexpuesta,tractor_048.png,Ecualizacion Global,128.598,74.138,7.0517,127.212,250.0,4.64
+tractor,Tractor,Sobreexpuesta,tractor_048.png,CLAHE,158.42,62.836,7.6124,147.609,242.0,1.753
+tractor,Tractor,Sobreexpuesta,tractor_049.png,Original,153.188,66.569,7.8165,118.232,243.0,2.0
+tractor,Tractor,Sobreexpuesta,tractor_049.png,Ampliacion,151.083,72.957,7.6591,129.161,255.0,7.175
+tractor,Tractor,Sobreexpuesta,tractor_049.png,Ecualizacion Global,128.05,73.841,7.6068,127.953,251.0,4.57
+tractor,Tractor,Sobreexpuesta,tractor_049.png,CLAHE,149.374,67.512,7.8541,157.519,243.0,2.113
+tractor,Tractor,Sobreexpuesta,tractor_050.png,Original,152.358,53.351,7.528,103.058,225.0,0.522
+tractor,Tractor,Sobreexpuesta,tractor_050.png,Ampliacion,148.329,63.811,7.3521,122.485,255.0,5.717
+tractor,Tractor,Sobreexpuesta,tractor_050.png,Ecualizacion Global,128.334,73.783,7.2387,139.657,250.0,4.515
+tractor,Tractor,Sobreexpuesta,tractor_050.png,CLAHE,150.097,56.035,7.546,139.053,235.0,1.318
+space_shuttle,Cohete,Bajo contraste,cohete_001.png,Original,106.073,47.684,6.8755,65.654,197.0,1.477
+space_shuttle,Cohete,Bajo contraste,cohete_001.png,Ampliacion,136.529,65.083,6.709,88.341,255.0,7.063
+space_shuttle,Cohete,Bajo contraste,cohete_001.png,Ecualizacion Global,129.156,74.249,6.5917,111.039,249.0,4.382
+space_shuttle,Cohete,Bajo contraste,cohete_001.png,CLAHE,125.336,51.022,7.4346,99.144,226.0,0.946
+space_shuttle,Cohete,Bajo contraste,cohete_002.png,Original,97.213,48.88,7.5827,109.172,200.0,0.833
+space_shuttle,Cohete,Bajo contraste,cohete_002.png,Ampliacion,119.944,67.017,7.392,149.122,255.0,5.884
+space_shuttle,Cohete,Bajo contraste,cohete_002.png,Ecualizacion Global,128.134,73.643,7.446,161.653,249.0,4.355
+space_shuttle,Cohete,Bajo contraste,cohete_002.png,CLAHE,123.039,63.207,7.9182,171.061,240.0,1.511
+space_shuttle,Cohete,Bajo contraste,cohete_003.png,Original,133.565,45.961,6.5233,76.729,233.0,2.992
+space_shuttle,Cohete,Bajo contraste,cohete_003.png,Ampliacion,116.906,52.628,6.3829,86.969,255.0,5.815
+space_shuttle,Cohete,Bajo contraste,cohete_003.png,Ecualizacion Global,131.112,74.481,6.1432,144.809,252.0,4.524
+space_shuttle,Cohete,Bajo contraste,cohete_003.png,CLAHE,140.559,49.443,7.1313,117.124,239.0,2.226
+space_shuttle,Cohete,Bajo contraste,cohete_004.png,Original,117.097,47.642,7.3354,60.069,193.0,0.035
+space_shuttle,Cohete,Bajo contraste,cohete_004.png,Ampliacion,93.399,65.169,7.1765,81.729,255.0,6.332
+space_shuttle,Cohete,Bajo contraste,cohete_004.png,Ecualizacion Global,128.433,73.424,7.1285,103.894,250.0,4.201
+space_shuttle,Cohete,Bajo contraste,cohete_004.png,CLAHE,125.793,54.762,7.7248,107.554,216.0,0.204
+space_shuttle,Cohete,Bajo contraste,cohete_005.png,Original,87.873,44.802,7.2083,85.065,231.0,0.752
+space_shuttle,Cohete,Bajo contraste,cohete_005.png,Ampliacion,90.09,52.322,7.0347,99.503,255.0,6.308
+space_shuttle,Cohete,Bajo contraste,cohete_005.png,Ecualizacion Global,128.716,73.672,6.937,139.178,249.0,4.37
+space_shuttle,Cohete,Bajo contraste,cohete_005.png,CLAHE,110.612,52.816,7.6314,128.577,236.0,1.016
+space_shuttle,Cohete,Bajo contraste,cohete_006.png,Original,104.298,44.671,7.0655,39.511,161.0,0.087
+space_shuttle,Cohete,Bajo contraste,cohete_006.png,Ampliacion,147.086,72.615,6.922,63.338,255.0,7.945
+space_shuttle,Cohete,Bajo contraste,cohete_006.png,Ecualizacion Global,128.648,73.761,6.9305,67.947,250.0,4.387
+space_shuttle,Cohete,Bajo contraste,cohete_006.png,CLAHE,119.946,49.992,7.5051,67.899,200.0,0.084
+space_shuttle,Cohete,Bajo contraste,cohete_007.png,Original,104.026,36.476,6.9011,61.543,144.0,0.171
+space_shuttle,Cohete,Bajo contraste,cohete_007.png,Ampliacion,154.144,69.19,6.6958,112.188,255.0,5.29
+space_shuttle,Cohete,Bajo contraste,cohete_007.png,Ecualizacion Global,128.864,74.117,6.7575,108.405,249.0,4.491
+space_shuttle,Cohete,Bajo contraste,cohete_007.png,CLAHE,129.241,46.794,7.4173,108.234,215.0,0.426
+space_shuttle,Cohete,Bajo contraste,cohete_008.png,Original,122.408,49.621,7.1931,86.268,216.0,0.572
+space_shuttle,Cohete,Bajo contraste,cohete_008.png,Ampliacion,143.057,67.21,6.9933,115.04,255.0,5.083
+space_shuttle,Cohete,Bajo contraste,cohete_008.png,Ecualizacion Global,128.835,74.378,6.9494,125.267,249.0,4.222
+space_shuttle,Cohete,Bajo contraste,cohete_008.png,CLAHE,139.531,57.44,7.5957,134.494,233.0,0.906
+space_shuttle,Cohete,Bajo contraste,cohete_009.png,Original,129.711,39.912,6.938,47.984,219.0,0.34
+space_shuttle,Cohete,Bajo contraste,cohete_009.png,Ampliacion,141.084,51.182,6.7432,60.672,255.0,4.749
+space_shuttle,Cohete,Bajo contraste,cohete_009.png,Ecualizacion Global,129.015,73.754,6.6602,85.805,250.0,4.35
+space_shuttle,Cohete,Bajo contraste,cohete_009.png,CLAHE,133.705,45.313,7.4214,72.541,221.0,0.375
+space_shuttle,Cohete,Bajo contraste,cohete_010.png,Original,123.778,28.261,6.4574,26.919,123.0,0.015
+space_shuttle,Cohete,Bajo contraste,cohete_010.png,Ampliacion,90.405,64.684,6.2449,56.08,255.0,7.385
+space_shuttle,Cohete,Bajo contraste,cohete_010.png,Ecualizacion Global,129.879,73.742,6.3114,62.927,250.0,3.925
+space_shuttle,Cohete,Bajo contraste,cohete_010.png,CLAHE,127.428,33.889,6.9975,43.261,170.0,0.05
+space_shuttle,Cohete,Bajo contraste,cohete_011.png,Original,92.275,27.056,6.0972,63.697,215.0,0.682
+space_shuttle,Cohete,Bajo contraste,cohete_011.png,Ampliacion,103.615,35.522,5.8807,93.153,255.0,4.308
+space_shuttle,Cohete,Bajo contraste,cohete_011.png,Ecualizacion Global,130.083,73.438,5.8495,264.143,249.0,4.333
+space_shuttle,Cohete,Bajo contraste,cohete_011.png,CLAHE,108.325,36.322,7.1363,132.573,207.0,0.543
+space_shuttle,Cohete,Bajo contraste,cohete_012.png,Original,141.854,46.15,7.1701,107.04,231.0,0.935
+space_shuttle,Cohete,Bajo contraste,cohete_012.png,Ampliacion,139.263,53.26,6.9945,123.232,255.0,5.846
+space_shuttle,Cohete,Bajo contraste,cohete_012.png,Ecualizacion Global,128.81,73.809,6.7832,172.826,250.0,4.353
+space_shuttle,Cohete,Bajo contraste,cohete_012.png,CLAHE,142.051,53.057,7.6348,142.612,239.0,1.393
+space_shuttle,Cohete,Bajo contraste,cohete_013.png,Original,115.541,40.907,7.0125,59.948,209.65,0.578
+space_shuttle,Cohete,Bajo contraste,cohete_013.png,Ampliacion,128.856,58.85,6.796,84.784,255.0,4.602
+space_shuttle,Cohete,Bajo contraste,cohete_013.png,Ecualizacion Global,128.822,74.079,6.7598,113.207,249.65,4.251
+space_shuttle,Cohete,Bajo contraste,cohete_013.png,CLAHE,133.552,46.389,7.4537,112.885,223.0,0.533
+space_shuttle,Cohete,Bajo contraste,cohete_014.png,Original,140.706,46.908,7.0777,52.975,167.0,0.034
+space_shuttle,Cohete,Bajo contraste,cohete_014.png,Ampliacion,159.342,74.375,6.9042,82.001,255.0,11.7
+space_shuttle,Cohete,Bajo contraste,cohete_014.png,Ecualizacion Global,128.762,74.231,6.8919,87.695,250.0,4.631
+space_shuttle,Cohete,Bajo contraste,cohete_014.png,CLAHE,149.357,54.07,7.4039,94.832,208.0,0.15
+space_shuttle,Cohete,Bajo contraste,cohete_015.png,Original,108.548,37.454,6.9837,89.365,198.0,0.516
+space_shuttle,Cohete,Bajo contraste,cohete_015.png,Ampliacion,115.95,53.49,6.7685,127.441,255.0,4.71
+space_shuttle,Cohete,Bajo contraste,cohete_015.png,Ecualizacion Global,129.272,74.017,6.7183,175.778,250.0,4.32
+space_shuttle,Cohete,Bajo contraste,cohete_015.png,CLAHE,120.511,51.061,7.5726,146.358,232.0,0.775
+space_shuttle,Cohete,Normal,cohete_016.png,Original,70.349,50.341,7.2642,82.658,197.0,1.48
+space_shuttle,Cohete,Normal,cohete_016.png,Ampliacion,89.783,70.427,7.0849,113.598,255.0,6.464
+space_shuttle,Cohete,Normal,cohete_016.png,Ecualizacion Global,128.593,73.16,7.0622,128.274,249.0,4.005
+space_shuttle,Cohete,Normal,cohete_016.png,CLAHE,95.314,57.582,7.63,125.432,232.0,1.102
+space_shuttle,Cohete,Bajo contraste,cohete_017.png,Original,120.985,48.419,6.8752,66.96,251.0,3.694
+space_shuttle,Cohete,Bajo contraste,cohete_017.png,Ampliacion,127.292,52.457,6.7496,72.991,255.0,5.721
+space_shuttle,Cohete,Bajo contraste,cohete_017.png,Ecualizacion Global,129.358,73.431,6.4864,102.714,251.0,4.369
+space_shuttle,Cohete,Bajo contraste,cohete_017.png,CLAHE,132.032,48.858,7.2926,102.196,247.0,2.46
+space_shuttle,Cohete,Subexpuesta,cohete_018.png,Original,64.229,57.044,7.0853,82.919,195.0,0.963
+space_shuttle,Cohete,Subexpuesta,cohete_018.png,Ampliacion,79.37,78.728,6.8992,112.647,255.0,14.636
+space_shuttle,Cohete,Subexpuesta,cohete_018.png,Ecualizacion Global,128.917,72.603,6.8354,95.469,249.0,3.909
+space_shuttle,Cohete,Subexpuesta,cohete_018.png,CLAHE,84.881,70.148,7.4387,117.154,234.0,0.996
+space_shuttle,Cohete,Subexpuesta,cohete_019.png,Original,53.174,57.456,6.9109,70.486,241.0,2.47
+space_shuttle,Cohete,Subexpuesta,cohete_019.png,Ampliacion,52.783,64.137,6.7476,78.25,255.0,14.087
+space_shuttle,Cohete,Subexpuesta,cohete_019.png,Ecualizacion Global,129.073,72.7,6.556,132.19,250.0,4.015
+space_shuttle,Cohete,Subexpuesta,cohete_019.png,CLAHE,77.269,57.882,7.4733,114.627,238.0,1.321
+space_shuttle,Cohete,Subexpuesta,cohete_020.png,Original,66.709,54.309,7.2333,70.029,196.65,10.248
+space_shuttle,Cohete,Subexpuesta,cohete_020.png,Ampliacion,87.407,72.0,7.1103,91.559,255.0,12.886
+space_shuttle,Cohete,Subexpuesta,cohete_020.png,Ecualizacion Global,127.989,73.142,7.0644,95.765,248.65,4.259
+space_shuttle,Cohete,Subexpuesta,cohete_020.png,CLAHE,90.423,64.683,7.6899,115.572,227.0,2.357
+space_shuttle,Cohete,Subexpuesta,cohete_021.png,Original,64.026,70.409,7.0396,88.641,243.0,8.687
+space_shuttle,Cohete,Subexpuesta,cohete_021.png,Ampliacion,64.587,75.968,6.8849,95.087,255.0,27.078
+space_shuttle,Cohete,Subexpuesta,cohete_021.png,Ecualizacion Global,129.408,71.881,6.6638,94.363,249.0,4.06
+space_shuttle,Cohete,Subexpuesta,cohete_021.png,CLAHE,80.283,72.014,7.3973,115.276,242.0,1.639
+space_shuttle,Cohete,Subexpuesta,cohete_022.png,Original,54.582,51.368,6.3811,12.725,241.0,4.478
+space_shuttle,Cohete,Subexpuesta,cohete_022.png,Ampliacion,42.506,54.353,6.3546,13.458,255.0,20.25
+space_shuttle,Cohete,Subexpuesta,cohete_022.png,Ecualizacion Global,129.006,73.202,6.2517,16.861,250.0,5.228
+space_shuttle,Cohete,Subexpuesta,cohete_022.png,CLAHE,65.778,50.597,6.6122,19.438,238.0,4.134
+space_shuttle,Cohete,Subexpuesta,cohete_023.png,Original,37.915,30.142,6.1756,50.731,133.0,0.732
+space_shuttle,Cohete,Subexpuesta,cohete_023.png,Ampliacion,60.3,60.521,5.9917,101.067,255.0,6.351
+space_shuttle,Cohete,Subexpuesta,cohete_023.png,Ecualizacion Global,130.31,72.302,5.9576,149.32,250.0,4.434
+space_shuttle,Cohete,Subexpuesta,cohete_023.png,CLAHE,64.171,44.814,7.0453,91.538,197.0,0.462
+space_shuttle,Cohete,Subexpuesta,cohete_024.png,Original,51.248,63.136,5.8414,82.475,213.0,41.36
+space_shuttle,Cohete,Subexpuesta,cohete_024.png,Ampliacion,62.338,76.811,5.7501,99.981,255.0,43.681
+space_shuttle,Cohete,Subexpuesta,cohete_024.png,Ecualizacion Global,84.173,84.899,5.6999,110.641,251.0,35.948
+space_shuttle,Cohete,Subexpuesta,cohete_024.png,CLAHE,71.318,74.092,6.1135,131.762,235.0,37.906
+space_shuttle,Cohete,Subexpuesta,cohete_025.png,Original,50.293,42.565,6.7381,43.228,186.0,3.807
+space_shuttle,Cohete,Subexpuesta,cohete_025.png,Ampliacion,73.494,64.842,6.5644,62.752,255.0,12.285
+space_shuttle,Cohete,Subexpuesta,cohete_025.png,Ecualizacion Global,129.228,72.527,6.5246,76.912,249.0,4.364
+space_shuttle,Cohete,Subexpuesta,cohete_025.png,CLAHE,75.562,52.128,7.3122,69.99,217.0,0.983
+space_shuttle,Cohete,Subexpuesta,cohete_026.png,Original,64.726,56.608,7.2751,96.733,242.0,2.682
+space_shuttle,Cohete,Subexpuesta,cohete_026.png,Ampliacion,67.005,64.089,7.1158,108.836,255.0,8.641
+space_shuttle,Cohete,Subexpuesta,cohete_026.png,Ecualizacion Global,128.568,73.124,6.9401,157.209,250.0,4.134
+space_shuttle,Cohete,Subexpuesta,cohete_026.png,CLAHE,96.204,60.651,7.768,152.436,240.0,1.61
+space_shuttle,Cohete,Subexpuesta,cohete_027.png,Original,58.738,63.836,6.8432,35.909,225.0,0.409
+space_shuttle,Cohete,Subexpuesta,cohete_027.png,Ampliacion,58.702,72.817,6.739,40.623,255.0,18.069
+space_shuttle,Cohete,Subexpuesta,cohete_027.png,Ecualizacion Global,129.277,72.555,6.4718,31.043,250.0,3.496
+space_shuttle,Cohete,Subexpuesta,cohete_027.png,CLAHE,66.896,62.757,7.01,54.296,227.0,0.221
+space_shuttle,Cohete,Subexpuesta,cohete_028.png,Original,58.119,61.061,7.0439,60.402,245.0,2.881
+space_shuttle,Cohete,Subexpuesta,cohete_028.png,Ampliacion,57.807,67.616,6.8764,66.343,255.0,20.364
+space_shuttle,Cohete,Subexpuesta,cohete_028.png,Ecualizacion Global,128.964,72.471,6.6967,89.658,250.0,4.15
+space_shuttle,Cohete,Subexpuesta,cohete_028.png,CLAHE,78.702,63.742,7.4381,94.006,241.0,1.535
+space_shuttle,Cohete,Subexpuesta,cohete_029.png,Original,59.559,35.999,6.3239,32.196,157.0,0.325
+space_shuttle,Cohete,Subexpuesta,cohete_029.png,Ampliacion,52.76,59.78,6.1525,53.516,255.0,11.412
+space_shuttle,Cohete,Subexpuesta,cohete_029.png,Ecualizacion Global,129.994,72.342,6.0988,84.62,249.0,3.763
+space_shuttle,Cohete,Subexpuesta,cohete_029.png,CLAHE,76.15,47.13,6.9539,61.221,200.0,0.29
+space_shuttle,Cohete,Normal,cohete_030.png,Original,70.876,58.552,6.973,35.421,230.0,0.879
+space_shuttle,Cohete,Normal,cohete_030.png,Ampliacion,61.299,69.036,6.8122,41.21,255.0,21.91
+space_shuttle,Cohete,Normal,cohete_030.png,Ecualizacion Global,129.157,72.306,6.6813,47.71,248.0,3.973
+space_shuttle,Cohete,Normal,cohete_030.png,CLAHE,80.373,60.188,7.1017,61.878,223.65,0.61
+space_shuttle,Cohete,Subexpuesta,cohete_031.png,Original,54.909,52.493,6.7996,68.174,246.0,2.052
+space_shuttle,Cohete,Subexpuesta,cohete_031.png,Ampliacion,47.271,56.579,6.6591,73.134,255.0,12.553
+space_shuttle,Cohete,Subexpuesta,cohete_031.png,Ecualizacion Global,129.345,72.451,6.5154,131.175,252.0,4.082
+space_shuttle,Cohete,Subexpuesta,cohete_031.png,CLAHE,80.025,58.822,7.42,109.919,243.0,1.913
+space_shuttle,Cohete,Subexpuesta,cohete_032.png,Original,61.03,53.449,7.2553,81.283,241.0,7.576
+space_shuttle,Cohete,Subexpuesta,cohete_032.png,Ampliacion,65.574,59.868,7.115,91.078,255.0,17.139
+space_shuttle,Cohete,Subexpuesta,cohete_032.png,Ecualizacion Global,128.411,72.966,7.0283,112.294,250.0,3.508
+space_shuttle,Cohete,Subexpuesta,cohete_032.png,CLAHE,88.439,63.003,7.701,120.066,242.0,1.846
+space_shuttle,Cohete,Subexpuesta,cohete_033.png,Original,65.866,55.905,6.7861,31.93,231.0,0.998
+space_shuttle,Cohete,Subexpuesta,cohete_033.png,Ampliacion,54.145,64.511,6.6355,36.231,255.0,24.44
+space_shuttle,Cohete,Subexpuesta,cohete_033.png,Ecualizacion Global,129.526,72.127,6.4682,43.902,247.0,4.033
+space_shuttle,Cohete,Subexpuesta,cohete_033.png,CLAHE,75.809,56.345,6.843,55.223,224.0,0.758
+space_shuttle,Cohete,Sobreexpuesta,cohete_034.png,Original,165.136,72.575,7.4634,66.699,234.0,1.007
+space_shuttle,Cohete,Sobreexpuesta,cohete_034.png,Ampliacion,162.986,81.844,7.3058,74.278,255.0,8.568
+space_shuttle,Cohete,Sobreexpuesta,cohete_034.png,Ecualizacion Global,128.521,74.162,7.1277,64.546,250.0,4.471
+space_shuttle,Cohete,Sobreexpuesta,cohete_034.png,CLAHE,163.197,66.265,7.519,100.007,233.0,0.883
+space_shuttle,Cohete,Sobreexpuesta,cohete_035.png,Original,160.782,44.558,7.074,70.561,188.0,0.499
+space_shuttle,Cohete,Sobreexpuesta,cohete_035.png,Ampliacion,160.128,68.446,6.8554,104.998,255.0,6.05
+space_shuttle,Cohete,Sobreexpuesta,cohete_035.png,Ecualizacion Global,128.699,74.008,6.846,121.108,251.0,4.527
+space_shuttle,Cohete,Sobreexpuesta,cohete_035.png,CLAHE,158.054,53.816,7.5437,113.727,219.0,0.562
+space_shuttle,Cohete,Sobreexpuesta,cohete_036.png,Original,176.058,74.026,6.5879,76.657,232.0,34.122
+space_shuttle,Cohete,Sobreexpuesta,cohete_036.png,Ampliacion,165.318,83.534,6.4975,85.796,255.0,36.174
+space_shuttle,Cohete,Sobreexpuesta,cohete_036.png,Ecualizacion Global,133.604,81.012,6.2662,81.101,252.0,21.761
+space_shuttle,Cohete,Sobreexpuesta,cohete_036.png,CLAHE,173.168,76.062,6.7467,115.649,230.0,31.889
+space_shuttle,Cohete,Sobreexpuesta,cohete_037.png,Original,171.413,37.11,7.0544,52.276,202.0,0.555
+space_shuttle,Cohete,Sobreexpuesta,cohete_037.png,Ampliacion,168.59,53.069,6.8428,73.198,255.0,5.098
+space_shuttle,Cohete,Sobreexpuesta,cohete_037.png,Ecualizacion Global,128.619,73.768,6.8251,93.611,250.0,4.449
+space_shuttle,Cohete,Sobreexpuesta,cohete_037.png,CLAHE,160.296,45.407,7.468,81.153,222.0,0.726
+space_shuttle,Cohete,Sobreexpuesta,cohete_038.png,Original,191.423,43.739,5.7244,69.45,215.0,13.654
+space_shuttle,Cohete,Sobreexpuesta,cohete_038.png,Ampliacion,171.263,55.563,5.6049,87.318,255.0,14.389
+space_shuttle,Cohete,Sobreexpuesta,cohete_038.png,Ecualizacion Global,134.311,75.17,5.3677,130.419,252.0,8.096
+space_shuttle,Cohete,Sobreexpuesta,cohete_038.png,CLAHE,183.144,51.601,6.7341,90.522,230.0,11.456
+space_shuttle,Cohete,Sobreexpuesta,cohete_039.png,Original,173.545,30.298,6.3754,57.132,140.0,0.09
+space_shuttle,Cohete,Sobreexpuesta,cohete_039.png,Ampliacion,147.884,62.676,6.1669,116.806,255.0,4.683
+space_shuttle,Cohete,Sobreexpuesta,cohete_039.png,Ecualizacion Global,130.895,75.73,6.2202,152.018,249.0,4.407
+space_shuttle,Cohete,Sobreexpuesta,cohete_039.png,CLAHE,161.317,49.704,7.3346,116.027,198.0,0.311
+space_shuttle,Cohete,Sobreexpuesta,cohete_040.png,Original,163.251,46.727,7.3917,45.671,190.0,3.43
+space_shuttle,Cohete,Sobreexpuesta,cohete_040.png,Ampliacion,124.201,67.689,7.238,64.611,255.0,6.726
+space_shuttle,Cohete,Sobreexpuesta,cohete_040.png,Ecualizacion Global,128.385,73.67,7.2565,68.759,250.0,4.391
+space_shuttle,Cohete,Sobreexpuesta,cohete_040.png,CLAHE,152.442,49.215,7.5276,67.463,221.0,2.232
+space_shuttle,Cohete,Sobreexpuesta,cohete_041.png,Original,173.086,42.583,6.3438,49.676,203.0,3.317
+space_shuttle,Cohete,Sobreexpuesta,cohete_041.png,Ampliacion,144.324,57.338,6.1941,66.207,255.0,5.861
+space_shuttle,Cohete,Sobreexpuesta,cohete_041.png,Ecualizacion Global,130.977,75.392,6.0647,82.944,250.0,4.488
+space_shuttle,Cohete,Sobreexpuesta,cohete_041.png,CLAHE,171.95,47.027,6.9224,80.444,217.0,2.679
+space_shuttle,Cohete,Sobreexpuesta,cohete_042.png,Original,163.706,53.985,5.8758,58.122,173.0,0.021
+space_shuttle,Cohete,Sobreexpuesta,cohete_042.png,Ampliacion,179.71,84.406,5.6734,87.866,255.0,43.457
+space_shuttle,Cohete,Sobreexpuesta,cohete_042.png,Ecualizacion Global,134.931,79.69,5.589,89.877,249.0,4.541
+space_shuttle,Cohete,Sobreexpuesta,cohete_042.png,CLAHE,169.512,58.054,6.6898,84.731,215.0,0.162
+space_shuttle,Cohete,Sobreexpuesta,cohete_043.png,Original,156.31,72.357,7.3617,70.719,232.0,0.624
+space_shuttle,Cohete,Sobreexpuesta,cohete_043.png,Ampliacion,161.19,84.116,7.1936,80.739,255.0,7.169
+space_shuttle,Cohete,Sobreexpuesta,cohete_043.png,Ecualizacion Global,128.633,74.223,7.1111,76.581,250.0,4.044
+space_shuttle,Cohete,Sobreexpuesta,cohete_043.png,CLAHE,159.682,62.225,7.6086,103.196,233.0,0.841
+space_shuttle,Cohete,Sobreexpuesta,cohete_044.png,Original,155.169,79.933,7.5864,94.529,247.0,3.346
+space_shuttle,Cohete,Sobreexpuesta,cohete_044.png,Ampliacion,156.07,83.697,7.4759,98.599,255.0,9.174
+space_shuttle,Cohete,Sobreexpuesta,cohete_044.png,Ecualizacion Global,128.288,73.92,7.2968,99.64,250.0,4.822
+space_shuttle,Cohete,Sobreexpuesta,cohete_044.png,CLAHE,150.825,68.743,7.8394,129.953,244.0,2.025
+space_shuttle,Cohete,Sobreexpuesta,cohete_045.png,Original,167.15,91.1,6.6937,63.549,235.0,23.111
+space_shuttle,Cohete,Sobreexpuesta,cohete_045.png,Ampliacion,157.65,100.34,6.6044,69.197,255.0,24.612
+space_shuttle,Cohete,Sobreexpuesta,cohete_045.png,Ecualizacion Global,129.769,75.288,6.3331,63.307,252.0,6.987
+space_shuttle,Cohete,Sobreexpuesta,cohete_045.png,CLAHE,175.017,81.405,7.2036,97.819,238.0,15.553
+space_shuttle,Cohete,Normal,cohete_046.png,Original,146.089,74.639,7.5764,88.005,227.0,0.455
+space_shuttle,Cohete,Normal,cohete_046.png,Ampliacion,146.515,87.262,7.3951,101.549,255.0,9.886
+space_shuttle,Cohete,Normal,cohete_046.png,Ecualizacion Global,128.302,73.806,7.3262,98.106,250.0,4.33
+space_shuttle,Cohete,Normal,cohete_046.png,CLAHE,147.572,65.473,7.8147,124.782,234.0,0.876
+space_shuttle,Cohete,Sobreexpuesta,cohete_047.png,Original,187.791,47.62,6.2757,67.185,223.0,3.094
+space_shuttle,Cohete,Sobreexpuesta,cohete_047.png,Ampliacion,170.739,59.373,6.125,82.698,255.0,5.122
+space_shuttle,Cohete,Sobreexpuesta,cohete_047.png,Ecualizacion Global,132.165,76.34,5.9639,94.647,251.0,4.579
+space_shuttle,Cohete,Sobreexpuesta,cohete_047.png,CLAHE,183.338,56.059,7.0283,107.232,232.0,2.515
+space_shuttle,Cohete,Sobreexpuesta,cohete_048.png,Original,165.351,48.317,7.1426,89.054,241.0,7.365
+space_shuttle,Cohete,Sobreexpuesta,cohete_048.png,Ampliacion,153.525,54.013,7.0171,98.851,255.0,9.203
+space_shuttle,Cohete,Sobreexpuesta,cohete_048.png,Ecualizacion Global,128.708,73.751,6.7838,133.32,251.0,5.597
+space_shuttle,Cohete,Sobreexpuesta,cohete_048.png,CLAHE,156.154,52.341,7.5198,124.624,242.0,5.659
+space_shuttle,Cohete,Sobreexpuesta,cohete_049.png,Original,160.297,47.621,5.5999,74.671,230.0,3.918
+space_shuttle,Cohete,Sobreexpuesta,cohete_049.png,Ampliacion,140.754,57.024,5.4561,87.85,255.0,6.274
+space_shuttle,Cohete,Sobreexpuesta,cohete_049.png,Ecualizacion Global,142.743,74.775,5.2276,125.314,251.0,4.831
+space_shuttle,Cohete,Sobreexpuesta,cohete_049.png,CLAHE,156.61,50.803,6.9528,98.033,237.0,2.936
+space_shuttle,Cohete,Sobreexpuesta,cohete_050.png,Original,152.582,85.423,7.6134,81.298,248.0,4.491
+space_shuttle,Cohete,Sobreexpuesta,cohete_050.png,Ampliacion,152.735,89.111,7.5051,84.408,255.0,11.8
+space_shuttle,Cohete,Sobreexpuesta,cohete_050.png,Ecualizacion Global,128.103,73.933,7.3368,69.732,251.0,4.845
+space_shuttle,Cohete,Sobreexpuesta,cohete_050.png,CLAHE,158.028,72.12,7.6789,116.599,243.0,1.964
